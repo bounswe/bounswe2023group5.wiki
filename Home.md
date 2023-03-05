@@ -1,0 +1,54 @@
+# Cmpe 352 Group 5 Wiki
+
+## 🖥️ Our Project
+
+&nbsp;&nbsp; With this project we aim to create a platform where gamers can feel at home. In this platform gamers can do:   
+- Discuss games with each other
+- Find party members 
+- Showcase their achievements
+
+<br>
+
+## 🎓 Who We Are
+
+&nbsp;&nbsp; We are students who are currently taking Cmpe 352, grouped together so that we can achieve greatness. You can learn more about our group members from the relevant pages below.
+
+- [Ali Başaran]()
+
+- [Alperen Bırçak]()
+
+- [Arda Kabadayı]()
+
+- [Bilal Atım]()
+
+- [Çisel Zümbül]()
+
+- [Deniz Ünal]()
+
+- [Ege Ekşi]()
+
+- [Halis Bal]()
+
+- [Harun Sami Çelik]()
+
+- [Mehmet Said Yolcu]()
+
+- [Necdet Can Uzduran]()
+
+- [Zeynep Baydemir]()
+
+<br>
+
+## 🔎 Research
+
+- [Github Repositories]()
+
+<br>
+
+## 📝 Meeting Notes
+
+<details open>
+<summary>Cmpe 352</summary>
+
+- [2023-03-05]()
+</details>
