@@ -1,9 +1,6 @@
 ### [🏠Home](https://github.com/bounswe/bounswe2023group5/wiki) 
 ***
 
-### 🎓 Who We Are
-* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Mehmet-Said-Yolcu)
-***
 
 ### 📚 Research
 * [Repository Research](https://github.com/bounswe/bounswe2023group5/wiki/Repository-Research) 
