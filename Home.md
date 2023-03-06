@@ -13,7 +13,7 @@
 
 &nbsp;&nbsp; We are students who are currently taking Cmpe 352, grouped together so that we can achieve greatness. You can learn more about our group members from the relevant pages below.
 
-- [Ali Başaran]()
+- [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
 
 - [Alperen Bırçak]()
 
