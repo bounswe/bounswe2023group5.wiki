@@ -31,7 +31,7 @@
 
 - [Harun Sami Çelik]()
 
-- [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Said-Yolcu)
+- [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Mehmet-Said-Yolcu)
 
 - [Necdet Can Uzduran]()
 
