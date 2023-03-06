@@ -1,5 +1,3 @@
-# Halis Bal
-
 <img align="left"  src="https://avatars.githubusercontent.com/u/83141387?v=4" width=160 height = 160 />
 
 
