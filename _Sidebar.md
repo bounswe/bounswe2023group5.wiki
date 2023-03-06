@@ -17,4 +17,4 @@
 ### 📑 Templates
 * [Issue Template]()
 * [Personal Information Template]()
-* [Meeting Notes Template]()
+* [Meeting Note Template]()
