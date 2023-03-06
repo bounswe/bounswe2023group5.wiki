@@ -33,6 +33,7 @@ Hey there, I'm Halis, junior computer engineering student at Boğaziçi Universi
 * Watching Football
 * Table tennis
 * Traveling
+* Cooking
 * Japanese
 
 ***
