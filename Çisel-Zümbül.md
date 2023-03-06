@@ -1,5 +1,5 @@
 <img align="left"  src="https://github.com/cisel-zumbul.png" width=160 height = 160 />
-<br/>
+
 Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi University. Last spring, I studied at University of Twente  in the Netherlands thanks to the Erasmus program, therefore I'm taking CMPE 352 this semester. I have been exploring various fields of computer science for a couple of years. I was in Bogazici AI Society, I made my internships on data science and web development. I am working as a backend (sometimes frontend) developer in Siemens Türkiye now. And recently, I'm interested in game development. I like watching movies, playing table tennis and I really enjoy travelling.
 
  ***
