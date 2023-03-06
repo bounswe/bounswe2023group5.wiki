@@ -25,7 +25,7 @@
 
 - [Çisel Zümbül]()
 
-- [Deniz Ünal]()
+- [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Deniz-%C3%9Cnal)
 
 - [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Ege-Ek%C5%9Fi)
 
