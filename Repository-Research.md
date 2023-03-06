@@ -57,3 +57,8 @@ Mpv is a free (as in freedom), cross-platform media player. It supports OpenGL, 
 + The repository does not contain wiki page but they have links to their site in readme file.
 + In issues page, they have almost 17k issues (16.5k is closed), and they use 39 labels to categorize issues. 
 
+## [TheAlgorithms](https://github.com/TheAlgorithms) (Ege Ekşi)
+The Algorithms is an open-source resource that provides implementations of a variety of data structures and algorithms , including but not limited to dynamic programming ,divide and conquer , and graph algorithms , in a vaste number of programming languages. It is a useful tool when learning data structures and algorithms.
++ The README pages of the main repository and sub-repositories are short yet useful. It is more than enough to guide someone to find the information he/she searches for.
++ Some sub-repositories have a wiki page and some don't. The wiki pages are lackluster , yet it is understandable as the concept doesn't really require a detailed wiki page.
++ In majority of the sub-repositories I observed , the GitHub Issues was used pretty effectively. Issues were mostly enchancements and bug reports.
