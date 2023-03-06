@@ -50,3 +50,10 @@ Mpv is a free (as in freedom), cross-platform media player. It supports OpenGL, 
 + Wiki home page is pretty short and just includes bunch of links to other wiki pages. It also includes third party scripts that can be used to extend mpv which is pretty nice.
 + Wiki sidebar is only consisting of bunch of dropdown menus which categorizes wiki pages. For some reason there were dropdown menus which shows nothing in them and also some dropdowns were unnecessarily long. Overall sidebar was the only dissatisfying part.
 + Issue tags were decently categorized, and also tags that belong to same category were assigned to the same color which is helpful but I found it a little lackluster. Instead of exact same color, shades of one color for each category could make finding some tag in a category easier while also making it more pleasing to the eye.
+
+## [freeCodeCamp]( https://github.com/freeCodeCamp/freeCodeCamp) (Zeynep Baydemir)
+**freeCodeCamp** is a popular open source repository to make people learn how to code in any programming language. They also give certifications to people in backend and frontend development, data analysis, machine learning etc. They have 209 repositories and 363k stars.
++ The repository has long, readable and well designed readme file. At the top of that, they have table of contents and image of freeCodeCamp to make it good looking and easily used. In readme file, there are links to take certifications in different topics, reporting, contributing etc.
++ The repository does not contain wiki page but they have links to their site in readme file.
++ In issues page, they have almost 17k issues (16.5k is closed), and they use 39 labels to categorize issues. 
+
