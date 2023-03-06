@@ -23,7 +23,7 @@
 
 - [Can Uzduran]()
 
-- [Çisel Zümbül]()
+- [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/%C3%87isel-Z%C3%BCmb%C3%BCl)
 
 - [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Deniz-%C3%9Cnal)
 
