@@ -1,7 +1,7 @@
 <img align="left"  src="https://avatars.githubusercontent.com/u/83141387?v=4" width=160 height = 160 />
 
 
-Hey there, I'm Halis, junior computer engineering student at Boğaziçi University with a passion for data engineering. I have been working at [Kunduz](https://kunduz.com/tr/) for over 3 years. I worked in various teams such as customer support, operations, paid marketing, SEO etc. And for last 1.5 years, I am working as a data engineer intern. I have experience in AWS Lambda using Python, Amazon SQS, S3, Kinesis, Glue, Athena, MongoDB, PostgreSQL and MySQL. I also have a few freelance working experiences creating customized dashboards and tools for global companies. 
+Hey there, I'm Halis, junior computer engineering student at Boğaziçi University with a passion for data engineering. I have been working at [Kunduz](https://kunduz.com/tr/) for over 3 years. I worked in various teams such as customer support, operations, paid marketing, SEO etc. And for last 1.5 years, I am working as a data engineer intern. I have experience in AWS Lambda using Python, Amazon SQS, S3, Kinesis, Glue, Athena, MongoDB, PostgreSQL and MySQL. I also had some freelance working experiences, creating customized dashboards and tools for global companies. Now working freelance for [Thena AI](https://www.thena.ai/), supporting them about their data and dashboard needs.
 <br/> 
 <br/> 
  ***
