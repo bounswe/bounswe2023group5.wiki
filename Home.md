@@ -27,7 +27,7 @@
 
 - [Deniz Ünal]()
 
-- [Ege Ekşi]()
+- [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Ege-Ek%C5%9Fi)
 
 - [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
 
