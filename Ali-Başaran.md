@@ -4,8 +4,9 @@
 Hi, I'm Ali. I am a junior computer engineering student at Boğaziçi University. I am interested in deep learning and robotics. I am currently working at Cognitive Learning and Robotics Lab (Colors) at Bogazici University. I was a data science and automation intern in Nokia. I used python and scala during the internship period. I also made 3-month back-end internship. I used spring boot and postgresql during the internship period. I was Developers Team Leader at COMPEC in 2021 fall semester.
 <br/> 
 <br/> 
-I like playing fps games, especially Valorant and Cs:Go. I am currently learning Spanish.
 <br/> 
+I like playing fps games, especially Valorant and Cs:Go. I am currently learning Spanish.
+
 <br/> 
  ***
 <!-- add your profile links to the () at the and of each line -->
