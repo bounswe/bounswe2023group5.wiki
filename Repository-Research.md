@@ -1,0 +1,9 @@
+This page is for documenting the repositories that we liked after doing some research. We briefly explain the repository adding the good and not so good aspects that we find about them.
+
+## [openzeppelin-contracts](https://github.com/OpenZeppelin/openzeppelin-contracts) (Çisel Zümbül)
+**openzeppelin-contracts** is a popular open-source library of smart contracts for the Ethereum blockchain. The library provides developers with pre-built smart contracts that can be used to create a wide range of decentralized applications (dApps), including tokens, crowdsales, governance systems, and more. The library is written in the Solidity programming language and includes a range of standard contracts like ERC20 and ERC721 that can be used as building blocks for developing custom smart contracts.
+
++ The repository is well structured and modular, allowing developers to find and use individual contracts or subsets of contracts as needed for their particular use case.
++ The README is very detailed, it has clear installation instructions. Also, it provides good links to get started even for those who doesn't involved much with smart contracts before. 
++ The repository doesn't consist wiki but the links to their documentation site can be found in README, their site for documentation is also very comprehensive. It consists code snippets and use cases of the contracts. 
++ Everyone who wants to contribute can open an issue and most of the issues are addressed by maintainers. There is a good discussion going under issues. However label usage is limited and doesn't contribute much to the classification of the issues.  
