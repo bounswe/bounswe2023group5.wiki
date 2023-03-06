@@ -1,3 +1,5 @@
+# Arda Kabadayı
+
 <img align="left"  src="https://avatars.githubusercontent.com/u/68641237?v=4" width=160 height = 160 />
 
  Hello everyone. I am a junior computer engineering student at Bogazici University. I worked as a full stack developer intern in Logo Software and frontend developer intern in Getir. At Logo Software, I used .Net(C#) for backend and Angular for frontend. At Getir, I used React and Nextjs for frontend. Currently, I prefer using React and Node for my personal projects. I also love to use React Native for creating mobile applications. Apart from software, I really enjoy playing basketball 🏀 and chess ♟️.   
