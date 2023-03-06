@@ -21,6 +21,8 @@
 
 - [Bilal Atım]()
 
+- [Can Uzduran]()
+
 - [Çisel Zümbül]()
 
 - [Deniz Ünal]()
@@ -32,8 +34,6 @@
 - [Harun Sami Çelik]()
 
 - [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Mehmet-Said-Yolcu)
-
-- [Necdet Can Uzduran]()
 
 - [Zeynep Baydemir]()
 
