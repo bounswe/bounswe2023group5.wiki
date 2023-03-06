@@ -2,7 +2,7 @@
 
 <img align="left"  src="https://user-images.githubusercontent.com/99494301/223179054-5ad2e22b-8e8b-4231-9024-dd13645097e6.jpg" width=160 height = 160 />
 
-Hi, I'm Can. I'm a junior computer engineering student in Bogazici University. Regarding my internship experience, I have worked as a software development intern at [Dogus Teknoloji](https://www.d-teknoloji.com.tr/). I have gained hands on experience on backend development using Kotlin and Spring Framework via developing personal projects mainly focused on REST APIs. Even though, I haven't concluded my career path so far, I can say that I'm interested in math and statistics knowledge behind ML models and algorithms. I mainly focus on developing my programming skills and enhance my analytical thinking by solving algorithm problems on various (quite known) coding challenge websites on my spare time.
+Hi, I'm Can. I'm a junior computer engineering student in Bogazici University. Regarding my internship experience, I have worked as a software development intern at [Dogus Teknoloji](https://www.d-teknoloji.com.tr/). I've gained hands on experience on backend development using Kotlin and Spring Framework via developing personal projects mainly focused on REST APIs. Although, I haven't concluded my career path so far, I can say that I'm interested in math and statistics knowledge behind ML models and algorithms. I mainly focus on developing my programming skills and enhance my analytical thinking by solving algorithm problems on various (quite known) coding challenge websites on my spare time.
 
 <!-- add <br/> as needed -->
 <br/>
