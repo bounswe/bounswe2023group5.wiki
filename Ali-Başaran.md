@@ -1,0 +1,44 @@
+<img align="left"  src="https://avatars.githubusercontent.com/u/75089029?s=400&u=6e284013af49975d9df0614bae7fba28edad8734&v=4" width=160 height = 160 />
+
+
+Hi, I'm Ali. I am a junior computer engineering student at Boğaziçi University. I am interested in deep learning and robotics. I am currently working at Cognitive Learning and Robotics Lab (Colors) at Bogazici University. I was a data science and automation intern in Nokia. I used python and scala during the internship period. I also made 3-month back-end internship. I used spring boot and postgresql during the internship period. I was Developers Team Leader at COMPEC in 2021 fall semester.
+<br/> 
+<br/> 
+I like playing fps games, especially Valorant and Cs:Go. I am currently learning Spanish.
+<br/> 
+<br/> 
+ ***
+<!-- add your profile links to the () at the and of each line -->
+&nbsp;&nbsp;
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-başaran-374566204/)
+&nbsp;&nbsp;
+[![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AliBasarann)
+&nbsp;&nbsp;
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:alibasaran.9.5@gmail.com)
+&nbsp;&nbsp;
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/alibasaranofficial/)
+
+***
+### Skills
+
+* ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
+* ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+* ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
+* ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+* ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+* ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+* ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+* ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+
+***
+
+### Interests
+
+* Body Building
+* Fps games - E-sports
+* Books
+* Playing and listening music (especially Taylor Swift songs)
+
+***
+
