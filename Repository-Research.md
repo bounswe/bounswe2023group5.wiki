@@ -29,3 +29,9 @@ Styled Components is a cutting-edge Javascript/React library that allows compone
 + The README part of the repo is very comprehensive, addressing the issues both a new user and an established user might have. It gives a brief description of the project then moves on to a FAQ style presentation that provides solutions to common problems and links to more detailed sources.
 + Issues page of the project is very active, the maintainers seem to respond in a relatively short time. Good issues are encouraged by a "good first issue" tag and bad ones are adressed in the comments. 
 + The wiki page does not exist since the project hosts its own user centric wiki, which is very comprehensive. However, some contributor focused information is stored as Markdown files in the project itself, which seems like a bad practice, and a good reason to utilize the wiki feature of github.
+
+## [public-apis](https://github.com/public-apis/public-apis) (M.Said Yolcu)
+Public-apis is a repository that documents and gives links to a multitude of public APIs. It has around four thousand watchers and more than a thousand contributors. It is starred around two hundred and thirty thousand times.
++ The README file is easy to navigate and understand. Firstly the APIs are listed according to their respective themes. Each item in the list links to another place in the README file where APIs of that respective themes are listed. There is a short description of each API and its requirements. Then with a click on the item, the webpage of the API is accessed.
++ Site navigation and file hierarchy is magnificent. The repository is designed with a minimalistic mindset, thus there are a minimal number of files. This feature makes this API easy-to-use.
++ The downside is that the scripts in this repository are devoid of any comment. This makes understanding and evaluating the code harder.
