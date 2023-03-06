@@ -1,4 +1,4 @@
-# Can Uzduran
+
 
 <img align="left"  src="https://user-images.githubusercontent.com/99494301/223179054-5ad2e22b-8e8b-4231-9024-dd13645097e6.jpg" width=160 height = 160 />
 
