@@ -6,7 +6,6 @@ Hi, I'm Ali. I am a junior computer engineering student at Boğaziçi University
 <br/> 
 <br/> 
 I like playing fps games, especially Valorant and Cs:Go. I am currently learning Spanish.
-
 <br/> 
 
  ***
