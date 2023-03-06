@@ -29,7 +29,7 @@
 
 - [Ege Ekşi]()
 
-- [Halis Bal]()
+- [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
 
 - [Harun Sami Çelik]()
 
