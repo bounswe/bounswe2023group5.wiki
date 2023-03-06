@@ -1,5 +1,3 @@
-# Mehmet Said Yolcu
-
 <img align="left"  src="https://upload.wikimedia.org/wikipedia/commons/7/7c/Profile_avatar_placeholder_large.png" width=160 height = 160 />
 
  Hello! I am Said, a senior computer engineering student at Boğaziçi University. Regarding my experience, I worked as an intern in Bitay and Kokteyl companies. At Bitay, I learned about back-end development, learned JavaScript and Node.js there. Then at Kokteyl I coded a banking application using Go and Node.js. I am currently not working in any companies, saving my energy for my school and my hobbies.
