@@ -1,4 +1,4 @@
-# John Doe
+# Alperen Bırçak
 
 <img align="left"  src="https://avatars.githubusercontent.com/u/9443815?v=4" width=160 height = 160 />
 
