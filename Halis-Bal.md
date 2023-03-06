@@ -6,8 +6,6 @@
 Hey there, I'm Halis, junior computer engineering student at Boğaziçi University with a passion for data engineering. I have been working at Kunduz for over 3 years. I worked in various teams such as customer support, operations, paid marketing, SEO etc. And for last 1.5 years, I am working as a data engineer intern. I have experience in AWS Lambda using Python, Amazon SQS, S3, Kinesis, Glue, Athena, MongoDB, PostgreSQL and MySQL. I also have a few freelance working experiences creating customized dashboards and tools for global companies. 
 <br/> 
 <br/> 
-<br/> 
-<br/> 
  ***
 <!-- add your profile links to the () at the and of each line -->
 &nbsp;&nbsp;
