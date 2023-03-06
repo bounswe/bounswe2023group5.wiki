@@ -62,3 +62,10 @@ The Algorithms is an open-source resource that provides implementations of a var
 + The README pages of the main repository and sub-repositories are short yet useful. It is more than enough to guide someone to find the information he/she searches for.
 + Some sub-repositories have a wiki page and some don't. The wiki pages are lackluster , yet it is understandable as the concept doesn't really require a detailed wiki page.
 + In majority of the sub-repositories I observed , the GitHub Issues was used pretty effectively. Issues were mostly enchancements and bug reports.
+
+## [NumPy](https://github.com/numpy/numpy) (Ali Başaran)
+NumPy is a python library for mathematical operations in python.It uses more compact lists than that of python uses. NumPy uses less memory to store data. It also provides a mechanism of specifying the data types. These reasons make the mathematical operations faster such as matrix multiplication. In conclusion the code can be more optimized using numpy.
++ Wiki pages of the NumPy repository is well-designed. The person that views the wiki pages can navigate easily to the page that he/she wants to view by using the side bar. 
++ There are well-defined issue tags in the repository. The issue tags are mostly self explanatory.
++ The code includes a README file. The README file explains how to import and use the library.
++ They are using milestones actively. The person that looking the repository can see the progress of the project. The person can also view how close the project is to the next milestone.
