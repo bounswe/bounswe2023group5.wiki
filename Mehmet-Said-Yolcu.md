@@ -13,7 +13,7 @@
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/said-yolcu)
 &nbsp;&nbsp;
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](saidyolcu.saidyolcu@gmail.com)
-&nbsp;&nbsp
+&nbsp;&nbsp;
 
 ***
 ### Skills
