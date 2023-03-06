@@ -44,7 +44,7 @@ AWS Lambda is a service that allows us to run our code without thinking about se
 + I observed that they use GitHub Issues very effectively. There are many feature requests and bug reports as issues, many of them follow the similar design patterns. Most of the bug reports include reproducing steps, many of the feature requests include very detailed explanations.
 
 ## [mpv](https://github.com/mpv-player/mpv) (Deniz Ünal)
-Mpv is a free (as in freedom), cross-platform media player. It supports OpenGL, Vulkan, and D3D11 based video output and offers high quality videos thanks to features such as interpolation, HDR and frame timing. It is also pretty minimal but highly configurable and extendable through scripts that can be written in JavaScript, Lua. 
+Mpv is a free (as in freedom), cross-platform media player. It supports OpenGL, Vulkan, and D3D11 based video output and offers high quality videos thanks to features such as interpolation, HDR and frame timing. It is also pretty minimal but highly configurable and extendable through scripts that can be written in JavaScript and Lua. 
 
 + README page of the project is very comprehensive and also neatly organized. Thus one can reach the information he/she wants without getting lost in a wall of text.
 + Wiki home page is pretty short and just includes bunch of links to other wiki pages. It also includes third party scripts that can be used to extend mpv which is pretty nice.
