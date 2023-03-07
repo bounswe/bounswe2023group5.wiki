@@ -19,7 +19,7 @@
 
 - [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Arda-Kabaday%C4%B1)
 
-- [Bilal Atım]()
+- [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Bilal-At%C4%B1m)
 
 - [Can Uzduran]()
 
