@@ -16,6 +16,6 @@
 ***
 
 ### 📑 Templates
-* [Issue Template](https://github.com/bounswe/bounswe2023group5/wiki)
+* [Issue Template](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-Note-Template)
 * [Personal Information Template](https://github.com/bounswe/bounswe2023group5/wiki/Personal-Information-Page-Template)
 * [Meeting Note Template](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-Note-Template)
