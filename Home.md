@@ -15,13 +15,13 @@
 
 - [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
 
-- [Alperen Bırçak]()
+- [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Alperen-B%C4%B1r%C3%A7ak)
 
 - [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Arda-Kabaday%C4%B1)
 
 - [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Bilal-At%C4%B1m)
 
-- [Can Uzduran]()
+- [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Can-Uzduran)
 
 - [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/%C3%87isel-Z%C3%BCmb%C3%BCl)
 
@@ -35,7 +35,7 @@
 
 - [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Mehmet-Said-Yolcu)
 
-- [Zeynep Baydemir]()
+- [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Zeynep-Baydemir)
 
 <br>
 
