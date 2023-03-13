@@ -10,7 +10,7 @@
 <details close>
 <summary>Cmpe 352</summary>
 
-* [2023-03-05]()
+* [Meeting#1 - 05.03.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%231-Notes---05.03.2023)
 </details>
 
 ***
