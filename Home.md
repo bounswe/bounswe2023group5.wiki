@@ -50,5 +50,5 @@
 <details open>
 <summary>Cmpe 352</summary>
 
-- [2023-03-05]()
+- [2023-03-05](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%231-Notes---05.03.2023)
 </details>
