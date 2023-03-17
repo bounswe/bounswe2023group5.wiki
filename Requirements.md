@@ -1,4 +1,3 @@
-# Requirements
 ## Glossary
 <div>
     <ul>
