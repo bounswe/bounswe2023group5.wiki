@@ -51,4 +51,5 @@
 <summary>Cmpe 352</summary>
 
 - [Meeting #1 - 05.03.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%231-Notes---05.03.2023)
+- [Meeting #2 - 09.03.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%232-Notes-09.03.2023)
 </details>
