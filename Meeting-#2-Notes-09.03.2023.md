@@ -8,7 +8,7 @@ CmpE Classroom (B5)
 
 ⏱️ **Duration:** 18.30 - 20.30
 
-🎤 **Moderator:**
+🎤 **Moderator:** Arda Kabadayı
 
 ✏️ **Note Taker:** Halis Bal
 
@@ -49,4 +49,4 @@ CmpE Classroom (B5)
 | 4 | Brainstorming and Listing Possible Requirements for Events Feature | Arda Kabadayı, Can Uzduran | 16/03/2023 | [#18](https://github.com/bounswe/bounswe2023group5/issues/18) |
 | 5 | Brainstorming and Listing Possible Requirements for Promotion Feature | Deniz Ünal, Harun Sami Çelik | 16/03/2023 | []() |
 | 6 | Brainstorming and Listing Possible Requirements for Forum Feature | Halis Bal, Ege Ekşi | 16/03/2023 | [#21](https://github.com/bounswe/bounswe2023group5/issues/21) |
-| 6 | Creating Template for Issues | Arda Kabadayı, Ali Başaran | - | [#17](https://github.com/bounswe/bounswe2023group5/issues/17) |
+| 7 | Creating Template for Issues | Arda Kabadayı, Ali Başaran | - | [#17](https://github.com/bounswe/bounswe2023group5/issues/17) |
