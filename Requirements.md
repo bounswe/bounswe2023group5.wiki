@@ -31,34 +31,32 @@
 ## Functional Requirements
 
 <details><summary><h3>1.1 User Requirements</h3></summary><blockquote>
-<details><summary>1.1.1 Authentication</summary><blockquote>
-<details><summary>1.1.1.1 Sign up</summary>
+<details><summary> <b>1.1.1 Authentication</b></summary><blockquote>
+<details><summary><b>1.1.1.1 Sign up </b></summary>
     <ul>
-       <li> 1.1.1.1.1 Users shall provide a unique username, email, and a valid password to sign up.
- </li>
-       <li> 1.1.1.1.2 Sign up shall be verified via email
- </li>
+       <li> 1.1.1.1.1 Users shall provide a unique username, email, and a valid password to sign up.</li>
+       <li> 1.1.1.1.2 Sign up shall be verified via email</li>
     </ul>
 </details>
-<details><summary>1.1.1.2 Login</summary>
+<details><summary><b>1.1.1.2 Login</b></summary>
     <ul>
        <li> 1.1.1.2.1 Users shall provide their usernames(or email) and passwords to login
  </li>
     </ul>
 </details>
-<details><summary>1.1.1.3 Sign Out</summary>
+<details><summary><b>1.1.1.3 Sign Out</b></summary>
     <ul>
        <li> 1.1.1.3.1 Members should be able to sign out from their account.
  </li>
     </ul>
 </details>
-<details><summary>1.1.1.4 Change Password</summary>
+<details><summary><b>1.1.1.4 Change Password</b></summary>
     <ul>
        <li> 1.1.1.4.1 Users should be able to change their passwords.
  </li>
     </ul>
 </details>
-<details><summary>1.1.1.4 Forgot Password</summary>
+<details><summary><b>1.1.1.4 Forgot Password</b></summary>
     <ul>
        <li> 1.1.1.4.1 Users shall enter their emails to get a password reset link via email
  </li>
@@ -66,14 +64,14 @@
  </li>
     </ul>
 </details>
-<details><summary>1.1.1.5 Delete Account</summary>
+<details><summary><b>1.1.1.5 Delete Account</b></summary>
     <ul>
        <li> 1.1.1.5.1 Users should be able to delete their accounts
  </li>
     </ul>
 </details>
 </blockquote></details>
-<details><summary> <b>1.1.2</b> Profile </summary>
+<details><summary> <b>1.1.2 Profile </b></summary>
   <ul>
        <li> 1.2.2.1 Users shall have a profile page </li>
        <li> 1.2.2.2 Users should be able to edit their profile photos, names, usernames </li>
@@ -85,8 +83,8 @@
     </ul>
   </details>
 
-<details><summary>1.1.4 Group</summary><blockquote>
-<details><summary>1.1.4.1 Group Creation</summary>
+<details><summary><b>1.1.4 Group</b></summary><blockquote>
+<details><summary><b>1.1.4.1 Group Creation</b></summary>
     <ul>
        <li> 1.2.4.1.1 Users should be able to create a group </li>
        <li> 1.2.4.1.2 Users shall add a title to the group </li>
@@ -100,7 +98,7 @@
  </li>
 </ul>
 </details>
-<details><summary>1.1.4.2 Group Finding</summary>
+<details><summary><b>1.1.4.2 Group Finding</b></summary>
     <ul>
        <li> 1.2.4.2.1 Users shall view a list of groups
  </li>
@@ -119,7 +117,7 @@
        <li> 1.2.4.2.8 Users should be able to sort groups by relevance</li>
 </ul>
 </details>
-<details><summary>1.1.4.3 Group Membership</summary>
+<details><summary><b>1.1.4.3 Group Membership</b></summary>
     <ul>
        <li> 1.2.4.3.1 Users should be able to enter a public group if there is no quota restriction
 
@@ -134,7 +132,7 @@
  </li>
 </ul>
 </details>
-<details><summary>1.1.4.4 Group Membership</summary>
+<details><summary><b>1.1.4.4 Group Membership</b></summary>
     <ul>
        <li> 1.1.4.4.1 Users shall be granted a moderator role after creating a group</li>
        <li> 1.1.4.4.2 Users should be able to give moderator role to other members</li>
@@ -152,116 +150,116 @@
  </ul>
 </details>
 
-<details><summary> <b>1.1.2</b> Forum </summary>
+<details><summary> <b>1.1.2 Forum </b> </summary>
       <ul>
-        <li> <b>1.1.2.1</b> Registered users shall be able to create new posts within the forum</li>
-        <li> <b>1.1.2.2</b> Registered users shall be able to select a category for the post</li>
-        <li> <b>1.1.2.3</b> Registered users shall be able to provide a title for the post</li>
-        <li> <b>1.1.2.4</b> Registered users shall be able to provide a description for the post</li>
-        <li> <b>1.1.2.5</b> Registered users shall be able to add tags to their posts</li>
-        <li> <b>1.1.2.6</b> Registered users shall be able to update their posts</li>
-        <li> <b>1.1.2.7</b> Registered users shall be able to delete their posts</li>
-        <li> <b>1.1.2.8</b> Registered users shall be able to vote on posts</li>
-        <li> <b>1.1.2.9</b> Registered users shall be able to embed images or videos to their posts</li>
-        <li> <b>1.1.2.10</b> Registered users shall be able to create a comment in a post</li>
-        <li> <b>1.1.2.11</b> Registered users shall be able to update their comments</li>
-        <li> <b>1.1.2.12</b> Registered users shall be able to delete their comments</li>
-        <li> <b>1.1.2.13</b> Registered users shall be able to vote on comments</li>
-        <li> <b>1.1.2.14</b> Registered users shall be able to embed images or videos to their comments</li>
-        <li> <b>1.1.2.15</b> Registered users shall be able to reply to comments made by others on a post</li>
-        <li> <b>1.1.2.16</b> Users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
-        <li> <b>1.1.2.17</b> Users shall be able to sort the posts within the forum by their popularity/creation date</li>
-        <li> <b>1.1.2.18</b> Users shall be able to filter posts based on their creation date</li>
-        <li> <b>1.1.2.19</b> Registered users shall be able to block other users</li>
-        <li> <b>1.1.2.20</b> Registered users shall be able to report posts to admins</li>
-        <li> <b>1.1.2.21</b> Registered users shall be able to report comments to admins</li>
-        <li> <b>1.1.2.22</b> Registered users shall be able to subscribe to a game forum</li>
-        <li> <b>1.1.2.23</b> Registered users shall be able to see their notifications in their inbox</li>
-        <li> <b>1.1.2.24</b> Registered users shall receive a notification when a new post is posted in a subscribed forum</li>
-        <li> <b>1.1.2.25</b> Registered users shall receive a notification when there is a new reply in their posts/comments</li>
-        <li> <b>1.1.2.26</b> Moderators shall be able to delete posts</li>
-        <li> <b>1.1.2.27</b> Moderators shall be able to delete comments</li>
-        <li> <b>1.1.2.28</b> Moderators shall be able to ban registered users</li>
-        <li> <b>1.1.2.29</b> Moderators shall be able to review reported registered users</li>
-        <li> <b>1.1.2.30</b> Moderators shall be able to flag inappropriate content</li>
-        <li> <b>1.1.2.31</b> Moderators shall be able to lock posts to prevent further comments</li>
+        <li> 1.1.2.1 Registered users shall be able to create new posts within the forum</li>
+        <li> 1.1.2.2 Registered users shall be able to select a category for the post</li>
+        <li> 1.1.2.3 Registered users shall be able to provide a title for the post</li>
+        <li> 1.1.2.4 Registered users shall be able to provide a description for the post</li>
+        <li> 1.1.2.5 Registered users shall be able to add tags to their posts</li>
+        <li> 1.1.2.6 Registered users shall be able to update their posts</li>
+        <li> 1.1.2.7 Registered users shall be able to delete their posts</li>
+        <li> 1.1.2.8 Registered users shall be able to vote on posts</li>
+        <li> 1.1.2.9 Registered users shall be able to embed images or videos to their posts</li>
+        <li> 1.1.2.10 Registered users shall be able to create a comment in a post</li>
+        <li> 1.1.2.11 Registered users shall be able to update their comments</li>
+        <li> 1.1.2.12 Registered users shall be able to delete their comments</li>
+        <li> 1.1.2.13 Registered users shall be able to vote on comments</li>
+        <li> 1.1.2.14 Registered users shall be able to embed images or videos to their comments</li>
+        <li> 1.1.2.15 Registered users shall be able to reply to comments made by others on a post</li>
+        <li> 1.1.2.16 Users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
+        <li> 1.1.2.17 Users shall be able to sort the posts within the forum by their popularity/creation date</li>
+        <li> 1.1.2.18 Users shall be able to filter posts based on their creation date</li>
+        <li> 1.1.2.19 Registered users shall be able to block other users</li>
+        <li> 1.1.2.20 Registered users shall be able to report posts to admins</li>
+        <li> 1.1.2.21 Registered users shall be able to report comments to admins</li>
+        <li> 1.1.2.22 Registered users shall be able to subscribe to a game forum</li>
+        <li> 1.1.2.23 Registered users shall be able to see their notifications in their inbox</li>
+        <li> 1.1.2.24 Registered users shall receive a notification when a new post is posted in a subscribed forum</li>
+        <li> 1.1.2.25 Registered users shall receive a notification when there is a new reply in their posts/comments</li>
+        <li> 1.1.2.26 Moderators shall be able to delete posts</li>
+        <li> 1.1.2.27 Moderators shall be able to delete comments</li>
+        <li> 1.1.2.28 Moderators shall be able to ban registered users</li>
+        <li> 1.1.2.29 Moderators shall be able to review reported registered users</li>
+        <li> 1.1.2.30 Moderators shall be able to flag inappropriate content</li>
+        <li> 1.1.2.31 Moderators shall be able to lock posts to prevent further comments</li>
       </ul>
   </details>
 
 
-<details><summary> <b>1.1.3</b> Event</summary>
+<details><summary> <b>1.1.3 Event</b></summary>
     <ul>
-       <li> <b>1.1.3.1</b> Users should be able to create online/physical events </li>
-       <li> <b>1.1.3.2</b> Users shall add a title and description for their events </li>
-       <li> <b>1.1.3.3</b> Users should be able to add images to their events </li>
-       <li> <b>1.1.3.4</b> Users should be able to add tags to their events </li>
-       <li> <b>1.1.3.5</b> Users shall add a participation link and a time  for their online events </li>
-       <li> <b>1.1.3.6</b> Users shall add location details of the event via "geotagging" and time details for their physical events </li>
-       <li> <b>1.1.3.7</b> Users should be able to edit their event details </li>
-       <li> <b>1.1.3.8</b> Users should be able to delete their event </li>
-       <li> <b>1.1.3.9</b> Users should be able to join online/physical events </li>
-       <li> <b>1.1.3.10</b> User shall see the information about the events </li>
-       <li> <b>1.1.3.11</b> Users should be able to follow events </li>
-       <li> <b>1.1.3.12</b> Users should be able to unfollow events </li>
-       <li> <b>1.1.3.13</b> Users should be able to upvote/downvote the events </li>
-       <li> <b>1.1.3.14</b> Users should be able to sort the events with respect to some/any criteria </li>
-       <li> <b>1.1.3.15</b> Users should be able to follow/unfollow events with specific tags. </li>
-       <li> <b>1.1.3.16</b> Users should be able to report an event </li>
-       <li> <b>1.1.3.17</b> Users should be able to comment about events </li>
-       <li> <b>1.1.3.18</b> Users should be able to comment on another comment </li>
-       <li> <b>1.1.3.19</b> Users should be able to add images  to their comments </li>
-       <li> <b>1.1.3.20</b> Users should be able to edit their comments </li>
-       <li> <b>1.1.3.21</b> Users should be able to delete their comments </li>
-       <li> <b>1.1.3.22</b> Users should be able to upvote/downvote other comments </li>
-       <li> <b>1.1.3.23</b> Users should be able to report a comment </li>
-       <li> <b>1.1.3.24</b> Users shall receive notification about the event he/she follows (notification inbox) </li>
-       <li> <b>1.1.3.25</b> Users shall receive notification when his/her comments get replied by another user (notification inbox) </li>
-       <li> <b>1.1.3.26</b> Post owners shall receive a notification from admin if their event is deleted </li>
-       <li> <b>1.1.3.27</b> Comment owners shall receive a notification from admin if their comment is deleted </li>
-       <li> <b>1.1.3.24</b> Admins shall get a notification after an event is reported </li>
-       <li> <b>1.1.3.25</b> Admins shall get a notification after a comment is reported </li>
-       <li> <b>1.1.3.26</b> Admins shall be able to delete any event (if required) </li>
-       <li> <b>1.1.3.27</b> Admins shall be able to delete any comment (if required) </li>
+       <li> 1.1.3.1 Users should be able to create online/physical events </li>
+       <li> 1.1.3.2 Users shall add a title and description for their events </li>
+       <li> 1.1.3.3 Users should be able to add images to their events </li>
+       <li> 1.1.3.4 Users should be able to add tags to their events </li>
+       <li> 1.1.3.5 Users shall add a participation link and a time  for their online events </li>
+       <li> 1.1.3.6 Users shall add location details of the event via "geotagging" and time details for their physical events </li>
+       <li> 1.1.3.7 Users should be able to edit their event details </li>
+       <li> 1.1.3.8 Users should be able to delete their event </li>
+       <li> 1.1.3.9 Users should be able to join online/physical events </li>
+       <li> 1.1.3.10 User shall see the information about the events </li>
+       <li> 1.1.3.11 Users should be able to follow events </li>
+       <li> 1.1.3.12 Users should be able to unfollow events </li>
+       <li> 1.1.3.13 Users should be able to upvote/downvote the events </li>
+       <li> 1.1.3.14 Users should be able to sort the events with respect to some/any criteria </li>
+       <li> 1.1.3.15 Users should be able to follow/unfollow events with specific tags. </li>
+       <li> 1.1.3.16 Users should be able to report an event </li>
+       <li> 1.1.3.17 Users should be able to comment about events </li>
+       <li> 1.1.3.18 Users should be able to comment on another comment </li>
+       <li> 1.1.3.19 Users should be able to add images  to their comments </li>
+       <li> 1.1.3.20 Users should be able to edit their comments </li>
+       <li> 1.1.3.21 Users should be able to delete their comments </li>
+       <li> 1.1.3.22 Users should be able to upvote/downvote other comments </li>
+       <li> 1.1.3.23 Users should be able to report a comment </li>
+       <li> 1.1.3.24 Users shall receive notification about the event he/she follows (notification inbox) </li>
+       <li> 1.1.3.25 Users shall receive notification when his/her comments get replied by another user (notification inbox) </li>
+       <li> 1.1.3.26 Post owners shall receive a notification from admin if their event is deleted </li>
+       <li> 1.1.3.27 Comment owners shall receive a notification from admin if their comment is deleted </li>
+       <li> 1.1.3.24 Admins shall get a notification after an event is reported </li>
+       <li> 1.1.3.25 Admins shall get a notification after a comment is reported </li>
+       <li> 1.1.3.26 Admins shall be able to delete any event (if required) </li>
+       <li> 1.1.3.27 Admins shall be able to delete any comment (if required) </li>
     </ul>
 </details>
 
 
-<details><summary> <b>1.1.5</b> Game Review </summary>
+<details><summary> <b>1.1.5 Game Review</b> </summary>
     <ul>
-        <li> <b>1.1.5.1</b> Game developers and event organizers shall be able to request from admins for their forum entries to be promoted</li>
-        <li> <b>1.1.5.2</b> Users shall be able to review the games</li>
-        <li> <b>1.1.5.3</b> Users shall be able to give rating to the games while writing a review</li>
-        <li> <b>1.1.5.4</b> Users shall be able to delete their own reviews</li>
-        <li> <b>1.1.5.5</b> Users should be able to edit their own reviews</li>
-        <li> <b>1.1.5.6</b> Users shall be able to upvote or downvote the reviews</li>
-        <li> <b>1.1.5.7</b> Users shall be able to add tags to their reviews</li>
-        <li> <b>1.1.5.8</b> Users shall be able to remove tags from their reviews</li>
-        <li> <b>1.1.5.9</b> Users shall be able to annotate users in their reviews </li>
-        <li> <b>1.1.5.10</b> Users shall be able to search games by their tags</li>
-        <li> <b>1.1.5.11</b> Users shall be able to search games by their name</li>
-        <li> <b>1.1.5.12</b> Users shall be able to filter reviews by their tags</li>
-        <li> <b>1.1.5.13</b> Users should be able to filter reviews by date</li>
-        <li> <b>1.1.5.14</b> Users should be able to filter reviews by upvote ratio</li>
-        <li> <b>1.1.5.15</b> Users should be able to sort reviews by date</li>
-        <li> <b>1.1.5.16</b> Users should be able to sort reviews by upvote ratio</li>
-        <li> <b>1.1.5.17</b> Admins shall be able to add games</li>
-        <li> <b>1.1.5.18</b> Admins shall be able to remove games</li>
-        <li> <b>1.1.5.19</b> Admins shall be able to add tags to a game</li>
-        <li> <b>1.1.5.20</b> Admins shall be able to access reports about the games</li>
-        <li> <b>1.1.5.21</b> Admins shall be able to access reports about the reviews</li>
-        <li> <b>1.1.5.22</b> Admins shall be able to delete all reviews</li>
+        <li> 1.1.5.1 Game developers and event organizers shall be able to request from admins for their forum entries to be promoted</li>
+        <li> 1.1.5.2 Users shall be able to review the games</li>
+        <li> 1.1.5.3 Users shall be able to give rating to the games while writing a review</li>
+        <li> 1.1.5.4 Users shall be able to delete their own reviews</li>
+        <li> 1.1.5.5 Users should be able to edit their own reviews</li>
+        <li> 1.1.5.6 Users shall be able to upvote or downvote the reviews</li>
+        <li> 1.1.5.7 Users shall be able to add tags to their reviews</li>
+        <li> 1.1.5.8 Users shall be able to remove tags from their reviews</li>
+        <li> 1.1.5.9 Users shall be able to annotate users in their reviews </li>
+        <li> 1.1.5.10 Users shall be able to search games by their tags</li>
+        <li> 1.1.5.11 Users shall be able to search games by their name</li>
+        <li> 1.1.5.12 Users shall be able to filter reviews by their tags</li>
+        <li> 1.1.5.13 Users should be able to filter reviews by date</li>
+        <li> 1.1.5.14 Users should be able to filter reviews by upvote ratio</li>
+        <li> 1.1.5.15 Users should be able to sort reviews by date</li>
+        <li> 1.1.5.16 Users should be able to sort reviews by upvote ratio</li>
+        <li> 1.1.5.17 Admins shall be able to add games</li>
+        <li> 1.1.5.18 Admins shall be able to remove games</li>
+        <li> 1.1.5.19 Admins shall be able to add tags to a game</li>
+        <li> 1.1.5.20 Admins shall be able to access reports about the games</li>
+        <li> 1.1.5.21 Admins shall be able to access reports about the reviews</li>
+        <li> 1.1.5.22 Admins shall be able to delete all reviews</li>
     </ul>
 </details>
 
 
-<details><summary> <b>1.1.6</b> Promotion</summary>
+<details><summary> <b>1.1.6 Promotion</b></summary>
     <ul>
-        <li> <b>1.1.6.1</b> Game developers and event organizers shall be able to request from admins for their forum entries to be promoted</li>
-        <li> <b>1.1.6.2</b> Forum entry that is requested to be promoted shall be linked to a corresponding game / event page</li>
-        <li> <b>1.1.6.3</b> Forum entry that is requested to be promoted should have content relevant to promotion of corresponding game / event</li>
-        <li> <b>1.1.6.4</b> Forum entries that are deemed suitable by admins shall get a Promoted tag</li>
-        <li> <b>1.1.6.5</b> Users shall be able to comment on promoted forum entries and reply to comments</li>
-        <li> <b>1.1.6.6</b> Users shall be able to upvote or downvote promoted forum entries and their comments</li>
+        <li> 1.1.6.1 Game developers and event organizers shall be able to request from admins for their forum entries to be promoted</li>
+        <li> 1.1.6.2 Forum entry that is requested to be promoted shall be linked to a corresponding game / event page</li>
+        <li> 1.1.6.3 Forum entry that is requested to be promoted should have content relevant to promotion of corresponding game / event</li>
+        <li> 1.1.6.4 Forum entries that are deemed suitable by admins shall get a Promoted tag</li>
+        <li> 1.1.6.5 Users shall be able to comment on promoted forum entries and reply to comments</li>
+        <li> 1.1.6.6 Users shall be able to upvote or downvote promoted forum entries and their comments</li>
     </ul>
 </details>
 </blockquote></details>
