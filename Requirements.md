@@ -259,7 +259,8 @@
         <li> 1.1.7.3 Forum entry that is requested to be promoted should have content relevant to promotion of corresponding game / event</li>
         <li> 1.1.7.4 Forum entries that are deemed suitable by admins shall get a Promoted tag</li>
         <li> 1.1.7.5 Users shall be able to comment on promoted forum entries and reply to comments</li>
-        <li> 1.1.7.6 Users shall be able to upvote or downvote promoted forum entries and their comments</li>
+        <li> 1.1.7.6 Users shall be able delete their comments and replies on promoted forum entries</li>
+        <li> 1.1.7.7 Users shall be able to upvote or downvote promoted forum entries and their comments</li>
     </ul>
 </details>
 </blockquote></details>
