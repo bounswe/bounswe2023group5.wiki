@@ -78,3 +78,9 @@ UnityLibrary is a comprehensive archive that will attract the attention of those
 + Milestone has been added but missions are not completed on time.
 + It's great that they created a community.
 + There are links to other useful repositories that those who want to develop games can reach.
+
+## [Brew](https://github.com/Homebrew/brew) (Harun Sami Çelik)
+The Homebrew/brew repository contains the source code for the Homebrew package manager, as well as the formulas  for thousands of software packages that can be installed and managed with Homebrew. The repository also contains documentation, issue trackers, and other resources related to the project.
++ The README file for the Homebrew repository includes links to installation instructions, documentation, contributers, and licances. 
++ The Homebrew repository does not have a wiki page, but it does include links to the official Homebrew website, which provides additional information about the project, including documentation, tutorials, and other resources.
++ Homebrew repository also has an extensive issue tracker, with over 3950 issues (3899 of which are closed). The issue tracker is well-organized, with 36 labels that are used to categorize issues based on their severity, complexity, and other factors.
