@@ -48,9 +48,11 @@ Cmpe Classroom (B4)
 | 1 | Creating Requirement Template | Ali Başaran | 20/03/2023 |  |
 | 2 | Creating Non-Functional Requirements | Arda Kabadayı / Can Uzduran | 20/03/2023 | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) |
 | 3 | Creating Template for Meeting Notes | Can Uzduran | 20/03/2023 | [#13](https://github.com/bounswe/bounswe2023group5/issues/13) |
-| 4 | Mockup Design of Events Page | Can Uzduran | 20/03/2023 | [#13](https://github.com/bounswe/bounswe2023group5/issues/13) |
-| 5 | Mockup Design of Sign Up and Login Page | Arda Kabadayı | 20/03/2023 | [#13](https://github.com/bounswe/bounswe2023group5/issues/13) |
-| 6 | Mockup Design of Profile Page | Zeynep Baydemir | 20/03/2023 | [#13](https://github.com/bounswe/bounswe2023group5/issues/13) |
+| 4 | Mockup Design of Game Review Page | Ali Başaran | 20/03/2023 | [#31](https://github.com/bounswe/bounswe2023group5/issues/31) |
+| 5 | Mockup Design of Profile Page | Zeynep Baydemir | 20/03/2023 | [#32](https://github.com/bounswe/bounswe2023group5/issues/32) |
+| 6 | Mockup Design of Sign Up and Login Page | Arda Kabadayı | 20/03/2023 | [#33](https://github.com/bounswe/bounswe2023group5/issues/33) |
+| 7 | Mockup Design of Events Page | Can Uzduran | 20/03/2023 | [#34](https://github.com/bounswe/bounswe2023group5/issues/34) |
+
 
 
 
