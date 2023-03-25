@@ -189,33 +189,33 @@
 
 <details><summary> <b>1.1.5 Event</b></summary>
     <ul>
-       <li> 1.1.5.1 Users should be able to create online/physical events </li>
+       <li> 1.1.5.1 Users shall be able to create online/physical events </li>
        <li> 1.1.5.2 Users shall add a title and description for their events </li>
-       <li> 1.1.5.3 Users should be able to add images to their events </li>
-       <li> 1.1.5.4 Users should be able to add tags to their events </li>
+       <li> 1.1.5.3 Users shall be able to add images to their events </li>
+       <li> 1.1.5.4 Users shall be able to add tags to their events </li>
        <li> 1.1.5.5 Users shall add a participation link and a time  for their online events </li>
        <li> 1.1.5.6 Users shall add location details of the event via "geotagging" and time details for their physical events </li>
-       <li> 1.1.5.7 Users should be able to edit their event details </li>
-       <li> 1.1.5.8 Users should be able to delete their event </li>
-       <li> 1.1.5.9 Users should be able to join online/physical events </li>
-       <li> 1.1.5.10 User shall see the information about the events </li>
-       <li> 1.1.5.11 Users should be able to follow events </li>
-       <li> 1.1.5.12 Users should be able to unfollow events </li>
-       <li> 1.1.5.13 Users should be able to upvote/downvote the events </li>
-       <li> 1.1.5.14 Users should be able to sort the events with respect to some/any criteria </li>
+       <li> 1.1.5.7 Users shall be able to edit their event details </li>
+       <li> 1.1.5.8 Users shall be able to delete their event </li>
+       <li> 1.1.5.9 Users shall be able to join online/physical events </li>
+       <li> 1.1.5.10 User shall be able see the information about the events </li>
+       <li> 1.1.5.11 Users shall be able to follow events </li>
+       <li> 1.1.5.12 Users shall be able to unfollow events </li>
+       <li> 1.1.5.13 Users shall be able to upvote/downvote the events </li>
+       <li> 1.1.5.14 Users shall be able to sort the events with respect to some/any criteria </li>
        <li> 1.1.5.15 Users should be able to follow/unfollow events with specific tags. </li>
-       <li> 1.1.5.16 Users should be able to report an event </li>
-       <li> 1.1.5.17 Users should be able to comment about events </li>
-       <li> 1.1.5.18 Users should be able to comment on another comment </li>
+       <li> 1.1.5.16 Users shall be able to report an event </li>
+       <li> 1.1.5.17 Users shall be able to comment about events </li>
+       <li> 1.1.5.18 Users shall be able to comment on another comment </li>
        <li> 1.1.5.19 Users should be able to add images  to their comments </li>
-       <li> 1.1.5.20 Users should be able to edit their comments </li>
-       <li> 1.1.5.21 Users should be able to delete their comments </li>
-       <li> 1.1.5.22 Users should be able to upvote/downvote other comments </li>
-       <li> 1.1.5.23 Users should be able to report a comment </li>
+       <li> 1.1.5.20 Users shall be able to edit their comments </li>
+       <li> 1.1.5.21 Users shall be able to delete their comments </li>
+       <li> 1.1.5.22 Users shall be able to upvote/downvote other comments </li>
+       <li> 1.1.5.23 Users shall be able to report a comment </li>
        <li> 1.1.5.24 Users shall receive notification about the event he/she follows (notification inbox) </li>
        <li> 1.1.5.25 Users shall receive notification when his/her comments get replied by another user (notification inbox) </li>
-       <li> 1.1.5.26 Post owners shall receive a notification from admin if their event is deleted </li>
-       <li> 1.1.5.27 Comment owners shall receive a notification from admin if their comment is deleted </li>
+       <li> 1.1.5.26 Admins shall notify post owners if their event is deleted due to reports and/or rule violations </li>
+       <li> 1.1.5.27 Admins shall notify comment owners if their comment is deleted due to reports and/or rule violations </li>
        <li> 1.1.5.24 Admins shall get a notification after an event is reported </li>
        <li> 1.1.5.25 Admins shall get a notification after a comment is reported </li>
        <li> 1.1.5.26 Admins shall be able to delete any event (if required) </li>
