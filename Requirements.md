@@ -19,7 +19,6 @@
        <li> <b> Promoter: Creator of the promoted forum page</li>
        <li> <b> Promoting: Giving a forum entry more priority</li>
        <li> <b> Public group: A group which anyone who’d like to join can join</li>
-       <li> <b> Registered user: A user who has registered to the application and has an account.</li>
        <li> <b> System: The video game review platform.</li>
        <li> <b> Tag: A descriptive keyword or phrase that is added to a post by the user who created it. It is meant to help categorize and organize the post, and make it easier for other users to find it when searching for content related to specific games, genres, or topics.</li>
        <li> <b> Upvote: A type of user feedback that indicates approval or support for a particular post or comment.</li>
@@ -182,6 +181,8 @@
         <li> 1.1.4.3.4 Guest users shall be able to sort the posts within the forum by their popularity/creation date</li>
         <li> 1.1.4.3.5 Users shall be able to filter posts based on their creation date</li>
         <li> 1.1.4.3.6 Guest users shall be able to filter posts based on their creation date</li>
+        <li> 1.1.4.3.7 Users shall be able to filter posts based on their category and tags</li>
+        <li> 1.1.4.3.8 Guest users shall be able to filter posts based on their category and tags</li>
 </ul>
 </details>
 <details><summary> <b>1.1.4.4 Forum Reporting</b> </summary>
@@ -207,6 +208,12 @@
         <li> 1.1.4.6.4 Forum moderators shall be able to review reported registered users</li>
         <li> 1.1.4.6.5 Forum moderators shall be able to flag inappropriate content</li>
         <li> 1.1.4.6.6 Forum moderators shall be able to lock posts to prevent further comments</li>
+      </ul>
+  </details>
+<details><summary> <b>1.1.4.7 Admins</b> </summary>
+     <ul>
+        <li> 1.1.4.7.1 Admins shall add forum moderators to a forum</li>
+        <li> 1.1.4.7.2 Admins shall have all the authorities forum moderators have</li>
       </ul>
   </details>
 </blockquote>
