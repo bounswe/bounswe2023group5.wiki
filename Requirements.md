@@ -249,7 +249,6 @@
 
 
 <details><summary> <b>1.1.6 Game Review</b> </summary><blockquote>
-    <details><summary><b>1.1.6.1 Users</b></summary>
         <ul>
            <li> 1.1.6.1.1 Users shall be able to review the games</li>
            <li> 1.1.6.1.2 Users shall give rating to the games while writing a review</li>
@@ -267,9 +266,6 @@
            <li> 1.1.6.1.14 Users shall be able to search reviews by user that wrote the review</li>
            <li> 1.1.6.1.15 Users shall be able to search reviews by the content</li>
         </ul>
-    </details>
-
-
 </blockquote></details>
 
 <details><summary><b>1.1.7 Promotion</b></summary><blockquote>
@@ -296,7 +292,6 @@
 </blockquote></details>
 
 <details><summary> <b>1.1.8 Games</b></summary><blockquote>
-    <details><summary> <b>1.1.8.1 Users</b></summary>
         <ul>
             <li> 1.1.8.1.1 Users shall be able to filter games by their tags</li>
             <li> 1.1.8.1.2 Users shall be able to search games by their name</li>
@@ -304,7 +299,6 @@
             <li> 1.1.8.1.4 Users shall be able to report games</li>
             <li> 1.1.8.1.5 Users should be able edit the games that they created</li>
         </ul>
-    </details>
 </blockquote></details>
 
 
