@@ -240,18 +240,15 @@
            <li> 1.1.6.1.11 Users should be able to filter reviews by upvote ratio</li>
            <li> 1.1.6.1.12 Users should be able to sort reviews by date</li>
            <li> 1.1.6.1.13 Users should be able to sort reviews by upvote ratio</li>
-           <li> 1.1.6.1.14 Users should be able to search reviews by user that wrote the review</li>
-           <li> 1.1.6.1.15 Users should be able to search reviews by the content</li>
+           <li> 1.1.6.1.14 Users shall be able to search reviews by user that wrote the review</li>
+           <li> 1.1.6.1.15 Users shall be able to search reviews by the content</li>
         </ul>
     </details>
     <details><summary><b>1.1.6.2 Admins</b></summary>
         <ul>
-            <li> 1.1.6.2.1 Admins shall be able to add games</li>
-            <li> 1.1.6.2.2 Admins shall be able to remove games</li>
-            <li> 1.1.6.2.3 Admins shall be able to add tags to a game</li>
-            <li> 1.1.6.2.4 Admins shall be able to access reports about the games</li>
-            <li> 1.1.6.2.5 Admins shall be able to access reports about the reviews</li>
-            <li> 1.1.6.2.6 Admins shall be able to delete all reviews</li>
+            <li> 1.1.6.2.1 Admins shall be able to access reports about the reviews</li>
+            <li> 1.1.6.2.2 Admins shall be able to delete all reviews</li>
+            <li> 1.1.6.2.3 Admins shall be able to change the tags of the reviews</li>
         </ul>
     </details>
 
@@ -281,13 +278,14 @@
             <li> 1.1.8.1.5 Users should be able edit the games that they created</li>
         </ul>
     </details>
-    <details><summary> <b>1.1.8.2 Moderators</b></summary>
+    <details><summary> <b>1.1.8.2 Admins</b></summary>
         <ul>
-            <li> 1.1.8.2.1 Moderators shall be able to create a game</li>
-            <li> 1.1.8.2.2 Moderators shall be able to delete a game</li>
-            <li> 1.1.8.2.3 Moderators shall see the requests to create a game</li>
-            <li> 1.1.8.2.4 Moderators shall see the reports of the games</li>
-            <li> 1.1.8.1.5 Moderators should be able edit all the games</li>
+            <li> 1.1.8.2.1 Admins shall be able to add games</li>
+            <li> 1.1.8.2.2 Admins shall be able to remove games</li>
+            <li> 1.1.8.2.3 Admins shall be able to add tags to a game</li>
+            <li> 1.1.8.2.4 Admins shall be able to access reports about the games</li>
+            <li> 1.1.8.2.5 Admins shall access the requests to create a game</li>
+            <li> 1.1.8.2.6 Admins should be able edit all the games</li>
         </ul>
     </details>
 </blockquote></details>
