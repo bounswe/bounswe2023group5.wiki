@@ -45,7 +45,7 @@
 </details>
 <details><summary><b>1.1.1.3 Sign Out</b></summary>
     <ul>
-       <li> 1.1.1.3.1 Members should be able to sign out from their account.
+       <li> 1.1.1.3.1 Users shall be able to sign out from their account.
  </li>
     </ul>
 </details>
@@ -57,9 +57,7 @@
 </details>
 <details><summary><b>1.1.1.4 Forgot Password</b></summary>
     <ul>
-       <li> 1.1.1.4.1 Users shall enter their emails to get a password reset link via email
- </li>
-        <li> 1.1.1.4.2 Users shall enter their new passwords 
+       <li> 1.1.1.4.1 Users shall enter their emails to get a password reset link via email. After clicking on the reset link, on the opened page, users shall enter their new passwords. 
  </li>
     </ul>
 </details>
@@ -210,12 +208,6 @@
         <li> 1.1.4.6.6 Forum moderators shall be able to lock posts to prevent further comments</li>
       </ul>
   </details>
-<details><summary> <b>1.1.4.7 Admins</b> </summary>
-     <ul>
-        <li> 1.1.4.7.1 Admins shall add forum moderators to a forum</li>
-        <li> 1.1.4.7.2 Admins shall have all the authorities forum moderators have</li>
-      </ul>
-  </details>
 </blockquote>
  </details>
 
@@ -247,12 +239,6 @@
        <li> 1.1.5.23 Users shall be able to report a comment </li>
        <li> 1.1.5.24 Users shall receive notification about the event he/she follows (notification inbox) </li>
        <li> 1.1.5.25 Users shall receive notification when his/her comments get replied by another user (notification inbox) </li>
-       <li> 1.1.5.26 Admins shall notify post owners if their event is deleted due to reports and/or rule violations </li>
-       <li> 1.1.5.27 Admins shall notify comment owners if their comment is deleted due to reports and/or rule violations </li>
-       <li> 1.1.5.24 Admins shall get a notification after an event is reported </li>
-       <li> 1.1.5.25 Admins shall get a notification after a comment is reported </li>
-       <li> 1.1.5.26 Admins shall be able to delete any event (if required) </li>
-       <li> 1.1.5.27 Admins shall be able to delete any comment (if required) </li>
     </ul>
 </details>
 
@@ -275,13 +261,6 @@
            <li> 1.1.6.1.13 Users should be able to sort reviews by upvote ratio</li>
            <li> 1.1.6.1.14 Users shall be able to search reviews by user that wrote the review</li>
            <li> 1.1.6.1.15 Users shall be able to search reviews by the content</li>
-        </ul>
-    </details>
-    <details><summary><b>1.1.6.2 Admins</b></summary>
-        <ul>
-            <li> 1.1.6.2.1 Admins shall be able to access reports about the reviews</li>
-            <li> 1.1.6.2.2 Admins shall be able to delete all reviews</li>
-            <li> 1.1.6.2.3 Admins shall be able to change the tags of the reviews</li>
         </ul>
     </details>
 
@@ -321,17 +300,46 @@
             <li> 1.1.8.1.5 Users should be able edit the games that they created</li>
         </ul>
     </details>
-    <details><summary> <b>1.1.8.2 Admins</b></summary>
+</blockquote></details>
+
+
+<details><summary> <b>1.1.9 Admins</b> </summary><blockquote>
+    <details><summary> <b>1.1.9.1 Forum</b></summary>
         <ul>
-            <li> 1.1.8.2.1 Admins shall be able to add games</li>
-            <li> 1.1.8.2.2 Admins shall be able to remove games</li>
-            <li> 1.1.8.2.3 Admins shall be able to add tags to a game</li>
-            <li> 1.1.8.2.4 Admins shall be able to access reports about the games</li>
-            <li> 1.1.8.2.5 Admins shall access the requests to create a game</li>
-            <li> 1.1.8.2.6 Admins should be able edit all the games</li>
+            <li> 1.1.9.1.1 Admins shall add forum moderators to a forum</li>
+            <li> 1.1.9.1.2 Admins shall have all the authorities forum moderators have</li>
         </ul>
     </details>
+    <details><summary> <b>1.1.9.2 Event</b></summary>
+        <ul>
+            <li> 1.1.9.2.1 Admins shall notify post owners if their event is deleted due to reports and/or rule violations </li>
+            <li> 1.1.9.2.2 Admins shall notify comment owners if their comment is deleted due to reports and/or rule violations </li>
+            <li> 1.1.9.2.3 Admins shall get a notification after an event is reported </li>
+            <li> 1.1.9.2.4 Admins shall get a notification after a comment is reported </li>
+            <li> 1.1.9.2.5 Admins shall be able to delete any event (if required) </li>
+            <li> 1.1.9.2.6 Admins shall be able to delete any comment (if required) </li>
+        </ul>
+    </details>
+    <details><summary> <b>1.1.9.3 Game Review</b></summary>
+        <ul>
+            <li> 1.1.9.3.1 Admins shall be able to access reports about the reviews</li>
+            <li> 1.1.9.3.2 Admins shall be able to delete all reviews</li>
+            <li> 1.1.9.3.3 Admins shall be able to change the tags of the reviews</li>
+        </ul>
+    </details>
+    <details><summary> <b>1.1.9.4 Games</b></summary>
+        <ul>
+            <li> 1.1.9.4.1 Admins shall be able to add games</li>
+            <li> 1.1.9.4.2 Admins shall be able to remove games</li>
+            <li> 1.1.9.4.3 Admins shall be able to add tags to a game</li>
+            <li> 1.1.9.4.4 Admins shall be able to access reports about the games</li>
+            <li> 1.1.9.4.5 Admins shall access the requests to create a game</li>
+            <li> 1.1.9.4.6 Admins should be able edit all the games</li>
+        </ul>
+    </details>
+    
 </blockquote></details>
+
 </blockquote></details>
 
 <details><summary><h3>1.2 System Requirements</h3></summary><blockquote>
