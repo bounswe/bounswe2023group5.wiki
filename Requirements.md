@@ -250,21 +250,21 @@
 
 <details><summary> <b>1.1.6 Game Review</b> </summary><blockquote>
         <ul>
-           <li> 1.1.6.1.1 Users shall be able to review the games</li>
-           <li> 1.1.6.1.2 Users shall give rating to the games while writing a review</li>
-           <li> 1.1.6.1.3 Users shall be able to delete their own reviews</li>
-           <li> 1.1.6.1.4 Users should be able to edit their own reviews</li>
-           <li> 1.1.6.1.5 Users shall be able to upvote or downvote the reviews</li>
-           <li> 1.1.6.1.6 Users shall be able to add tags to their reviews</li>
-           <li> 1.1.6.1.7 Users shall be able to remove tags from their reviews</li>
-           <li> 1.1.6.1.8 Users shall be able to annotate users in their reviews </li>
-           <li> 1.1.6.1.9 Users shall be able to filter reviews by their tags</li>
-           <li> 1.1.6.1.10 Users should be able to filter reviews by date</li>
-           <li> 1.1.6.1.11 Users should be able to filter reviews by upvote ratio</li>
-           <li> 1.1.6.1.12 Users should be able to sort reviews by date</li>
-           <li> 1.1.6.1.13 Users should be able to sort reviews by upvote ratio</li>
-           <li> 1.1.6.1.14 Users shall be able to search reviews by user that wrote the review</li>
-           <li> 1.1.6.1.15 Users shall be able to search reviews by the content</li>
+           <li> 1.1.6.1 Users shall be able to review the games</li>
+           <li> 1.1.6.2 Users shall give rating to the games while writing a review</li>
+           <li> 1.1.6.3 Users shall be able to delete their own reviews</li>
+           <li> 1.1.6.4 Users should be able to edit their own reviews</li>
+           <li> 1.1.6.5 Users shall be able to upvote or downvote the reviews</li>
+           <li> 1.1.6.6 Users shall be able to add tags to their reviews</li>
+           <li> 1.1.6.7 Users shall be able to remove tags from their reviews</li>
+           <li> 1.1.6.8 Users shall be able to annotate users in their reviews </li>
+           <li> 1.1.6.9 Users shall be able to filter reviews by their tags</li>
+           <li> 1.1.6.10 Users should be able to filter reviews by date</li>
+           <li> 1.1.6.11 Users should be able to filter reviews by upvote ratio</li>
+           <li> 1.1.6.12 Users should be able to sort reviews by date</li>
+           <li> 1.1.6.13 Users should be able to sort reviews by upvote ratio</li>
+           <li> 1.1.6.14 Users shall be able to search reviews by user that wrote the review</li>
+           <li> 1.1.6.15 Users shall be able to search reviews by the content</li>
         </ul>
 </blockquote></details>
 
@@ -293,11 +293,11 @@
 
 <details><summary> <b>1.1.8 Games</b></summary><blockquote>
         <ul>
-            <li> 1.1.8.1.1 Users shall be able to filter games by their tags</li>
-            <li> 1.1.8.1.2 Users shall be able to search games by their name</li>
-            <li> 1.1.8.1.3 Users shall request to create a game</li>
-            <li> 1.1.8.1.4 Users shall be able to report games</li>
-            <li> 1.1.8.1.5 Users should be able edit the games that they created</li>
+            <li> 1.1.8.1 Users shall be able to filter games by their tags</li>
+            <li> 1.1.8.2 Users shall be able to search games by their name</li>
+            <li> 1.1.8.3 Users shall request to create a game</li>
+            <li> 1.1.8.4 Users shall be able to report games</li>
+            <li> 1.1.8.5 Users should be able edit the games that they created</li>
         </ul>
 </blockquote></details>
 
