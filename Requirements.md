@@ -86,15 +86,15 @@
 <details><summary><b>1.1.3 Group</b></summary><blockquote>
 <details><summary><b>1.1.3.1 Group Creation</b></summary>
     <ul>
-       <li> 1.1.3.1.1 Users should be able to create a group </li>
+       <li> 1.1.3.1.1 Users shall be able to create a group </li>
        <li> 1.1.3.1.2 Users shall add a title to the group </li>
        <li> 1.1.3.1.3 Users shall add a description to the group to convey information like the aim of the group and expectation from members
  </li>
-       <li> 1.1.3.1.4 Users should be able to add group tags to the group </li>
-       <li> 1.1.3.1.5 Users should be able to choose a game to be associated with the group</li>
+       <li> 1.1.3.1.4 Users shall be able to add group tags to the group </li>
+       <li> 1.1.3.1.5 Users shall be able to choose a game to be associated with the group</li>
        <li> 1.1.3.1.6 Users shall choose the membership policy of the group (private, public)
  </li>
-       <li> 1.1.3.1.7 Users should be able to choose a member quota for the group
+       <li> 1.1.3.1.7 Users shall be able to choose a member quota for the group
  </li>
 </ul>
 </details>
@@ -102,49 +102,49 @@
     <ul>
        <li> 1.1.3.2.1 Users shall view a list of groups
  </li>
-       <li> 1.1.3.2.2 Users should be able to filter groups by name </li>
-       <li> 1.1.3.2.3 Users should be able to filter groups by tag
+       <li> 1.1.3.2.2 Users shall be able to filter groups by name </li>
+       <li> 1.1.3.2.3 Users shall be able to filter groups by tag
 </li>
-       <li> 1.1.3.2.4 Users should be able to filter groups by game
+       <li> 1.1.3.2.4 Users shall be able to filter groups by game
  </li>
-       <li> 1.1.3.2.5 Users should be able to filter groups by membership policy
+       <li> 1.1.3.2.5 Users shall be able to filter groups by membership policy
 
  </li>
-       <li> 1.1.3.2.6 Users should be able to sort groups by popularity
+       <li> 1.1.3.2.6 Users shall be able to sort groups by popularity
 
  </li>
-       <li> 1.1.3.2.7 Users should be able to sort groups by creation date </li>
-       <li> 1.1.3.2.8 Users should be able to sort groups by relevance</li>
+       <li> 1.1.3.2.7 Users shall be able to sort groups by creation date </li>
+       <li> 1.1.3.2.8 Users shall be able to sort groups by relevance</li>
 </ul>
 </details>
 <details><summary><b>1.1.3.3 Group Membership</b></summary>
     <ul>
-       <li> 1.1.3.3.1 Users should be able to enter a public group if there is no quota restriction
+       <li> 1.1.3.3.1 Users shall be able to enter a public group if there is no quota restriction
 
  </li>
-       <li> 1.1.3.3.2 Users should be able to apply to the groups that requires an application process
+       <li> 1.1.3.3.2 Users shall be able to apply to the groups that requires an application process
 
  </li>
-       <li> 1.1.3.3.3 Users should be able to provide additional information with their application
+       <li> 1.1.3.3.3 Users shall be able to provide additional information with their application
 
  </li>
-       <li> 1.1.3.3.4 Users should be able to leave groups whenever they want
+       <li> 1.1.3.3.4 Users shall be able to leave groups whenever they want
  </li>
 </ul>
 </details>
 <details><summary><b>1.1.3.4 Group Moderation</b></summary>
     <ul>
        <li> 1.1.3.4.1 Users shall be granted a moderator role after creating a group</li>
-       <li> 1.1.3.4.2 Users should be able to give moderator role to other members</li>
-       <li> 1.1.3.4.3 Users should be able to give up their moderator role </li>
+       <li> 1.1.3.4.2 Moderators shall be able to give moderator role to other members</li>
+       <li> 1.1.3.4.3 Moderators shall be able to give up their moderator role </li>
        <li> 1.1.3.4.4 Moderators of the private groups shall review applications 
 </li>
-       <li> 1.1.3.4.5 Moderators of the private groups should be able to accept applications 
+       <li> 1.1.3.4.5 Moderators of the private groups shall be able to accept applications 
 </li>
-       <li> 1.1.3.4.6 Moderators of the private groups should be able to reject applications 
+       <li> 1.1.3.4.6 Moderators of the private groups shall be able to reject applications 
 </li>
-       <li> 1.1.3.4.7 Moderators should be able to ban users</li>
-       <li> 1.1.3.4.8 Moderators should be able to view reports created by group members</li>
+       <li> 1.1.3.4.7 Moderators shall be able to ban users</li>
+       <li> 1.1.3.4.8 Moderators shall be able to view reports created by group members</li>
  </ul>
 </details>
  </ul>
