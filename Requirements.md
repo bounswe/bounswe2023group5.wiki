@@ -150,7 +150,7 @@
  </ul>
 </details>
 
-<details><summary> <b>1.1.4 Forum </b> </summary>
+<details><summary> <b>1.1.4 Forum </b> </summary> <blockquote>
 <details><summary> <b>1.1.4.1 Forum Posting</b> </summary>
       <ul>
         <li> 1.1.4.1.1 Users shall be able to create new posts within the forum</li>
@@ -209,6 +209,7 @@
         <li> 1.1.4.6.6 Forum moderators shall be able to lock posts to prevent further comments</li>
       </ul>
   </details>
+</blockquote>
  </details>
 
 
