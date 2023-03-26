@@ -2,12 +2,15 @@
 <div>
     <ul>
        <li> <b> Comment: Responses given by registered users to a post.</li>
+       <li> <b> Comment Owner: User that composed the relevant comment(s) </li>
        <li> <b> Downvote: A type of user feedback that indicates disapproval or dissatisfaction with a particular post or comment.</li>
+       <li> <b> Event: A planned public or social occasion that may occur online or physical (offline)</li>
        <li> <b> Event Organizer: The person or company that created an event page.</li>
        <li> <b> Forum Entry: A page where user posts some content and other users rate and comment on it.</li>
        <li> <b> Forum Page: The page where all forum entries for related game resides.</li>
        <li> <b> Forum: A section of the platform where users can create and participate in discussions about various topics related to gaming.</li>
        <li> <b> Game Developer: The person or company that developed at least one game which is registered on the platform</li>
+       <li> <b> GeoTagging: the process of adding geographical identification to various media such as videos, photos or websites </li>
        <li> <b> Group member: A participant in the group.</li>
        <li> <b> Group moderator: A group member with extra powers that concern group membership and moderation.</li>
        <li> <b> Group tag: A predefined identifier used to categorize groups.</li>
@@ -15,10 +18,12 @@
        <li> <b> Guest user: A user who has not signed up to the system.</li>
        <li> <b> Moderator: A user who is responsible for overseeing and maintaining a specific forum.</li>
        <li> <b> Post: A unit of content that allows users to share their knowledge, opinions, and experiences related to gaming, and to engage with other like-minded individuals in a discussion about their favorite games.</li>
+       <li> <b> Post Owner: User that created the relevant post(s) </li>
        <li> <b> Private group: A group which can limit people who can join by an application process.</li>
        <li> <b> Promoter: Creator of the promoted forum page</li>
        <li> <b> Promoting: Giving a forum entry more priority</li>
        <li> <b> Public group: A group which anyone who’d like to join can join</li>
+       <li> <b> Report: Activity that is constituted by a user that wants to acknowledge admins that a post or comment does not follow application and/or community standards and violates predetermined rules about moral aspects </li>
        <li> <b> System: The video game review platform.</li>
        <li> <b> Tag: A descriptive keyword or phrase that is added to a post by the user who created it. It is meant to help categorize and organize the post, and make it easier for other users to find it when searching for content related to specific games, genres, or topics.</li>
        <li> <b> Upvote: A type of user feedback that indicates approval or support for a particular post or comment.</li>
