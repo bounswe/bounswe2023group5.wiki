@@ -281,18 +281,28 @@
 
 </blockquote></details>
 
-
-<details><summary> <b>1.1.7 Promotion</b></summary>
-    <ul>
-        <li> 1.1.7.1 Game developers and event organizers shall be able to request from admins for their forum entries to be promoted</li>
-        <li> 1.1.7.2 Forum entry that is requested to be promoted shall be linked to a corresponding game / event page</li>
-        <li> 1.1.7.3 Forum entry that is requested to be promoted should have content relevant to promotion of corresponding game / event</li>
-        <li> 1.1.7.4 Forum entries that are deemed suitable by admins shall get a Promoted tag</li>
-        <li> 1.1.7.5 Users shall be able to comment on promoted forum entries and reply to comments</li>
-        <li> 1.1.7.6 Users shall be able delete their comments and replies on promoted forum entries</li>
-        <li> 1.1.7.7 Users shall be able to upvote or downvote promoted forum entries and their comments</li>
-    </ul>
-</details>
+<details><summary><b>1.1.7 Promotion</b></summary><blockquote>
+    <details><summary><b>1.1.7.1 Forum Promotion</b></summary>
+        <ul>
+            <li> 1.1.7.1.1 Users should be able to request from admins for their forum entries to be promoted</li>
+            <li> 1.1.7.1.2 Users should be able to comment on promoted forum entries and reply to the comments</li>
+            <li> 1.1.7.1.3 Users should be able to upvote / downvote promoted forum entries</li>
+            <li> 1.1.7.1.4 Users should be able to see if a forum entry is promoted or not</li>
+        </ul>
+    </details>
+    <details><summary><b>1.1.7.2 Game Promotion</b></summary>
+        <ul>
+            <li> 1.1.7.2.1 Game developers shall be able to request from admins for their game pages to be promoted</li>
+            <li> 1.1.7.2.2 Users should be able to see if a game is promoted or not</li>
+        </ul>    
+    </details>
+    <details><summary><b>1.1.7.3 Event Promotion</b></summary>
+        <ul>
+            <li> 1.1.7.3.1 Event organizors shall be able to request from admins for their event pages to be promoted  </li>
+            <li> 1.1.7.3.2 Users should be able to see if an event is promoted or not</li>
+        </ul>
+    </details>
+</blockquote></details>
 
 <details><summary> <b>1.1.8 Games</b></summary><blockquote>
     <details><summary> <b>1.1.8.1 Users</b></summary>
