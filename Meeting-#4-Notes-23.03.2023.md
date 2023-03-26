@@ -46,8 +46,8 @@ Cmpe Classroom (B4)
 | # | Details | Assignee(s) | Due | Corresponding Issue(s) |
 |:-:|:--------|:-----------:|:---:|:-----------------------|
 | 1 | Mockup Design of Home Page | Alperen Bırçak | 27/03/2023 | |
-| 2 | Mockup Design of Forum Page | Ali Başaran | 27/03/2023 |  |
-| 3 | Mockup Design of Games Page | Ali Başaran | 27/03/2023 |  |
+| 2 | Mockup Design of Forum Page | Ali Başaran | 27/03/2023 | [#38](https://github.com/bounswe/bounswe2023group5/issues/38)  |
+| 3 | Mockup Design of Games Page | Ali Başaran | 27/03/2023 | [#39](https://github.com/bounswe/bounswe2023group5/issues/39)  |
 | 4 | Mockup Design of Create Event Page | Can Uzduran / Bilal Atım | 27/03/2023 |  |
 | 5 | Mockup Design of Create Group Page| Çisel Zümbül / Alperen Bırçak | 27/03/2023 |  |
 | 6 | Mockup Design of Forum Post Details Page| Ege Ekşi / Halis Bal | 27/03/2023 |  |
