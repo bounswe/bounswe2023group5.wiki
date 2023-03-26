@@ -45,7 +45,7 @@ Cmpe Classroom (B4)
 
 | # | Details | Assignee(s) | Due | Corresponding Issue(s) |
 |:-:|:--------|:-----------:|:---:|:-----------------------|
-| 1 | Creating Requirement Template | Ali Başaran | 20/03/2023 |  |
+| 1 | Creating Requirement Template | Ali Başaran | 20/03/2023 | [#22](https://github.com/bounswe/bounswe2023group5/issues/22) |
 | 2 | Creating Non-Functional Requirements | Arda Kabadayı / Can Uzduran | 20/03/2023 | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) |
 | 3 | Creating Template for Meeting Notes | Can Uzduran | 20/03/2023 | [#13](https://github.com/bounswe/bounswe2023group5/issues/13) |
 | 4 | Mockup Design of Game Review Page | Ali Başaran | 20/03/2023 | [#31](https://github.com/bounswe/bounswe2023group5/issues/31) |
