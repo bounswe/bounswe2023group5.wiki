@@ -337,9 +337,11 @@
 
 <details><summary><b>1.2.5 Promotion</b></summary>
     <ul>
-       <li> 1.2.5.1 System shall ensure that promoted forum entries shall have a higher priority in users' homepages regardless of their rating / popularity </li>
-       <li> 1.2.5.2 System shall ensure that promoted forum entries shall be pinned to top of the related forum page </li>
-       <li> 1.2.5.3 System shall ensure that after a predefined time the priority effect shall be expired </li>
+       <li> 1.2.5.1 System shall ensure that promoted forum entries and events will have higher priority in users' homepages regardless of their rating / popularity </li>
+       <li> 1.2.5.2 System shall ensure that promoted forum entries will be pinned to top of the related forum page </li>
+       <li> 1.2.5.3 System shall ensure that promoted events will be pinned to top of the events page </li> 
+       <li> 1.2.5.4 System shall ensure that promoted games will be pinned to top of the games page </li> 
+       <li> 1.2.5.5 System shall ensure that after a predefined time, the priority effect will be expired </li>
     </ul>
 </details>
 
