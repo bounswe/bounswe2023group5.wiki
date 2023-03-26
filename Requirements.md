@@ -151,40 +151,65 @@
 </details>
 
 <details><summary> <b>1.1.4 Forum </b> </summary>
+<details><summary> <b>1.1.4.1 Forum Posting</b> </summary>
       <ul>
-        <li> 1.1.4.1 Registered users shall be able to create new posts within the forum</li>
-        <li> 1.1.4.2 Registered users shall be able to select a category for the post</li>
-        <li> 1.1.4.3 Registered users shall be able to provide a title for the post</li>
-        <li> 1.1.4.4 Registered users shall be able to provide a description for the post</li>
-        <li> 1.1.4.5 Registered users shall be able to add tags to their posts</li>
-        <li> 1.1.4.6 Registered users shall be able to update their posts</li>
-        <li> 1.1.4.7 Registered users shall be able to delete their posts</li>
-        <li> 1.1.4.8 Registered users shall be able to vote on posts</li>
-        <li> 1.1.4.9 Registered users shall be able to embed images or videos to their posts</li>
-        <li> 1.1.4.10 Registered users shall be able to create a comment in a post</li>
-        <li> 1.1.4.11 Registered users shall be able to update their comments</li>
-        <li> 1.1.4.12 Registered users shall be able to delete their comments</li>
-        <li> 1.1.4.13 Registered users shall be able to vote on comments</li>
-        <li> 1.1.4.14 Registered users shall be able to embed images or videos to their comments</li>
-        <li> 1.1.4.15 Registered users shall be able to reply to comments made by others on a post</li>
-        <li> 1.1.4.16 Users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
-        <li> 1.1.4.17 Users shall be able to sort the posts within the forum by their popularity/creation date</li>
-        <li> 1.1.4.18 Users shall be able to filter posts based on their creation date</li>
-        <li> 1.1.4.19 Registered users shall be able to block other users</li>
-        <li> 1.1.4.20 Registered users shall be able to report posts to admins</li>
-        <li> 1.1.4.21 Registered users shall be able to report comments to admins</li>
-        <li> 1.1.4.22 Registered users shall be able to subscribe to a game forum</li>
-        <li> 1.1.4.23 Registered users shall be able to see their notifications in their inbox</li>
-        <li> 1.1.4.24 Registered users shall receive a notification when a new post is posted in a subscribed forum</li>
-        <li> 1.1.4.25 Registered users shall receive a notification when there is a new reply in their posts/comments</li>
-        <li> 1.1.4.26 Moderators shall be able to delete posts</li>
-        <li> 1.1.4.27 Moderators shall be able to delete comments</li>
-        <li> 1.1.4.28 Moderators shall be able to ban registered users</li>
-        <li> 1.1.4.29 Moderators shall be able to review reported registered users</li>
-        <li> 1.1.4.30 Moderators shall be able to flag inappropriate content</li>
-        <li> 1.1.4.31 Moderators shall be able to lock posts to prevent further comments</li>
+        <li> 1.1.4.1.1 Users shall be able to create new posts within the forum</li>
+        <li> 1.1.4.1.2 Users shall be able to select a category for the post</li>
+        <li> 1.1.4.1.3 Users shall be able to provide a title for the post</li>
+        <li> 1.1.4.1.4 Users shall be able to provide a description for the post</li>
+        <li> 1.1.4.1.5 Users shall be able to add tags to their posts</li>
+        <li> 1.1.4.1.6 Users shall be able to update their posts</li>
+        <li> 1.1.4.1.7 Users shall be able to delete their posts</li>
+        <li> 1.1.4.1.8 Users shall be able to vote on posts</li>
+        <li> 1.1.4.1.9 Users shall be able to embed images or videos to their posts</li>
+     </ul>
+</details>
+<details><summary> <b>1.1.4.2 Forum Commenting</b> </summary>
+     <ul>
+        <li> 1.1.4.2.1 Users shall be able to create a comment in a post</li>
+        <li> 1.1.4.2.2 Users shall be able to update their comments</li>
+        <li> 1.1.4.2.3 Users shall be able to delete their comments</li>
+        <li> 1.1.4.2.4 Users shall be able to vote on comments</li>
+        <li> 1.1.4.2.5 Users shall be able to embed images or videos to their comments</li>
+        <li> 1.1.4.2.6 Users shall be able to reply to comments made by others on a post</li>
+</ul>
+</details>
+<details><summary> <b>1.1.4.3 Forum Search</b> </summary>
+     <ul>
+        <li> 1.1.4.3.1 Users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
+        <li> 1.1.4.3.2 Guest users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
+        <li> 1.1.4.3.3 Users shall be able to sort the posts within the forum by their popularity/creation date</li>
+        <li> 1.1.4.3.4 Guest users shall be able to sort the posts within the forum by their popularity/creation date</li>
+        <li> 1.1.4.3.5 Users shall be able to filter posts based on their creation date</li>
+        <li> 1.1.4.3.6 Guest users shall be able to filter posts based on their creation date</li>
+</ul>
+</details>
+<details><summary> <b>1.1.4.4 Forum Reporting</b> </summary>
+     <ul>
+        <li> 1.1.4.4.1 Users shall be able to block other users</li>
+        <li> 1.1.4.4.2 Users shall be able to report posts to admins</li>
+        <li> 1.1.4.4.3 Users shall be able to report comments to admins</li>
+</ul>
+</details>
+<details><summary> <b>1.1.4.5 Forum Subscription</b> </summary>
+     <ul>
+        <li> 1.1.4.5.1 Users shall be able to subscribe to a game forum</li>
+        <li> 1.1.4.5.2 Users shall be able to see their notifications in their inbox</li>
+        <li> 1.1.4.5.3 Users shall receive a notification when a new post is posted in a subscribed forum</li>
+        <li> 1.1.4.5.4 Users shall receive a notification when there is a new reply in their posts/comments</li>
+</ul>
+</details>
+<details><summary> <b>1.1.4.6 Forum Moderation</b> </summary>
+     <ul>
+        <li> 1.1.4.6.1 Forum moderators shall be able to delete posts</li>
+        <li> 1.1.4.6.2 Forum moderators shall be able to delete comments</li>
+        <li> 1.1.4.6.3 Forum moderators shall be able to ban registered users</li>
+        <li> 1.1.4.6.4 Forum moderators shall be able to review reported registered users</li>
+        <li> 1.1.4.6.5 Forum moderators shall be able to flag inappropriate content</li>
+        <li> 1.1.4.6.6 Forum moderators shall be able to lock posts to prevent further comments</li>
       </ul>
   </details>
+ </details>
 
 
 <details><summary> <b>1.1.5 Event</b></summary>
