@@ -11,6 +11,13 @@
 
 ## 🎓 Who We Are
 
+<p align="center">
+  <a href = "https://user-images.githubusercontent.com/100769724/228056208-ba4f8924-6b32-40a8-85a1-738d7f90ed31.jpg">
+    <img src="https://user-images.githubusercontent.com/100769724/228056208-ba4f8924-6b32-40a8-85a1-738d7f90ed31.jpg">
+  </a>
+</p>
+
+
 &nbsp;&nbsp; We are students who are currently taking Cmpe 352, grouped together so that we can achieve greatness. You can learn more about our group members from the relevant pages below.
 
 - [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
