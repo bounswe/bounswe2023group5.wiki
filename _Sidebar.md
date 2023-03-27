@@ -20,7 +20,8 @@
 ***
 
 ### 🪧 Mock Up
-* [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up) 
+* [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
+* [Events (Main) Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Main-Page-Mock-Up#events)
 
 ***
 
