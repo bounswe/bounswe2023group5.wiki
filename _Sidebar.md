@@ -1,11 +1,6 @@
 ### [🏠Home](https://github.com/bounswe/bounswe2023group5/wiki) 
 ***
 
-
-### 📚 Research
-* [Repository Research](https://github.com/bounswe/bounswe2023group5/wiki/Repository-Research) 
-***
-
 ### 💻 Meeting Notes 
 <details close>
 <summary>Cmpe 352</summary>
@@ -15,10 +10,23 @@
 * [Meeting #3 - 16.03.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%233-Notes---16.03.2023)
 * [Meeting #4 - 23.03.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%234-Notes-23.03.2023)
 
-
-
 </details>
 
+***
+
+### 📝 Requirements
+* [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
+
+***
+
+### 🪧 Mock Up
+* [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Repository-Research) 
+
+***
+
+
+### 📚 Research
+* [Repository Research](https://github.com/bounswe/bounswe2023group5/wiki/Repository-Research) 
 ***
 
 ### 📑 Templates
@@ -26,7 +34,5 @@
 * [Personal Information Template](https://github.com/bounswe/bounswe2023group5/wiki/Personal-Information-Page-Template)
 * [Meeting Note Template](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-Note-Template)
 
-***
 
-### Requirements
-* [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
+
