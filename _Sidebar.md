@@ -20,7 +20,7 @@
 ***
 
 ### 🪧 Mock Up
-* [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Repository-Research) 
+* [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up) 
 
 ***
 
