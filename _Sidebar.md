@@ -24,6 +24,7 @@
 * [Events (Main) Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Main-Page-Mock-Up#events)
 * [Game Reviews Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Game-Reviews-Mockup)
 * [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
+* [Profile Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Profile-Page-Mockup)
 
 ***
 
