@@ -1,0 +1,32 @@
+<details><summary><h3>Game Forum</h3></summary><blockquote>
+<details><summary><b>Web</b></summary>
+
+<br>
+
+<img width="616" alt="Screen Shot 2023-03-28 at 11 09 11" src="https://user-images.githubusercontent.com/83141387/228172928-b4b79138-50e6-4b5b-9935-e7bf59ad079c.png">
+
+</details>
+<details><summary><b>Mobile</b></summary>
+  <br>
+<img width="278" alt="Screen Shot 2023-03-28 at 11 09 21" src="https://user-images.githubusercontent.com/83141387/228173055-6e069645-58c9-4ca2-b51a-3de830b38186.png">
+
+</details>
+</details>
+
+<details><summary><h3>Create Post</h3></summary><blockquote>
+<details><summary><b>Web</b></summary>
+
+<br>
+<img width="724" alt="Screen Shot 2023-03-28 at 11 09 31" src="https://user-images.githubusercontent.com/83141387/228173094-aa23b267-d758-4e39-bba7-58d645e31f52.png">
+
+
+</details>
+<details><summary><b>Mobile</b></summary>
+  <br>
+
+<img width="206" alt="Screen Shot 2023-03-28 at 11 09 37" src="https://user-images.githubusercontent.com/83141387/228173121-2191ad83-0988-480d-a2c1-8509e36453d6.png">
+
+
+
+
+
