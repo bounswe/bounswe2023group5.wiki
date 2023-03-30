@@ -25,8 +25,24 @@
   <br>
 
 <img width="206" alt="Screen Shot 2023-03-28 at 11 09 37" src="https://user-images.githubusercontent.com/83141387/228173121-2191ad83-0988-480d-a2c1-8509e36453d6.png">
+</details>
+</details>
+
+<details><summary><h3>Post Detail</h3></summary><blockquote>
+<details><summary><b>Web</b></summary>
+
+<br>
+<img width="724" alt="" src="https://user-images.githubusercontent.com/102464921/228777014-09f9e8bf-997c-4d82-a036-a81e8c979d80.png">
 
 
+
+
+</details>
+<details><summary><b>Mobile</b></summary>
+  <br>
+<img width="206" alt="" src="https://user-images.githubusercontent.com/102464921/228777322-5d542dad-862d-400b-8878-fd39743d78e1.png">
+</details>
+</details>
 
 
 
