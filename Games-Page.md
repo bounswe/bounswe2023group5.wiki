@@ -3,13 +3,14 @@
 
 <br>
 
-![Ekran görüntüsü 2023-04-03 180904](https://user-images.githubusercontent.com/75089029/229553115-a09ffc10-1bac-4453-979b-007a35244242.png)
+![Games Overview Web](https://user-images.githubusercontent.com/75089029/229562474-6e6a8fd7-1f8b-481b-99a3-2401590c7855.png)
+
 </details>
 
 <details><summary><b>Mobile</b></summary>
   <br>
 
-![Ekran görüntüsü 2023-04-03 180937](https://user-images.githubusercontent.com/75089029/229553466-67d48973-2a4d-4b89-b2c1-63f4073e2456.png)
+![Games Overview Mobile](https://user-images.githubusercontent.com/75089029/229553466-67d48973-2a4d-4b89-b2c1-63f4073e2456.png)
 </details>
 
 </details>
@@ -19,13 +20,15 @@
 
 <br>
 
-![Ekran görüntüsü 2023-04-03 181518](https://user-images.githubusercontent.com/75089029/229553596-a0c354f8-76eb-4980-a934-cbc4ae61c8de.png)
+![Game Details Web](https://user-images.githubusercontent.com/75089029/229562675-7f6e4c42-19a3-4b16-8219-0995b61b9542.png)
+
 </details>
 
 <details><summary><b>Mobile</b></summary>
   <br>
 
-![Ekran görüntüsü 2023-04-03 181539](https://user-images.githubusercontent.com/75089029/229553667-11050730-8843-4286-ac5c-1dfbb369270d.png)
+![Game Details Mobile](https://user-images.githubusercontent.com/75089029/229562774-a38f8151-02db-4512-8f0b-7ad7612bdad6.png)
+
 </details>
 </details>
 
