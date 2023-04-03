@@ -132,6 +132,8 @@
  </li>
        <li> 1.1.3.3.4 Users shall be able to leave groups whenever they want
  </li>
+       <li> 1.1.3.3.5 Users shall get a notification when they are banned from a group</li>
+       <li> 1.1.3.3.5 Users shall get a notification when their application to a private group has been accepted</li>
 </ul>
 </details>
 <details><summary><b>1.1.3.4 Group Moderation</b></summary>
@@ -147,6 +149,7 @@
 </li>
        <li> 1.1.3.4.7 Moderators shall be able to ban users</li>
        <li> 1.1.3.4.8 Moderators shall be able to view reports created by group members</li>
+       <li> 1.1.3.4.9 Moderators shall get a notification when there is a new application to the private group</li>
  </ul>
 </details>
  </ul>
