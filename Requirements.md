@@ -263,23 +263,39 @@
 
 
 <details><summary> <b>1.1.6 Game Review</b> </summary><blockquote>
+    <details><summary> <b>1.1.6.1 Reviews</b> </summary><blockquote>
         <ul>
-           <li> 1.1.6.1 Users shall be able to review the games</li>
-           <li> 1.1.6.2 Users shall give rating to the games while writing a review</li>
-           <li> 1.1.6.3 Users shall be able to delete their own reviews</li>
-           <li> 1.1.6.4 Users should be able to edit their own reviews</li>
-           <li> 1.1.6.5 Users shall be able to upvote or downvote the reviews</li>
-           <li> 1.1.6.6 Users shall be able to add tags to their reviews</li>
-           <li> 1.1.6.7 Users shall be able to remove tags from their reviews</li>
-           <li> 1.1.6.8 Users shall be able to annotate users in their reviews </li>
-           <li> 1.1.6.9 Users shall be able to filter reviews by their tags</li>
-           <li> 1.1.6.10 Users should be able to filter reviews by date</li>
-           <li> 1.1.6.11 Users should be able to filter reviews by upvote ratio</li>
-           <li> 1.1.6.12 Users should be able to sort reviews by date</li>
-           <li> 1.1.6.13 Users should be able to sort reviews by upvote ratio</li>
-           <li> 1.1.6.14 Users shall be able to search reviews by user that wrote the review</li>
-           <li> 1.1.6.15 Users shall be able to search reviews by the content</li>
+           <li> 1.1.6.1.1 Users shall be able to review the games</li>
+           <li> 1.1.6.1.2 Users shall give rating to the games while writing a review</li>
+           <li> 1.1.6.1.3 Users shall be able to delete their own reviews</li>
+           <li> 1.1.6.1.4 Users should be able to edit their own reviews</li>
+           <li> 1.1.6.1.5 Users shall be able to upvote or downvote the reviews</li>
+           <li> 1.1.6.1.6 Users shall be able to add tags to their reviews</li>
+           <li> 1.1.6.1.7 Users shall be able to remove tags from their reviews</li>
+           <li> 1.1.6.1.8 Users shall be able to annotate users in their reviews </li>
         </ul>
+    </blockquote></details>
+    <details><summary> <b>1.1.6.2 Search</b> </summary><blockquote>
+        <ul>
+           <li> 1.1.6.2.1 Users shall be able to search reviews by user that wrote the review</li>
+           <li> 1.1.6.2.2 Users shall be able to search reviews by the content</li>
+        </ul>
+    </blockquote></details>
+    <details><summary> <b>1.1.6.3 Filter</b> </summary><blockquote>
+        <ul>
+           <li> 1.1.6.3.1 Users shall be able to filter reviews by their tags</li>
+           <li> 1.1.6.3.2 Users should be able to filter reviews by date</li>
+           <li> 1.1.6.3.3 Users should be able to filter reviews by upvote ratio</li>
+        </ul>
+    </blockquote></details>
+    <details><summary> <b>1.1.6.4 Sort</b> </summary><blockquote>
+        <ul>
+           <li> 1.1.6.4.1 Users should be able to sort reviews by date</li>
+           <li> 1.1.6.4.2 Users should be able to sort reviews by upvote ratio</li>
+        </ul>
+    </blockquote></details>
+           
+
 </blockquote></details>
 
 <details><summary><b>1.1.7 Promotion</b></summary><blockquote>
