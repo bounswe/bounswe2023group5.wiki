@@ -43,3 +43,19 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 
 ***
 
+<details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
+<details><summary>Week 1</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Adding introductory meeting notes| Documentation | [#1](https://github.com/bounswe/bounswe2023group5/issues/1) |
+| Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) |
+| Selecting a Brainstorming Platform and Setting Up the Environment| Discussion | [#11](https://github.com/bounswe/bounswe2023group5/issues/11) |
+| Creating Personal Information Page| Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) |
+
+</ul>
+</details>
+
+</blockquote></details>
+
