@@ -47,12 +47,12 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 <details><summary>Week 1</summary>
 <ul>
 
-| Description | Type of Work | Issue |
-| --- | --- | --- |
-| Adding introductory meeting notes| Documentation | [#1](https://github.com/bounswe/bounswe2023group5/issues/1) |
-| Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) |
-| Selecting a Brainstorming Platform and Setting Up the Environment| Discussion | [#11](https://github.com/bounswe/bounswe2023group5/issues/11) |
-| Creating Personal Information Page| Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) |
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Adding introductory meeting notes| Documentation | [#1](https://github.com/bounswe/bounswe2023group5/issues/1) | 1 hour |
+| Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3 hours |
+| Selecting a Brainstorming Platform and Setting Up the Environment| Discussion | [#11](https://github.com/bounswe/bounswe2023group5/issues/11) | 2 hours|
+| Creating Personal Information Page| Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 2 hours |
 
 </ul>
 </details>
