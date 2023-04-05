@@ -252,8 +252,8 @@
 </details>
   <details><summary> <b>1.1.5.3 Reports </b> </summary>
     <ul>
-       <li> 1.1.5.3.1 Users shall be able to report an event </li>
-       <li> 1.1.5.3.2 Users shall be able to report a comment </li>
+       <li> 1.1.5.3.1 Users shall be able to report an event post</li>
+       <li> 1.1.5.3.2 Users shall be able to report a comment made in an event post</li>
     </ul>
 </details>
   <details><summary> <b>1.1.5.4 Notifications </b> </summary>
