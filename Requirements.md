@@ -1,6 +1,8 @@
 ## Glossary
 <div>
     <ul>
+       <li> <b> Admin: User with additional privileges in the system. Some of the privileges that admins have are banning a user, banning a post, creating a game page.</li>
+       <li> <b> Authentication: The process or action of verifying the identity of a user in order to hand them the permission of access to the platform.</li>
        <li> <b> Comment: Responses given by registered users to a post.</li>
        <li> <b> Comment Owner: User that composed the relevant comment(s) </li>
        <li> <b> Downvote: A type of user feedback that indicates disapproval or dissatisfaction with a particular post or comment.</li>
