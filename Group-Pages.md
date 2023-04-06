@@ -30,7 +30,7 @@
 </details>
 </details>
 
-<details><summary><h3>Groups Single</h3></summary><blockquote>
+<details><summary><h3>Individual Groups</h3></summary><blockquote>
 <details><summary><b>Web</b></summary>
 
 <br>
