@@ -23,7 +23,7 @@
 ### 🪧 Mock Up
 * [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
 * [Home Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Home-Page)
-* [Events (Main) Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Main-Page-Mock-Up#events)
+* [Events (Main) Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
 * [Game Reviews Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Game-Reviews-Mockup)
 * [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
 * [Profile Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Profile-Page-Mockup)
