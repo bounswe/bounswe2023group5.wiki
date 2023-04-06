@@ -57,5 +57,65 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 </ul>
 </details>
 
+<details><summary>Week 2</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Researching Game Review Platforms and Brainstoriming About Requirements| Research | [#15](https://github.com/bounswe/bounswe2023group5/issues/15) | 4 hours |
+| Designing the Issue Template | Design | [#17](https://github.com/bounswe/bounswe2023group5/issues/17) | 3 hours |
+
+</ul>
+</details>
+
+<details><summary>Week 3</summary>
+
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Designing the Requirements Page| Design | [#22](https://github.com/bounswe/bounswe2023group5/issues/22) | 2 hours |
+| Determining the Functional Requirements of Game Review Feature | Documentation | [#23](https://github.com/bounswe/bounswe2023group5/issues/23) | 5 hours |
+
+</ul>
+</details>
+
+<details><summary>Week 4</summary>
+
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Designing the Mockup of Reviews Page| Design | [#31](https://github.com/bounswe/bounswe2023group5/issues/31) | 3 hours |
+| Taking Notes of Meeting #4 and Adding Them to Wiki | Documentation | [#36](https://github.com/bounswe/bounswe2023group5/issues/36) | 2 hours |
+
+</ul>
+</details>
+
+<details><summary>Week 5</summary>
+
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Designing Mockup of Forum Page| Design | [#38](https://github.com/bounswe/bounswe2023group5/issues/38) | 3 hours |
+| Designing Mockup of Games Page| Design | [#39](https://github.com/bounswe/bounswe2023group5/issues/39) | 3 hours |
+
+</ul>
+</details>
+
+<details><summary>Week 6</summary>
+
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Designing Class Diagram: Recommendation| Design | [#45](https://github.com/bounswe/bounswe2023group5/issues/45) | 3 hours |
+| Designing Class Diagram: User Activity| Documentation | [#46](https://github.com/bounswe/bounswe2023group5/issues/46) | 3 hours |
+
+</ul>
+</details>
+
+
 </blockquote></details>
 
