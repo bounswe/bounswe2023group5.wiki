@@ -2,6 +2,7 @@
 <details><summary><b>Web</b></summary>
 
 <br>
+
 ![Groups Page](https://user-images.githubusercontent.com/9443815/230480318-6b2e02f1-d3e2-4264-84db-2a6e796eab96.png)
 
 
@@ -16,6 +17,7 @@
 <details><summary><b>Web</b></summary>
 
 <br>
+
 ![Group Creation Web](https://user-images.githubusercontent.com/9443815/230480533-e3d42ebc-af84-407b-93c2-f4fd4a28bb79.png)
 
 
