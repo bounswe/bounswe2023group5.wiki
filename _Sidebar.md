@@ -27,6 +27,7 @@
 * [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
 * [Profile Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Profile-Page-Mockup)
 * [Games Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Games-Page)
+* [Group Page Mockups](https://github.com/bounswe/bounswe2023group5/wiki/Group-Pages)
 
 ***
 
