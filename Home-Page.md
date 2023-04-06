@@ -2,6 +2,7 @@
 <details><summary><b>Web</b></summary>
 
 <br>
+
 ![Home Page Web](https://user-images.githubusercontent.com/9443815/230482537-4a45ea97-3898-42d3-818b-dfb366c9512c.png)
 
 
