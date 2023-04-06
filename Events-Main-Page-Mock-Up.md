@@ -24,6 +24,9 @@
 <li> <p> Promoted event post may be observed on the top of the page as a banner-like design. Since it is promoted, we've decided to keep it up on the top of the page in order to make it more visible and hard to went unnoticed </p> </li> </p> </li>
 </ul>
 
+</details>
+</details>
+
 <details><summary><h3>Detailed Event Page</h3></summary><blockquote>
 <details><summary><b>Web</b></summary>
 
