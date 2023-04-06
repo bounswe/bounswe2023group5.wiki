@@ -27,7 +27,7 @@
 </details>
 </details>
 
-<details><summary><h3>Detailed Event Page</h3></summary><blockquote>
+<details><summary><h3>Detailed Event</h3></summary><blockquote>
 <details><summary><b>Web</b></summary>
 
 <br>
@@ -36,7 +36,7 @@
 <li> <p> Users can follow the event by clicking the red star. </p> </li>
 <li> <p> Users can vote upvote or downvote. </p> </li>
 <li> <p> Users can see event tags, date, location. </p> </li>
-<li> <p> Users can join the event by clicking the join button  </p> </li>
+<li> <p> Users can join the event by clicking the join button.  </p> </li>
 <li> <p> Users can see comments made to the event and write comments on the event. </p> </li>
 <li> <p> Users can share the event. </p> </li>
 <li> <p> The user who created the event can edit the event. </p> </li>
@@ -52,10 +52,47 @@
 <li> <p> Users can follow the event by clicking the red star. </p> </li>
 <li> <p> Users can vote upvote or downvote. </p> </li>
 <li> <p> Users can see event tags, date, location. </p> </li>
-<li> <p> Users can join the event by clicking the join button  </p> </li>
+<li> <p> Users can join the event by clicking the join button.  </p> </li>
 <li> <p> Users can see comments made to the event and write comments on the event. </p> </li>
 <li> <p> Users can share the event. </p> </li>
 <li> <p> The user who created the event can edit the event. </p> </li>
 <li> <p> Users can report the event and the event comments. </p> </li>
 </ul>
 
+</details>
+</details>
+
+<details><summary><h3>Create Event</h3></summary><blockquote>
+<details><summary><b>Web</b></summary>
+
+<br>
+<img src="https://user-images.githubusercontent.com/82322653/230402511-e1a5a275-10ab-4bfb-9ab0-dfb7ef1e3195.png" alt="Create Event Page Web">
+<ul>
+<li> <p> Users should upload event image. </p> </li>
+<li> <p> Users should add the appropriate tags to the event. . </p> </li>
+<li> <p> Users should add the event date. </p> </li>
+<li> <p> Users should add detailed event description.  </p> </li>
+<li> <p> Users can add extra event photos. </p> </li>
+<li> <p> Users can add event link. </p> </li>
+<li> <p> Users can add event location. </p> </li>
+<li> <p> Users can edit their events. </p> </li>
+</ul>
+
+</details>
+<details><summary><b>Mobile</b></summary>
+  <br>
+
+<img src="https://user-images.githubusercontent.com/82322653/230402762-8568e83c-0e3b-4767-853e-f92db4fd202d.png" alt="Create Event Page Mobile">
+<ul>
+<li> <p> Users should upload event image. </p> </li>
+<li> <p> Users should add the appropriate tags to the event. . </p> </li>
+<li> <p> Users should add the event date. </p> </li>
+<li> <p> Users should add detailed event description.  </p> </li>
+<li> <p> Users can add extra event photos. </p> </li>
+<li> <p> Users can add event link. </p> </li>
+<li> <p> Users can add event location. </p> </li>
+<li> <p> Users can edit their events. </p> </li>
+</ul>
+
+</details>
+</details>
