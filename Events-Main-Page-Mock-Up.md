@@ -24,3 +24,35 @@
 <li> <p> Promoted event post may be observed on the top of the page as a banner-like design. Since it is promoted, we've decided to keep it up on the top of the page in order to make it more visible and hard to went unnoticed </p> </li> </p> </li>
 </ul>
 
+<details><summary><h3>Detailed Event Page</h3></summary><blockquote>
+<details><summary><b>Web</b></summary>
+
+<br>
+<img src="https://user-images.githubusercontent.com/82322653/230397245-f79f1b78-b2ac-404a-aa47-5de907f6faea.png" alt="Detailed Event Page Web">
+<ul>
+<li> <p> Users can follow the event by clicking the red star. </p> </li>
+<li> <p> Users can vote upvote or downvote. </p> </li>
+<li> <p> Users can see event tags, date, location. </p> </li>
+<li> <p> Users can join the event by clicking the join button  </p> </li>
+<li> <p> Users can see comments made to the event and write comments on the event. </p> </li>
+<li> <p> Users can share the event. </p> </li>
+<li> <p> The user who created the event can edit the event. </p> </li>
+<li> <p> Users can report the event and the event comments. </p> </li>
+</ul>
+
+</details>
+<details><summary><b>Mobile</b></summary>
+  <br>
+
+<img src="https://user-images.githubusercontent.com/82322653/230397685-e8277704-e2df-47a1-bc7f-b2ce88ca7b0d.png" alt="Detailed Event Page Mobile">
+<ul>
+<li> <p> Users can follow the event by clicking the red star. </p> </li>
+<li> <p> Users can vote upvote or downvote. </p> </li>
+<li> <p> Users can see event tags, date, location. </p> </li>
+<li> <p> Users can join the event by clicking the join button  </p> </li>
+<li> <p> Users can see comments made to the event and write comments on the event. </p> </li>
+<li> <p> Users can share the event. </p> </li>
+<li> <p> The user who created the event can edit the event. </p> </li>
+<li> <p> Users can report the event and the event comments. </p> </li>
+</ul>
+
