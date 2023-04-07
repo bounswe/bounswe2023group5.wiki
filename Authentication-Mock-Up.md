@@ -78,7 +78,7 @@
   <img src="https://user-images.githubusercontent.com/68641237/227936260-f8f64900-165e-44e0-82a4-d0284e50810d.jpg" alt="Forgot Password Mobile">
 <ul>
 <li> <p>Users should enter their email addresses which they used for signing up.</p> </li>
-<li> <p>After users enter their email, our system will send a verification code to user(not decided yet).  </p> </li>
+<li> <p>After users enter their email, our system will send a verification code to user.  </p> </li>
 </ul>
  <img src="https://user-images.githubusercontent.com/68641237/227936247-b037646c-0ff8-42d3-b485-7ba688f8f962.jpg" alt="Reset Password Mobile">
 <ul>
