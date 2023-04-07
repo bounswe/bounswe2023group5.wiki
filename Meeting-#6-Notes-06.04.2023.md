@@ -40,12 +40,11 @@ CmpE Classroom (B5)
 
 | # | Details | Assignee(s) | Due | Corresponding Issue(s) |
 |:-:|:--------|:-----------:|:---:|:-----------------------|
-| 1 | Designing use case diagram for Guest User | Arda Kabadayı | 08/04/2023 | - |
-| 2 | Designing use case diagram for Moderators | Can Uzduran | 08/04/2023 | - |
-| 3 | Designing use case diagram for Moderators | Ali Başaran | 08/04/2023 | - |
-| 4 | Designing use case diagram for Admins | Can Uzduran | 08/04/2023 | - |
-| 5 | Sequence diagram for User, Notification, Profile, User Activity, Group and Recommendation | Çisel Zümbül, Alperen Bırçak, Ali Başaran, Zeynep Baydemi | 08/04/2023 | - |
-| 6 | Sequence diagram for forum, post, comment, annotation and search | Halis Bal, Ege Ekşi, Deniz Ünal | 08/04/2023 | - |
-| 7 | Sequence diagram for game, review, event, report, tag and promotion | Bilal Atım, Said Yolcu, Arda Kabadayı, Can Uzduran | 08/04/2023 | - |
+| 1 | Designing use case diagram for guest user | Arda Kabadayı | 08/04/2023 | - |
+| 2 | Designing use case diagram for admins | Can Uzduran | 08/04/2023 | - |
+| 3 | Designing use case diagram for moderators | Ali Başaran | 08/04/2023 | - |
+| 4 | Sequence diagram for user, notification, profile, user activity, group and recommendation | Çisel Zümbül, Alperen Bırçak, Ali Başaran, Zeynep Baydemi | 08/04/2023 | - |
+| 5 | Sequence diagram for forum, post, comment, annotation and search | Halis Bal, Ege Ekşi, Deniz Ünal | 08/04/2023 | - |
+| 6 | Sequence diagram for game, review, event, report, tag and promotion | Bilal Atım, Said Yolcu, Arda Kabadayı, Can Uzduran | 08/04/2023 | - |
 
 
