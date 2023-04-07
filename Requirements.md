@@ -427,6 +427,7 @@
        <li> 1.2.5.3 System shall ensure that promoted events will be pinned to top of the events page </li> 
        <li> 1.2.5.4 System shall ensure that promoted games will be pinned to top of the games page </li> 
        <li> 1.2.5.5 System shall ensure that after a predefined time, the priority effect will be expired </li>
+       <li> 1.2.5.6 System shall send a notification to the user that requested promotion stating whether their request is accepted or not </li>
     </ul>
 </details>
 
