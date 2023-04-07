@@ -6,6 +6,8 @@
 - Discuss games with each other
 - Find party members 
 - Showcase their achievements
+- Review the games they have played
+- Organize gaming events
 
 <br>
 
