@@ -65,5 +65,6 @@
 - [Meeting #4 - 23.03.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%234-Notes-23.03.2023)
 - [Meeting #5 - 30.03.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%235-Notes-30.03.2023)
 - [Meeting #6 - 06.04.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%236-Notes-06.04.2023)
+- [Milestone 1 Meeting - 08.04.2023](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Meeting-Notes-08.04.2023)
 
 </details>
