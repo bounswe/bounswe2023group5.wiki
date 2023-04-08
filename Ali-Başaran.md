@@ -50,6 +50,7 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Adding introductory meeting notes| Documentation | [#1](https://github.com/bounswe/bounswe2023group5/issues/1) | 1 hour |
+| Learning Materials about GitHub| Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour |
 | Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3 hours |
 | Selecting a Brainstorming Platform and Setting Up the Environment| Discussion | [#11](https://github.com/bounswe/bounswe2023group5/issues/11) | 2 hours|
 | Creating Personal Information Page| Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 2 hours |
@@ -111,7 +112,22 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Designing Class Diagram: Recommendation| Design | [#45](https://github.com/bounswe/bounswe2023group5/issues/45) | 3 hours |
-| Designing Class Diagram: User Activity| Documentation | [#46](https://github.com/bounswe/bounswe2023group5/issues/46) | 3 hours |
+| Designing Class Diagram: User Activity| Design | [#46](https://github.com/bounswe/bounswe2023group5/issues/46) | 3 hours |
+| Connecting the Classes and Completing the Class Diagram| Design | [#71](https://github.com/bounswe/bounswe2023group5/issues/71) | 3 hours |
+
+</ul>
+</details>
+
+<details><summary>Week 7</summary>
+
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Connecting the Classes and Completing the Class Diagram| Design | [#71](https://github.com/bounswe/bounswe2023group5/issues/71) | 3 hours |
+| Designing Use Case Diagram: Moderator| Design | [#73](https://github.com/bounswe/bounswe2023group5/issues/73) | 1 hours |
+| Designing Sequence Diagram: Moderator| Design| [#88](https://github.com/bounswe/bounswe2023group5/issues/88) | 2 hours |
+| Adding Contributions Section to the Profile Page| Documentation | [#89](https://github.com/bounswe/bounswe2023group5/issues/89) | 1 hours |
 
 </ul>
 </details>
