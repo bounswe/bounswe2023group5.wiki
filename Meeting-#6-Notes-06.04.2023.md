@@ -41,10 +41,10 @@ CmpE Classroom (B5)
 | # | Details | Assignee(s) | Due | Corresponding Issue(s) |
 |:-:|:--------|:-----------:|:---:|:-----------------------|
 | 1 | Designing use case diagram for guest user | Arda Kabadayı | 08/04/2023 | - |
-| 2 | Designing use case diagram for admins | Can Uzduran | 08/04/2023 | - |
-| 3 | Designing use case diagram for moderators | Ali Başaran | 08/04/2023 | - |
-| 4 | Sequence diagram for user, notification, profile, user activity, group and recommendation | Çisel Zümbül, Alperen Bırçak, Ali Başaran, Zeynep Baydemi | 08/04/2023 | - |
-| 5 | Sequence diagram for forum, post, comment, annotation and search | Halis Bal, Ege Ekşi, Deniz Ünal | 08/04/2023 | - |
-| 6 | Sequence diagram for game, review, event, report, tag and promotion | Bilal Atım, Said Yolcu, Arda Kabadayı, Can Uzduran | 08/04/2023 | - |
+| 2 | Designing use case diagram for admins | Can Uzduran | 08/04/2023 | [#85](https://github.com/bounswe/bounswe2023group5/issues/85) |
+| 3 | Designing use case diagram for moderators | Ali Başaran | 08/04/2023 | [#73](https://github.com/bounswe/bounswe2023group5/issues/73) |
+| 4 | Sequence diagram for user, notification, profile, user activity, group and recommendation | Çisel Zümbül, Alperen Bırçak, Ali Başaran, Zeynep Baydemi | 08/04/2023 | [#76](https://github.com/bounswe/bounswe2023group5/issues/76), [#83](https://github.com/bounswe/bounswe2023group5/issues/83) |
+| 5 | Sequence diagram for forum, post, comment, annotation and search | Halis Bal, Ege Ekşi, Deniz Ünal | 08/04/2023 | [#77](https://github.com/bounswe/bounswe2023group5/issues/77), [#78](https://github.com/bounswe/bounswe2023group5/issues/78), [#80](https://github.com/bounswe/bounswe2023group5/issues/80), [#84](https://github.com/bounswe/bounswe2023group5/issues/84) |
+| 6 | Sequence diagram for game, review, event, report, tag and promotion | Bilal Atım, Said Yolcu, Arda Kabadayı, Can Uzduran | 08/04/2023 | [#79](https://github.com/bounswe/bounswe2023group5/issues/79), [#81](https://github.com/bounswe/bounswe2023group5/issues/81) |
 
 
