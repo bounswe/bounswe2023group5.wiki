@@ -195,9 +195,8 @@
 </details>
 <details><summary> <b>1.1.4.4 Forum Reporting</b> </summary>
      <ul>
-        <li> 1.1.4.4.1 Users shall be able to block other users</li>
-        <li> 1.1.4.4.2 Users shall be able to report posts to admins</li>
-        <li> 1.1.4.4.3 Users shall be able to report comments to admins</li>
+        <li> 1.1.4.4.1 Users shall be able to report posts to admins</li>
+        <li> 1.1.4.4.2 Users shall be able to report comments to admins</li>
 </ul>
 </details>
 <details><summary> <b>1.1.4.5 Forum Subscription</b> </summary>
