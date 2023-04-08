@@ -22,8 +22,8 @@
 
 ***
 
-### 🪧 Mock Up
-* [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
+### 🪧 Mock Up And User Scenario
+* [Authentication Mock Up/Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
 * [Events Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
 * [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
 * [Game Reviews Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Game-Reviews-Mockup)
