@@ -18,7 +18,7 @@ Bilal is an undergraduate student in computer engineering at Boğaziçi Universi
 
 * He wants to gather people who are interested in games.
 * He wants to create an event for his purpose.
-* He wants to reach as many as possible people for his events he is going to organize.
+* He wants to reach as many people as possible for his events he is going to organize.
 * He wants to be able to reply comments on his event as soon as possible.
 
 ## Pre-Conditions
