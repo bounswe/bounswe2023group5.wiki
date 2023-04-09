@@ -40,7 +40,7 @@
 
 - [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
 
-- [Harun Sami Çelik]()
+- [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Harun-Sami-%C3%87elik)
 
 - [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Mehmet-Said-Yolcu)
 
