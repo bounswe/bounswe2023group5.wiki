@@ -25,4 +25,34 @@ Bilal is an undergraduate student in computer engineering at Boğaziçi Universi
 ---
 
 * He is signed up for the platform.
-* 
+* He has created an event and the event has attendees enrolled.
+* He has opened the website and logged in to his profile.
+* He has accessed the event page for the event he has organized.
+
+
+
+
+## Scenario
+---
+1. He has already launched the website and has navigated to the homepage.
+2. He clicks the "events" button to view the events page.
+3. He clicks the "Create Event" button.
+4. He should add a title, image, tags, event date, detailed description about event, 
+geological location of the event (if exists), link of event's website.
+5. He clicks the "Post" button.
+6. The event is created and displayed on the events page and under the "My Events" section.
+
+
+
+
+
+
+
+
+## Acceptance Criteria
+---
+
+
+
+## Mockup
+---
