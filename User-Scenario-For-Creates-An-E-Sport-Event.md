@@ -41,6 +41,7 @@ Bilal is an undergraduate student in computer engineering at Boğaziçi Universi
 geological location of the event (if exists), link of event's website.
 5. He clicks the "Post" button.
 6. The event is created and displayed on the events page and under the "My Events" section.
+7. When he clicks the event post that he creates, he goes to detailed event page.
 
 
 
@@ -51,21 +52,27 @@ geological location of the event (if exists), link of event's website.
 
 He has already launched the website and has navigated to the homepage.
 He clicks the "events" button to view the events page.
+
 ![image1](https://user-images.githubusercontent.com/30499342/230795572-8ec763df-2f5c-4f33-8d4c-7f8857b8f334.png)
 
 He clicks the "Create Event" button.
+
 ![image2](https://user-images.githubusercontent.com/30499342/230795580-6219d2fc-4310-40f9-b66d-0863ee746fb9.png)
 
 He should add a title, image, tags, event date, detailed description about event, 
 geological location of the event (if exists), link of event's website.
+
 ![image3](https://user-images.githubusercontent.com/30499342/230795585-549c0c55-e344-401c-a05f-6f727663e956.png)
 
 He clicks the "Post" button.
+
 ![image4](https://user-images.githubusercontent.com/30499342/230795600-35ef94e4-0161-41b2-8059-78bf9212be97.png)
 
 The event is created and displayed on the events page and under the "My Events" section.
+
 ![image5](https://user-images.githubusercontent.com/30499342/230795613-c0d2ea2e-7a4b-4abb-a7bc-8a7dbb8d19f3.png)
 
 When he clicks the event post that he creates, he goes to detailed event page.
+
 ![image6](https://user-images.githubusercontent.com/30499342/230795635-830aa082-6b27-4549-ae0f-66d4857da475.png)
 
