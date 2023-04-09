@@ -75,7 +75,7 @@ One day while he was surfing the gaming platforms he saw a comment about our pla
 5. He saws the search bar over the popular games 
 6.  He searches his favorite game
 
-<img width="800" alt="3" src="https://user-images.githubusercontent.com/75089029/230797405-27aaedfd-2bd2-4843-8553-5d23eee8dc10.png">
+<img width="800" alt="3" src="https://user-images.githubusercontent.com/75089029/230799135-f51b5471-d1d0-4ee0-944c-4c55841eeaa4.png">
 
 7. He saw the results of his search
 8. He clicks to his favorite game
@@ -91,7 +91,7 @@ One day while he was surfing the gaming platforms he saw a comment about our pla
 <img width="800" alt="7" src="https://user-images.githubusercontent.com/75089029/229559693-f4efee4a-6a37-4485-be39-42cb190ebb32.png">
 
 12. He changes to the forum tab.
-<img width="800" alt="7" src="https://user-images.githubusercontent.com/75089029/230798111-ce1ea349-93c3-4376-b84a-7097b624dea0.png">
+<img width="800" alt="8" src="https://user-images.githubusercontent.com/75089029/230798111-ce1ea349-93c3-4376-b84a-7097b624dea0.png">
 
 13. He reads the forum posts about his favorite game
-<img width="800" alt="7" src="https://user-images.githubusercontent.com/83141387/228172928-b4b79138-50e6-4b5b-9935-e7bf59ad079c.png">
+<img width="800" alt="9" src="https://user-images.githubusercontent.com/83141387/228172928-b4b79138-50e6-4b5b-9935-e7bf59ad079c.png">
