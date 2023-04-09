@@ -127,7 +127,8 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | Connecting the Classes and Completing the Class Diagram| Design | [#71](https://github.com/bounswe/bounswe2023group5/issues/71) | 3 hours |
 | Designing Use Case Diagram: Moderator| Design | [#73](https://github.com/bounswe/bounswe2023group5/issues/73) | 1 hours |
 | Designing Sequence Diagram: Moderator| Design| [#88](https://github.com/bounswe/bounswe2023group5/issues/88) | 2 hours |
-| Adding Contributions Section to the Profile Page| Documentation | [#89](https://github.com/bounswe/bounswe2023group5/issues/89) | 1 hours |
+| Adding Contributions of Ali Başaran| Documentation | [#89](https://github.com/bounswe/bounswe2023group5/issues/89) | 3 hours |
+| Creating User Scenario for the Guest User| Design | [#91](https://github.com/bounswe/bounswe2023group5/issues/91) | 3 hours |
 
 </ul>
 </details>
