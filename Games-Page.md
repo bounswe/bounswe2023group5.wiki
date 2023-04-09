@@ -1,9 +1,11 @@
 <details><summary><h3>Games Overview</h3></summary><blockquote>
 <details><summary><b>Web</b></summary>
 
+
+
 <br>
 
-![Games Overview Web](https://user-images.githubusercontent.com/75089029/229562474-6e6a8fd7-1f8b-481b-99a3-2401590c7855.png)
+![Games Overview Web](https://user-images.githubusercontent.com/75089029/230798955-ae1af626-1923-4bd7-b5ab-a3242f6554bc.png)
 
 <ul>
     <li> Users shall be able to filter games by their tags</li>
