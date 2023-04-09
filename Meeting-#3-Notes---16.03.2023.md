@@ -4,7 +4,7 @@
 16/03/2023
 
 📍 **Location:** 
-Cmpe Classroom (B4)
+Cmpe Classroom (B5)
 
 ⏱️ **Duration:** 18.30 - 20.00
 
