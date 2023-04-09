@@ -1,6 +1,6 @@
 # Harun Sami Çelik
 
-<img align="left"  src="https://avatars.githubusercontent.com/u/82322653?v=4" alt="Harun Sami Çelik" width=160 height = 160 />
+<img align="left" src="https://user-images.githubusercontent.com/99494301/230790962-e656e98b-c7d4-487c-a37e-33ab7fb89331.png" alt="Harun Sami" width=160 height = 160>
 
  Hi! I am Harun. I am a senior student in computer engineering at Boğaziçi University. I attended inzva's Algorithm Camps as an instructor and guide. Since high school I am improving myself on competitive programming. I also represent my university in ICPC SouthEastern Europe Regional Contest.
 
