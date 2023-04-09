@@ -92,8 +92,12 @@
 
 <details><summary><h3>Sign Up Scenario</h3></summary>
  <h3>Persona</h3>
-<div>
- <img src="https://user-images.githubusercontent.com/68641237/230743155-bb4e3f71-b1a8-47e6-9001-0aca8996332a.jpeg" width=350 height=200 alt="Reset Password style="display:inline-block"> 
+
+<div style="margin-right: 30px;">
+<img align="left" src="https://user-images.githubusercontent.com/68641237/230743155-bb4e3f71-b1a8-47e6-9001-0aca8996332a.jpeg" width=350 height=200 alt="Reset Password"> 
+</div>
+
+<div style="padding-left:30">
 <ul>
 <li><p>Name: Josh Radnor</p></li>
 <li><p>Age: 21</p></li>
@@ -102,6 +106,7 @@
 <li><p>Interests: Video Games, Basketball, Tenis</p></li>
 </ul>
 </div>
+
 <h3>User Story</h3>
 <p>Josh Radnor is a junior computer engineering student at Stanford University. He loves playing video games and interacting with other gamers. In his free time, he is playing basketball and tenis other than playing video games. He likes to meet with gamers who love fps games such as Csgo and Valorant. He tried our app for finding other gamers and attending some events about the games.</p>
 
