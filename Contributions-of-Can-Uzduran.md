@@ -102,7 +102,7 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 ### Management Related Significant Issues:
 
-Mainly, I have two issues related to management and organization of the repository
+Mainly, I have three issues related to management and organization of the repository
 * [Creating the initial descriptive README page of the repository](https://github.com/bounswe/bounswe2023group5/issues/9) for rapid access to each member's personal information page and giving initial informations about our team such as team members and project description
 * [Creating meeting note template](https://github.com/bounswe/bounswe2023group5/issues/13) in order to standardize contents and appearance of meeting notes.
 * [Writing evaluation of tools and processes that we have used to manage our team project section for our milestone report](https://github.com/bounswe/bounswe2023group5/issues/108) which includes the tools and application we have been using, in addition to processes that have taken a part of organization and progression throughout our development period.
