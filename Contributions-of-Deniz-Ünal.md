@@ -31,7 +31,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3 hours
 | Creating Wiki Home Page | Documentation | [#3](https://github.com/bounswe/bounswe2023group5/issues/3) | 3 hours
 | Creating Personal Information Page | Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 2 hours
-| Attending Meeting 2 | Discussion | - | 1 hour
+| Attending Meeting 1 | Discussion | - | 1 hour
 
 </ul>
 </details>
@@ -41,7 +41,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Brainstorming on Functional Requirements that are related to promotion feature of the platform | Design | [#26](https://github.com/bounswe/bounswe2023group5/issues/26) | 3 hours
-| Attending Meeting 3 | Discussion | - | 2 hours
+| Attending Meeting 2 | Discussion | - | 2 hours
 </ul>
 </details>
 
@@ -52,7 +52,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Attending Meeting 4  | Discussion | - | 2 hours
+| Attending Meeting 3  | Discussion | - | 2 hours
 | Formalizing the Functional Requirements of promotion feature | Design | [#35](https://github.com/bounswe/bounswe2023group5/issues/35) | 4 hours
 | Creating the template for contributions page  | Design | [#37](https://github.com/bounswe/bounswe2023group5/issues/37) | 1 hour
 </ul>
@@ -63,7 +63,9 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Attending Meeting 5 | Discussion | - | 2 hours
+| Attending Meeting 4 | Discussion | - | 2 hours
+| Designing Class Diagram: Post | Design | [#63](https://github.com/bounswe/bounswe2023group5/issues/63) | 2 hours
+| Designing Class Diagram: Comment | Design | [#64](https://github.com/bounswe/bounswe2023group5/issues/64) | 2 hours
 </ul>
 </details>
 
@@ -73,11 +75,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Designing Use Case Diagram: Post/Comment | Design | [#62](https://github.com/bounswe/bounswe2023group5/issues/62) | 4 hours
-| Designing Class Diagram: Post | Design | [#63](https://github.com/bounswe/bounswe2023group5/issues/63) | 2 hours
-| Designing Class Diagram: Comment | Design | [#64](https://github.com/bounswe/bounswe2023group5/issues/64) | 2 hours
-| Attending and Taking Notes of Meeting 6  | Discussion | [#67](https://github.com/bounswe/bounswe2023group5/issues/67) | 4 hours
-| Designing Sequence Diagram: Comment | Design | [#77](https://github.com/bounswe/bounswe2023group5/issues/77) | 3 hours
-| Designing Sequence Diagram: Post | Design | [#84](https://github.com/bounswe/bounswe2023group5/issues/84) | 3 hours
+| Attending Meeting 5  | Discussion | - | 2 hours
 </ul>
 </details>
 
@@ -86,7 +84,18 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
+| Attending and Taking Notes of Meeting 6  | Discussion | [#67](https://github.com/bounswe/bounswe2023group5/issues/67) | 4 hours
 | Attending and Taking Notes of Milestone 1 Meeting  | Discussion | [#86](https://github.com/bounswe/bounswe2023group5/issues/86) | 4 hours
+| Designing Sequence Diagram: Comment | Design | [#77](https://github.com/bounswe/bounswe2023group5/issues/77) | 3 hours
+| Designing Sequence Diagram: Post | Design | [#84](https://github.com/bounswe/bounswe2023group5/issues/84) | 3 hours
+</ul>
+</details>
+
+<details><summary>Week 7</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
 | Adding Personal Contribution Page | Documentation | [#104](https://github.com/bounswe/bounswe2023group5/issues/104) | 3 hours
 | Writing List and Status of Deliverables for Milestone Report | Documentation | [#105](https://github.com/bounswe/bounswe2023group5/issues/105) | 30 minutes
 | Writing Evaluation of Deliverables for Milestone Report | Documentation | [#106](https://github.com/bounswe/bounswe2023group5/issues/106) | 3 hours
