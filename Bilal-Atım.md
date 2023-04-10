@@ -114,6 +114,8 @@
 | Designing the Class Diagram for Game | Design | [#55](https://github.com/bounswe/bounswe2023group5/issues/55) | 3 hours |
 | Designing the Class Diagram for Review | Design | [#65](https://github.com/bounswe/bounswe2023group5/issues/65) | 3 hours |
 | Meeting 6| Discussion | [#67](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%236-Notes-06.04.2023) | 2 hours |
+| Designing the Use Case Diagram for Game| Design | [#69](https://github.com/bounswe/bounswe2023group5/issues/69) | 4 hours |
+| Designing the Use Case Diagram for Review| Design | [#70](https://github.com/bounswe/bounswe2023group5/issues/70) |4 hours |
 </ul>
 </details>
 
@@ -122,8 +124,7 @@
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Designing the Use Case Diagram for Game| Design | [#69](https://github.com/bounswe/bounswe2023group5/issues/69) | 4 hours |
-| Designing the Use Case Diagram for Review| Design | [#70](https://github.com/bounswe/bounswe2023group5/issues/70) |4 hours |
+| Merging All Use Case Diagrams Into One | Design | [#96](https://github.com/bounswe/bounswe2023group5/issues/96) | 5 hours |
 | Creating User Scenario For Creates An E-Sport Event | Design | [#102](https://github.com/bounswe/bounswe2023group5/issues/102) | 3 hours |
 | Adding Contributions of Bilal Atım | Documentation | [#114](https://github.com/bounswe/bounswe2023group5/issues/114) | 2 hours |
 | Designing the Sequence Diagram for Game| Design | [#115](https://github.com/bounswe/bounswe2023group5/issues/115) | 3 hours |
