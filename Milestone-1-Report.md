@@ -39,7 +39,7 @@
     - [3.4 Software Design Documents in UML](#34-software-design-documents-in-uml)
       - [3.4.1 Use-Case Diagram](#341-use-case-diagram)
       - [3.4.2 Class Diagram](#342-class-diagram)
-    - [3.4.3 Sequence Diagram](#343-sequence-diagram)
+      - [3.4.3 Sequence Diagram](#343-sequence-diagram)
     - [3.5 Project Plan & RAM](#35-project-plan--ram)
     - [3.6 Communication Plan](#36-communication-plan)
 - [4. Evaluation of Tools and Processes](#4-evaluation-of-tools-and-processes)
