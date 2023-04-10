@@ -1,5 +1,8 @@
 # Member
 
+Name: [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Harun-Sami-%C3%87elik)
+Group: 5
+
 # Responsibilities
 As a member of this group, I had various responsibilities. Those were:
 
