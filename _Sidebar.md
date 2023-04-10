@@ -41,7 +41,7 @@
 * [Bilal Atım]()
 * [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Can-Uzduran)
 * [Çisel Zümbül]()
-* [Deniz Ünal]()
+* [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Deniz-%C3%9Cnal)
 * [Ege Ekşi]()
 * [Halis Bal]()
 * [Harun Sami Çelik]()
