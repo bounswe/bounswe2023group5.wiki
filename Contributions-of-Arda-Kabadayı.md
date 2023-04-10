@@ -9,7 +9,6 @@ Group: 5
    <ul>
        <li>Creating the wiki sidebar: I was responsible for designing the project's wiki sidebar, which allows for quick access to various features and sections. </li>
        <li>Creating issue template: I was responsible for creating the issue template that helps the team to standardize the issue description and tracking.</li>
-       <li>Creating personal information page template: I was responsible for creating the personal information page template that helps the team to standardize their personal page.</li>
        <li>Creating requirements: I was responsible for creating the requirements related to events, including both the admin and recommendation parts. I also created the non-functional requirements that ensure the project's performance, scalability, and security.</li>
        <li>Designing diagrams: I was responsible for creating the use case, class, and sequence diagrams for the event and authentication features. In addition, I designed the class diagram for Tags.</li>
        <li>Writing executive summary for our milestone report: I was responsible for writing the part that includes what we have done so far(status of our project) and our future plans.
@@ -28,7 +27,6 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Attending Introductory Meeting | Discussion | [#1](https://github.com/bounswe/bounswe2023group5/issues/1) | 2 hours
-| Creating Personal Information Page Template | Design | [#2](https://github.com/bounswe/bounswe2023group5/issues/2) | 2 hours
 | Learning Materials about GitHub | Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour
 | Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3 hours
 | Creating Initial Design Of The Sidebar | Design | [#10](https://github.com/bounswe/bounswe2023group5/issues/10) | 2 hours
