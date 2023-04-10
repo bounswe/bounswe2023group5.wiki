@@ -23,6 +23,9 @@
 ***
 
 ### 🎇  Contributions
+<details close>
+<summary>Cmpe 352 Contributions</summary>
+
 * [Ali Başaran]()
 * [Alperen Bırçak]()
 * [Arda Kabadayı]()
@@ -35,6 +38,8 @@
 * [Harun Sami Çelik]()
 * [Mehmet Said Yolcu]()
 * [Zeynep Baydemir]()
+
+</details>
 
 ***
 
