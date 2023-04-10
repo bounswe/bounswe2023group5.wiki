@@ -27,6 +27,8 @@
 * [Class Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram)
 
+***
+
 ### Milestones
 * [Milestone 1](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Report) 
 ***
