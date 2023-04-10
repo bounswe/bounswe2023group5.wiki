@@ -21,6 +21,16 @@
 
 ## 2. List and Status of Deliverables
 
+| Deliverable Name | Delivery Status | Due Date | Delivery Date |
+| --- | --- | --- | --- |
+| Up to Date Project Repository | Delivered | 10/04/2023, Monday | 10/04/2023, Monday |
+| Requirements | Delivered | 10/04/2023, Monday | 23/03/2023, Thursday|
+| Mockups and Scenarios | Delivered | 10/04/2023, Monday | 10/04/2023, Monday |
+| Use Case, Class and Sequence Diagrams | Delivered | 10/04/2023, Monday | 10/04/2023, Monday |
+| Project Plan & RAM | Delivered | 10/04/2023, Monday | 10/04/2023, Monday |
+| Communication Plan | Delivered | 10/04/2023, Monday | 06/03/2023, Monday |
+| Milestone Report | Delivered | 10/04/2023, Monday | 10/04/2023, Monday |
+
 ## 3. Evaluation of Deliverables
 
 ## 4. Evaluation of Tools and Processes
