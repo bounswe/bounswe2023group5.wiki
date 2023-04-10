@@ -1,3 +1,17 @@
+# Responsibilities
+
+As a member of this group, I had various responsibilities. Those were:
+
+* Creating the Trello Page: I was responsible for creating the Trello page that is used to mindstorm ideas and unofficialy divide up tasks.
+* Contributing to Requirements: My responsibilty regarding the requirements concerned the group functionality.
+* Designing Diagrams: I contributed to creation of Use Case, Class and Sequence diagrams for tthe group functionality.
+* Designing Mockups: I designed the Home Page and Groups Page mockups for the project.
+* Writing the Executive Summary: I wrote the Introduction and Project Description part of the milestone report.
+* Participating in Team Meetings: I actively participated in the decision making and task division that happened in the team meetings.
+
+Overall, I feel I was an active member of the projects development.
+
+
 # Contributions of Alperen Bırçak
 
 <details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
