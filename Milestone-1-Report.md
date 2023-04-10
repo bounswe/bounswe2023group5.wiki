@@ -1,20 +1,29 @@
 <h1>CMPE 352 Milestone Report 1 (Group 5)</h1>
 <h3>Contributors</h3>
-<ul>
-<li>Ali Başaran</li>
-<li>Alperen Bırçak</li>
-<li>Arda Kabadayı</li>
-<li>Bilal Atım</li>
-<li>Can Uzduran</li>
-<li>Çisel Zümbül</li>
-<li>Deniz Ünal</li>
-<li>Ege Ekşi</li>
-<li>Halis Bal</li>
-<li>Harun Sami Çelik</li>
-<li>Mehmet Said Yolcu</li>
-<li>Zeynep Baydemir</li>
 
-</ul>
+- [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
+
+- [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Alperen-B%C4%B1r%C3%A7ak)
+
+- [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Arda-Kabaday%C4%B1)
+
+- [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Bilal-At%C4%B1m)
+
+- [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Can-Uzduran)
+
+- [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/%C3%87isel-Z%C3%BCmb%C3%BCl)
+
+- [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Deniz-%C3%9Cnal)
+
+- [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Ege-Ek%C5%9Fi)
+
+- [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
+
+- [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Harun-Sami-%C3%87elik)
+
+- [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Mehmet-Said-Yolcu)
+
+- [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Zeynep-Baydemir)
 
 
 # Table Of Contents
