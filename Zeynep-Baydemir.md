@@ -44,7 +44,8 @@
 
 | Description | Type of Work | Issue | Time Spent|
 | --- | --- | --- | --- | 
-| Attended Meeting Introductory Meeting and Meeting#1 | Discussion |  | 3 hour |
+| Attended Introductory Meeting | Discussion |  | 1 hour |
+| Attended Meeting#1 | Discussion |  | 2 hour |
 | Learning Materials about GitHub | Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour |
 | Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3.5 hour |
 | Setting Up Communication Channel | Feature  | [#4](https://github.com/bounswe/bounswe2023group5/issues/4) | 30 minutes |
