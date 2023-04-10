@@ -65,7 +65,7 @@ Then, everyone in the group created their own personal page and made a [research
 
 After these stuffs, we determined the core features of our project and the determined the [functional and non-functional requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements) according to our studies. We did research on how the requirements are created and observed the functionalities of websites that is similar to our project idea.
 
-To help the customer comprehend our project and demonstrate how it would seem in various situations, we have prepared mockups. After that, we developed user scenarios based our mockup designs. To show which components our application consists of and how our application will work, we first have designed Use Case and Class Diagrams based on our requirements. Then to validate those diagrams we designed Sequence Diagrams.
+To help the customer comprehend our project and demonstrate how it would seem in various situations, we have prepared mockups. After that, we developed user scenarios based our [mockup designs](#612-mockups). To show which components our application consists of and how our application will work, we first have designed [Use Case](https://github.com/bounswe/bounswe2023group5/wiki/Use-Case-Diagram) and [Class Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Class-Diagram) based on our requirements. Then to validate those diagrams we designed [Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram).
 
 <h3>1.3 Future Plans</h3>
 <p>We have worked on design issues until now. From now on, we will focus more on issues related to implementation. We are going to discuss about the tools and frameworks,
