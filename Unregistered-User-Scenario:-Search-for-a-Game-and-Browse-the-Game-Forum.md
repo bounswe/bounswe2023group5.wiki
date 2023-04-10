@@ -46,11 +46,11 @@ One day while he was surfing the gaming platforms he saw a comment about our pla
 ## Scenario
 1. Initially, he opens the website.
 2. In the homepage he saw popular games, events and forum posts.
-3. He saws the Games Section on the navigation bar
+3. He sees the Games Section on the navigation bar
 4. He clicks the games button on the navigation bar
-5. He saws the search bar over the popular games 
-6  He searches his favorite game
-7. He saws the results of his search
+5. 5. He sees the popular games 
+6  He clikcks the search bar and searches his favorite game
+7. He sees the results of his search
 8. He clicks to his favorite game
 9. He reads the summary about his favorite game
 10. He changes to the reviews tab.
@@ -64,34 +64,33 @@ One day while he was surfing the gaming platforms he saw a comment about our pla
 1. He goes to the website.
 2. In the homepage, he encounters popular games, events and groups.
 
+<img width="800" alt="1" src="https://user-images.githubusercontent.com/75089029/230936181-632d9b4d-47b8-463b-8bb2-ad1d53ecc6b1.png">
 
-
-<img width="800" alt="1" src="https://user-images.githubusercontent.com/75089029/230797391-12518d9d-ce7a-4979-a2f7-50bc6f093050.png">
-
-3. He saws the Games Section on the navigation bar.
+3. He sees the Games Section on the navigation bar.
 4. He clicks the games button on the navigation bar
-<img width="800" alt="2" src="https://user-images.githubusercontent.com/75089029/230797397-b129a0c1-e2d4-4ca6-8645-f10854e07ab7.png">
+<img width="800" alt="2" src="https://user-images.githubusercontent.com/75089029/230936546-2a691a81-c59c-4ec9-9549-567d46fc61cf.png">
 
-5. He saws the search bar over the popular games 
-6.  He searches his favorite game
+5. He sees the popular games 
+<img width="800" alt="3" src="https://user-images.githubusercontent.com/75089029/230933997-d83b3a93-72b5-4acd-99d3-9b7934ba5a82.png">
 
-<img width="800" alt="3" src="https://user-images.githubusercontent.com/75089029/230799135-f51b5471-d1d0-4ee0-944c-4c55841eeaa4.png">
+6.  He clicks the search bar searches his favorite game
+<img width="800" alt="4" src="https://user-images.githubusercontent.com/75089029/230938227-f0ae3b2e-3ec8-4840-a483-577d005e2313.png">
 
-7. He saw the results of his search
+7. He sees the results of his search
 8. He clicks to his favorite game
-<img width="800" alt="4" src="https://user-images.githubusercontent.com/75089029/230797652-808474a2-dbdc-4b3b-8cdf-e16b8319ad6b.png">
+<img width="800" alt="5" src="https://user-images.githubusercontent.com/75089029/230938593-0bcb88f9-4adf-44f0-9ff7-f1643bf344f3.png">
 
 9. He reads the summary about his favorite game
-<img width="800" alt="5" src="https://user-images.githubusercontent.com/75089029/229562675-7f6e4c42-19a3-4b16-8219-0995b61b9542.png">
+<img width="800" alt="6" src="https://user-images.githubusercontent.com/75089029/229562675-7f6e4c42-19a3-4b16-8219-0995b61b9542.png">
 
 10. He changes to the reviews tab.
-<img width="800" alt="6" src="https://user-images.githubusercontent.com/75089029/230798103-a39aae14-7a07-40c9-9e18-a2f53c1e59d3.png">
+<img width="800" alt="7" src="https://user-images.githubusercontent.com/75089029/230798103-a39aae14-7a07-40c9-9e18-a2f53c1e59d3.png">
 
 11. He reads the reviews about his favorite game
-<img width="800" alt="7" src="https://user-images.githubusercontent.com/75089029/229559693-f4efee4a-6a37-4485-be39-42cb190ebb32.png">
+<img width="800" alt="8" src="https://user-images.githubusercontent.com/75089029/229559693-f4efee4a-6a37-4485-be39-42cb190ebb32.png">
 
 12. He changes to the forum tab.
-<img width="800" alt="8" src="https://user-images.githubusercontent.com/75089029/230798111-ce1ea349-93c3-4376-b84a-7097b624dea0.png">
+<img width="800" alt="9" src="https://user-images.githubusercontent.com/75089029/230798111-ce1ea349-93c3-4376-b84a-7097b624dea0.png">
 
 13. He reads the forum posts about his favorite game
-<img width="800" alt="9" src="https://user-images.githubusercontent.com/83141387/228172928-b4b79138-50e6-4b5b-9935-e7bf59ad079c.png">
+<img width="800" alt="10" src="https://user-images.githubusercontent.com/83141387/228172928-b4b79138-50e6-4b5b-9935-e7bf59ad079c.png">
