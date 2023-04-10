@@ -77,6 +77,7 @@ As a member of this group, I had various responsibilities. Those were:
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
+| Creating Personal Information Page | Documentation | [#99](https://github.com/bounswe/bounswe2023group5/issues/99) | 1 hour |
 | Creating User Scenario For Creates An E-Sport Event | Design | [#102](https://github.com/bounswe/bounswe2023group5/issues/102) | 2 hours 30 mins|
 | Creating My Contributions Table and Report | Documentation | [#101](https://github.com/bounswe/bounswe2023group5/issues/101) | 2 hours 30 mins|
 
