@@ -120,7 +120,7 @@
 | Attended Milestone Meeting  | Discussion | | 1 hour |
 | Designing Sequence Diagram: Profile | Design | [#83](https://github.com/bounswe/bounswe2023group5/issues/83) | 3 hour |
 | RAM and Communication Plan | Documentation | [#87](https://github.com/bounswe/bounswe2023group5/issues/87) | 5 hour |
-| Adding Contributions of Zeynep Baydemir | Documentation | [#100](https://github.com/bounswe/bounswe2023group5/issues/100) | 2 hour |
+| Adding Contributions | Documentation | [#100](https://github.com/bounswe/bounswe2023group5/issues/100) | 2 hour |
 </ul>
 </details>
 </blockquote></details>
