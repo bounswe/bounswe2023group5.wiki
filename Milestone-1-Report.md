@@ -90,7 +90,7 @@ and make some research about the project features. For example, we want to add a
 
 # 6. Deliverables
 
-## 6.1. Requirements
+## 6.1 Requirements
 ### 6.1.1 Software Requirement Specification
 * [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
 ### 6.1.2 Mockups
@@ -113,11 +113,11 @@ and make some research about the project features. For example, we want to add a
 
 
 
-## 6.2. Software design documents in UML
+## 6.2 Software design documents in UML
 
 
 
 
-## 6.3. Project plan, RAM
+## 6.3 Project plan, RAM
 
 
