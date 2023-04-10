@@ -24,7 +24,7 @@
 ***
 ### Diagrams 
 * [Use Case Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Use-Case-Diagram)
-* [Class Diagram]()
+* [Class Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram)
 
 ### Milestones
