@@ -90,10 +90,10 @@ and make some research about the project features. For example, we want to add a
 
 # 6. Deliverables
 
-## 1. Requirements
-### 1.1 Software Requirement Specification
+## 6.1. Requirements
+### 6.1.1 Software Requirement Specification
 * [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
-### 1.2 Mockups
+### 6.1.2 Mockups
 * [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
 * [Events Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
 * [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
@@ -103,7 +103,7 @@ and make some research about the project features. For example, we want to add a
 * [Home Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Home-Page)
 * [Profile Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Profile-Page-Mockup)
 
-### 1.3 Scenarios
+### 6.1.3 Scenarios
 
 * [Unregistered User Scenario: Sign Up](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Sign-Up)
 * [Unregistered User Scenario: Search for a Game and Browse the Game Forum](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Search-for-a-Game-and-Browse-the-Game-Forum)
@@ -113,11 +113,11 @@ and make some research about the project features. For example, we want to add a
 
 
 
-## 2. Software design documents in UML
+## 6.2. Software design documents in UML
 
 
 
 
-## 3. Project plan, RAM
+## 6.3. Project plan, RAM
 
 
