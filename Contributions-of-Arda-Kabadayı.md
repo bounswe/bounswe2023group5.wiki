@@ -10,6 +10,8 @@ Group: 5
        <li>Creating the wiki sidebar: I was responsible for designing the project's wiki sidebar, which allows for quick access to various features and sections. </li>
        <li>Creating issue template: I was responsible for creating the issue template that helps the team to standardize the issue description and tracking.</li>
        <li>Creating requirements: I was responsible for creating the requirements related to events, including both the admin and recommendation parts. I also created the non-functional requirements that ensure the project's performance, scalability, and security.</li>
+   <li>Designing mockups: I made the authentication related parts of the mockup. I designed the <a href="https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up">authentication mockup page</a>.</li>
+<li>Creating scenarios: I was responsible for creating a unregistered user scenario for <a href="https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Sign-Up">sign up</a>.</li>
        <li>Designing diagrams: I was responsible for creating the use case, class, and sequence diagrams for the event and authentication features. In addition, I designed the class diagram for tags.</li>
        <li>Writing executive summary for our milestone report: I was responsible for writing the part that includes what we have done so far(status of our project) and our future plans.
 
