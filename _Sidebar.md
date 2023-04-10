@@ -22,18 +22,18 @@
 * [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
 
 ***
-### Diagrams 
+### 🪧 Diagrams 
 * [Use Case Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Use-Case-Diagram)
 * [Class Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Class-Diagram)
 * [Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram)
 
 ***
 
-### Milestones
-* [Milestone 1](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Report) 
+### 📬 Deliverables
+* [Milestone 1 report](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Report) 
 ***
 
-### 🎇  Contributions
+### 🎇 Contributions
 <details close>
 <summary>Cmpe 352 Contributions</summary>
 
@@ -54,7 +54,7 @@
 
 ***
 
-### 🪧 Mock Up
+### 📕 Mock Up
 * [Authentication Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
 * [Events Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
 * [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
