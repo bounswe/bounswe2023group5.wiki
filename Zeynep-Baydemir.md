@@ -38,3 +38,94 @@
 
 ***
 
+<details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
+<details><summary>Week 1</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent|
+| --- | --- | --- | --- | 
+| Attended Meeting Introductory Meeting and Meeting#1 | Discussion |  | 3 hour |
+| Learning Materials about GitHub | Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour |
+| Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3.5 hour |
+| Setting Up Communication Channel | Feature  | [#4](https://github.com/bounswe/bounswe2023group5/issues/4) | 30 minutes |
+| Creating Personal Information Page | Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 1.5 hour |
+
+
+</ul>
+</details>
+<details><summary>Week 2</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent|
+| --- | --- | --- | --- | 
+| Attended Meeting#2 | Discussion | | 2 hour |
+| Researching and Analyzing Requirements for User  | Research | [#19](https://github.com/bounswe/bounswe2023group5/issues/19) | 5 hour |
+| Learning Materials about GitHub | Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour |
+| Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3.5 hour |
+
+
+</ul>
+</details>
+<details><summary>Week 3</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent|
+| --- | --- | --- | --- | 
+| Attended Meeting#3 | Discussion | | 1.5 hour |
+| Determining the User Requirements for the Platform | Documentation | [#25](https://github.com/bounswe/bounswe2023group5/issues/25) | 5 hour |
+
+
+</ul>
+</details>
+<details><summary>Week 4</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent|
+| --- | --- | --- | --- | 
+| Attended Meeting#4 | Discussion | | 2 hour |
+| Designing the Mockup of Profile Page: Web | Design | [#32](https://github.com/bounswe/bounswe2023group5/issues/32) | 4 hour |
+
+</ul>
+</details>
+<details><summary>Week 5</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent|
+| --- | --- | --- | --- | 
+| Attended Meeting#5 | Discussion | | 1.5 hour |
+| Taking Notes of Meeting#5 and Adding Notes to Wiki | Documentation| [#44](https://github.com/bounswe/bounswe2023group5/issues/44) | 2.5 hour |
+| Designing the Mockup of Profile Page: Mobile| Design | [#32](https://github.com/bounswe/bounswe2023group5/issues/32) | 4 hour |
+
+
+</ul>
+</details>
+<details><summary>Week 6</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent|
+| --- | --- | --- | --- | 
+| Attended Meeting#6 | Discussion | | 1.5 hour |
+| Designing Class Diagram: User | Design | [#48](https://github.com/bounswe/bounswe2023group5/issues/48) | 2.5 hour |
+| Designing Class Diagram: Profile | Design | [#49](https://github.com/bounswe/bounswe2023group5/issues/49) | 3 hour |
+| Designing Use Case Diagram: Profile | Design | [#72](https://github.com/bounswe/bounswe2023group5/issues/72) | 3 hour |
+
+
+</ul>
+</details>
+<details><summary>Week 7</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent|
+| --- | --- | --- | --- | 
+| Attended Milestone Meeting  | Discussion | | 1 hour |
+| Designing Sequence Diagram: Profile | Design | [#83](https://github.com/bounswe/bounswe2023group5/issues/83) | 3 hour |
+| RAM and Communication Plan | Documentation | [#87](https://github.com/bounswe/bounswe2023group5/issues/87) | 5 hour |
+| Adding Contributions of Zeynep Baydemir | Documentation | [#100](https://github.com/bounswe/bounswe2023group5/issues/100) | 2 hour |
+</ul>
+</details>
+</blockquote></details>
+
+
+
+
+
