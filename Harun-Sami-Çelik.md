@@ -61,16 +61,5 @@
 </ul>
 </details>
 </blockquote></details>
-<details><summary><h2> Contributions for Cmpe 451</h2></summary><blockquote>
-<details><summary>Week 1</summary>
-<ul>
 
-| Description | Type of Work | Issue | Time Spent |
-| --- | --- | --- | --- |
-| fixing .. | bugfix | #96 | 6 hours |
-| meeting | discussion | - | 3 hours |
-
-</ul>
-</details>
-</blockquote></details>
 
