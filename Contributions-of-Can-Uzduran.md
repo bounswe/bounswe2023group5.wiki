@@ -1,3 +1,7 @@
+### Member
+Name: [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Can-Uzduran)
+<br>
+Group: 5
 ### Responsibilities
 <p>As a member of the project team, I have contributed to various tasks related to the design and documentation of the project. My specific responsibilities include:
    <ul>
@@ -12,16 +16,15 @@
 
 To sum up, I have contributed equally to the team's efforts, working on various design and documentation tasks to ensure the project's success and organization of the team.</p>
 
-<details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
 <details><summary>Week 1</summary>
 <ul>
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Introduction with the team | Discussion | #1 |
-| GitHub learning materials | Research | #5 |
-| Adding Your Favorite Repository To The Repository Research Page | Research | #8 |
-| Creating Personal Information Page | Documentation | #12 |
+| Introduction with the team | Discussion | [#1]() |
+| GitHub learning materials | Research | [#5]() |
+| Adding Your Favorite Repository To The Repository Research Page | Research | [#8]() |
+| Creating Personal Information Page | Documentation | [#12]() |
 
 </ul>
 </details>
@@ -30,9 +33,9 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Creating first descriptive README page of repository | Design | #9 |
-| Creating template for meeting notes | Design | #13 |
-| Adding notes of Meeting-1 as the note taker | Discussion | #16 |
+| Creating first descriptive README page of repository | Design | [#9](https://github.com/bounswe/bounswe2023group5/issues/9) |
+| Creating template for meeting notes | Design | [#13](https://github.com/bounswe/bounswe2023group5/issues/13) |
+| Adding notes of Meeting-1 as the note taker | Discussion | [#16](https://github.com/bounswe/bounswe2023group5/issues/16) |
 </ul>
 </details>
 
@@ -41,9 +44,9 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Scanning Event Related User and System Requirements of Our Video Game Review Platform | Discussion | #18 |
-| Determining the Functional Requirements About the Event Feature of the Platform | Documentation | #27 |
-| Determining Non-Functional Requirements | Documentation | #28 |
+| Scanning Event Related User and System Requirements of Our Video Game Review Platform | Discussion | [#18](https://github.com/bounswe/bounswe2023group5/issues/18) |
+| Determining the Functional Requirements About the Event Feature of the Platform | Documentation | [#27](https://github.com/bounswe/bounswe2023group5/issues/27) |
+| Determining Non-Functional Requirements | Documentation | [#28](https://github.com/bounswe/bounswe2023group5/issues/28) |
 </ul>
 </details>
 
@@ -52,7 +55,7 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Mockup Design of "Events" Page | Design | #34 |
+| Mockup Design of "Events" Page | Design | [#34](https://github.com/bounswe/bounswe2023group5/issues/34) |
 </ul>
 </details>
   
@@ -61,9 +64,9 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Designing Class Diagram: Event | Design | #50 |
-| Designing Class Diagram: Report | Design | #51 |
-| Designing Use Case Diagram : Report | Design | #52 |
+| Designing Class Diagram: Event | Design | [#50](https://github.com/bounswe/bounswe2023group5/issues/50) |
+| Designing Class Diagram: Report | Design | [#51](https://github.com/bounswe/bounswe2023group5/issues/51) |
+| Designing Use Case Diagram : Report | Design | [#52](https://github.com/bounswe/bounswe2023group5/issues/52) |
 </ul>
 </details>
 
@@ -72,33 +75,20 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Designing Class Diagram: Tag | Design | #58 |
-| Designing Sequence Diagram: Report | Design | #79 |
-| Designing Use Case Diagram: Admin | Design | #85 |
-| Adding Personal Contribution Page | Documentation | #94 |
-| Merging All Sequence Diagrams Into One | Design | #107 |
-| Writing Evaluation of Tools and Processes That We Have Used to Manage Our Team Project Section for Our Milestone Report | Documentation | #108 |
+| Designing Class Diagram: Tag | Design | [#58](https://github.com/bounswe/bounswe2023group5/issues/58) |
+| Designing Sequence Diagram: Report | Design | [#79](https://github.com/bounswe/bounswe2023group5/issues/79) |
+| Designing Use Case Diagram: Admin | Design | [#85](https://github.com/bounswe/bounswe2023group5/issues/85) |
+| Adding Personal Contribution Page | Documentation | [#94](https://github.com/bounswe/bounswe2023group5/issues/94) |
+| Merging All Sequence Diagrams Into One | Design | [#107](https://github.com/bounswe/bounswe2023group5/issues/107) |
+| Writing Evaluation of Tools and Processes That We Have Used to Manage Our Team Project Section for Our Milestone Report | Documentation | [#108](https://github.com/bounswe/bounswe2023group5/issues/108) |
+| Add Contributions Section to the Repository | Design | [#113](https://github.com/bounswe/bounswe2023group5/issues/113) |
 </ul>
 </details>
   
-</blockquote></details>
 
 ### Management Related Significant Issues:
 
 Mainly, I have two issues related to management and organization of the repository
 * [Creating the initial descriptive README page of the repository](https://github.com/bounswe/bounswe2023group5/issues/9) for rapid access to each member's personal information page and giving initial informations about our team such as team members and project description
 * [Creating meeting note template](https://github.com/bounswe/bounswe2023group5/issues/13) in order to standardize contents and appearance of meeting notes.
-
-
-<!-- <details><summary><h2> Contributions for Cmpe 451</h2></summary><blockquote>
-<details><summary>Week 1</summary>
-<ul>
-
-| Description | Type of Work | Issue |
-| --- | --- | --- |
-| fixing .. | bugfix | #96 |
-| meeting | discussion | - |
-
-</ul>
-</details>
-</blockquote></details> -->
+* [Writing evaluation of tools and processes that we have used to manage our team project section for our milestone report](https://github.com/bounswe/bounswe2023group5/issues/108) which includes the tools and application we have been using, in addition to processes that have taken a part of organization and progression throughout our development period.
