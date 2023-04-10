@@ -30,7 +30,7 @@
 * [Alperen Bırçak]()
 * [Arda Kabadayı]()
 * [Bilal Atım]()
-* [Can Uzduran]()
+* [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Can-Uzduran)
 * [Çisel Zümbül]()
 * [Deniz Ünal]()
 * [Ege Ekşi]()
