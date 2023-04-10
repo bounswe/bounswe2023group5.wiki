@@ -15,6 +15,11 @@
 
 </details>
 
+
+***
+
+### :phone: [Communication Plan](https://github.com/bounswe/bounswe2023group5/wiki/Communication-Plan)
+
 ***
 
 ### 📝 Requirements
