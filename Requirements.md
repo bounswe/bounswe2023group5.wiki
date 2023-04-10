@@ -371,6 +371,12 @@
             <li> 1.1.9.4.6 Admins should be able edit all the games</li>
         </ul>
     </details>
+    <details><summary> <b>1.1.9.5 Promotion</b></summary>
+        <ul>
+            <li> 1.1.9.5.1 Admins shall be able to see promotion requests</li>
+            <li> 1.1.9.5.2 Admins shall be able to accept or decline promotion requests</li>
+        </ul>
+    </details>
     
 </blockquote></details>
 
