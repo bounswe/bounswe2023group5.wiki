@@ -25,7 +25,6 @@ Bilal is an undergraduate student in computer engineering at Boğaziçi Universi
 ---
 
 * He is signed up for the platform.
-* He has created an event and the event has attendees enrolled.
 * He has opened the website and logged in to his profile.
 * He has accessed the event page for the event he has organized.
 
