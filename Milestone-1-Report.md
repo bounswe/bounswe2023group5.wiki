@@ -1,5 +1,5 @@
-<h1>CMPE 352 Milestone Report 1 (Group 5)</h1>
-<h3>Contributors</h3>
+# CMPE 352 Milestone Report 1 (Group 5)
+### Contributors
 
 - [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
 
@@ -26,20 +26,41 @@
 - [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Zeynep-Baydemir)
 
 
-# Table Of Contents
+# Table of contents
 
 - [Table Of Contents](#table-of-contents)
-  - [1. Executive Summary](#1-executive-summary)
-    - [1.1 Introduction](#11-introductionproject-description)
-    - [1.2 Project Status](#12-project-status)
-    - [1.3 Future Plans](#13-future-plans)
-
-  - [2. List and Status of Deliverables](#2-list-and-status-of-deliverables)
-  - [3. Evaluation of Deliverables](#3-evaluation-of-deliverables)
-  - [4. Evaluation of Tools and Processes](#4-evaluation-of-tools-and-processes)
-  - [5. Table of Work Done by Each Team Member](#5-table-of-work-done-by-each-team-member)
-  - [6. Deliverables](#6-deliverables)
-
+- [1. Executive Summary](#1-executive-summary)
+  - [1.1 Introduction/Project Description](#11-ntroductionproject-description)
+- [2. List and Status of Deliverables](#2-list-and-status-of-deliverables)
+- [3. Evaluation of Deliverables](#3-evaluation-of-deliverables)
+    - [3.1 Project Repository](#31-project-repository)
+    - [3.2 Requirements](#32-requirements)
+    - [3.3 Scenarios And Mockups](#33-scenarios-and-mockups)
+    - [3.4 Software Design Documents in UML](#34-software-design-documents-in-uml)
+    - [3.4.1 Use-Case Diagram](#341-use-case-diagram)
+    - [3.4.2 Class Diagram](#342-class-diagram)
+    - [3.4.3 Sequence Diagram](#343-sequence-diagram)
+    - [3.5 Project Plan & RAM](#35-project-plan--ram)
+    - [3.6 Communication Plan](#36-communication-plan)
+- [4. Evaluation of Tools and Processes](#4-evaluation-of-tools-and-processes)
+  - [4.1 Evaluation of Tools](#41-evaluation-of-tools)
+    - [4.1.1 GitHub](#411-github)
+    - [4.1.2 Discord](#412-discord)
+    - [4.1.3 Figma](#413-figma)
+    - [4.1.4 diagrams.net](#414-diagramsnet)
+    - [4.1.5 Trello](#415-trello)
+  - [4.2 Evaluation of Processes](#42-evaluation-of-processes)
+    - [4.2.1 Issue Usage and Management](#421-ssue-usage-and-management)
+    - [4.2.2 Team Meetings](#422-team-meetings)
+    - [4.2.3 Teaching Assistant / Stakeholder Meetings](#423-teaching-assistant--stakeholder-meetings)
+- [5. Table of Work Done by Each Team Member](#5-table-of-work-done-by-each-team-member)
+- [6. Deliverables](#6-deliverables)
+  - [6.1 Requirements](#61-requirements)
+    - [6.1.1 Software Requirement Specification](#611-software-requirement-specification)
+    - [6.1.2 Mockups](#612-mockups)
+    - [6.1.3 Scenarios](#613-scenarios)
+  - [6.2 Software design documents in UML](#62-software-design-documents-in-uml)
+  - [6.3 Project plan, RAM and Communication Plan](#63-project-plan-ram-and-communication-plan)
 
 
 
