@@ -5,16 +5,10 @@ Name: [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Haru
 Group: 5
 
 # Responsibilities
-As a member of this group, I had various responsibilities. Those were:
+As a member of this project group, I had some responsibilities. Those were:
 
-* Creating the Trello Page: I was responsible for creating the Trello page that is used to mindstorm ideas and unofficialy divide up tasks.
-* Contributing to Requirements: My responsibilty regarding the requirements concerned the group functionality.
-* Designing Diagrams: I contributed to creation of Use Case, Class and Sequence diagrams for tthe group functionality.
-* Designing Mockups: I designed the Home Page and Groups Page mockups for the project.
-* Writing the Executive Summary: I wrote the Introduction and Project Description part of the milestone report.
-* Participating in Team Meetings: I actively participated in the decision making and task division that happened in the team meetings.
-
-
+* Participating in Team Meetings: I participated our weekly meetings.
+* Creating Scenarios: Me and Bilal were responsible for creating a user scenario for [Create An E-Sport Event](https://github.com/bounswe/bounswe2023group5/wiki/User-Scenario-For-Create-An-E-Sport-Event).
 
 
 # Contributions of Harun Sami Çelik
