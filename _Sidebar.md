@@ -26,7 +26,7 @@
 <details close>
 <summary>Cmpe 352 Contributions</summary>
 
-* [Ali Başaran]()
+* [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ali-Başaran)
 * [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Alperen-B%C4%B1r%C3%A7ak)
 * [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1)
 * [Bilal Atım]()
