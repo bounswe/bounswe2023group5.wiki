@@ -31,7 +31,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3 hours
 | Creating Wiki Home Page | Documentation | [#3](https://github.com/bounswe/bounswe2023group5/issues/3) | 3 hours
 | Creating Personal Information Page | Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 2 hours
-| Attending Meeting 2 | Discussion | [#16](https://github.com/bounswe/bounswe2023group5/issues/16) | 1 hour
+| Attending Meeting 2 | Discussion | - | 1 hour
 
 </ul>
 </details>
