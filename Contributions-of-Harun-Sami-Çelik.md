@@ -1,6 +1,7 @@
 # Member
 
-Name: [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Harun-Sami-%C3%87elik) 
+Name: [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Harun-Sami-%C3%87elik)
+
 Group: 5
 
 # Responsibilities
