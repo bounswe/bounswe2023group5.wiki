@@ -19,6 +19,7 @@
        <li> <b> Group: Voluntary community of users who wish to interact with each other about a common, defined subject.</li>
        <li> <b> Guest user: A user who has not signed up to the system.</li>
        <li> <b> Moderator: A user who is responsible for overseeing and maintaining a specific forum.</li>
+       <li> <b> Notification: A message that will show up in user's inbox that user can read anytime.</li>
        <li> <b> Post: A unit of content that allows users to share their knowledge, opinions, and experiences related to gaming, and to engage with other like-minded individuals in a discussion about their favorite games.</li>
        <li> <b> Post Owner: User that created the relevant post(s) </li>
        <li> <b> Private group: A group which can limit people who can join by an application process.</li>
