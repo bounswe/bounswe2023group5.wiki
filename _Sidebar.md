@@ -74,5 +74,8 @@
 * [Meeting Note Template](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-Note-Template)
 * [Contributions Template](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-Page-Template)
 
+### Milestones
+* [Milestone 1](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Report) 
+***
 
 
