@@ -127,7 +127,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 ## Management Related Significant Issues:
 Mainly, I have these issues related to management:
-* Our team meets every week. We need a class. I and Said arranged a class for meetings.
+* Our team meets every week, so we needed a class. I and Said arranged a class for meetings.
 * I was responsible for the [setting up the brainstorming platform](https://github.com/bounswe/bounswe2023group5/issues/11).
 * I was also responsible for the [integrity of the class diagram](https://github.com/bounswe/bounswe2023group5/issues/71)
 * We divided the moderation and note taking tasks among the team members. Moderator and the note taker changes every week. I was the [note taker of the meeting 4](https://github.com/bounswe/bounswe2023group5/issues/36). I did not do moderation task yet. 
