@@ -250,5 +250,5 @@ Every two or three weeks depending on the workload on the time interval we've pl
 ## 6.3 Project plan, RAM and Communication Plan
 * [RAM](https://github.com/bounswe/bounswe2023group5/wiki/RAM)
 * [Communication Plan](https://github.com/bounswe/bounswe2023group5/wiki/Communication-Plan)
-
+* [project plan](https://github.com/bounswe/bounswe2023group5/wiki/Project-Plan)
 
