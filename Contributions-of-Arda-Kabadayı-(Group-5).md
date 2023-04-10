@@ -97,6 +97,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | Designing Sequence Diagram: Event | Design | [#81](https://github.com/bounswe/bounswe2023group5/issues/81) |
 | Designing Sequence Diagram: Authentication | Design | [#82](https://github.com/bounswe/bounswe2023group5/issues/82) |
 | Creating User Scenario For Sign Up | Design | [#90](https://github.com/bounswe/bounswe2023group5/issues/90) |
+| Adding Pernonal Contribution Page | Documentation | [#93](https://github.com/bounswe/bounswe2023group5/issues/93) |
 | Writing Executive Summary for Our Milestone Report | Documentation | [#109](https://github.com/bounswe/bounswe2023group5/issues/109) |
 </ul>
 </details>
