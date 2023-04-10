@@ -14,24 +14,23 @@ As a member of this group, I had various responsibilities. Those were:
 * Writing the Executive Summary: I wrote the Introduction and Project Description part of the milestone report.
 * Participating in Team Meetings: I actively participated in the decision making and task division that happened in the team meetings.
 
-Overall, I feel I was an active member of the projects development.
 
 
 
 # Contributions of Harun Sami Çelik
 
 <details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
+
 <details><summary>Week 1</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-
-| Watching Learning Materials about GitHub| Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour |
-| Filling Up My Available Slots on Survey the To Decide On A Regular Meeting Time| Discussion| [#6](https://github.com/bounswe/bounswe2023group5/issues/6) | 15 mins
-| Reviewing The GitHub Issue Labels| Review | [#7](https://github.com/bounswe/bounswe2023group5/issues/7) | 15 mins|
-| Repository Research and Creating Its Page on Wiki| Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 4 hours |
-| Creating Personal Information Page| Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 1 hours |
+| Watching Learning Materials about GitHub | Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour |
+| Filling Up My Available Slots on Survey the To Decide On A Regular Meeting Time | Discussion | [#6 (https://github.com/bounswe/bounswe2023group5/issues/6) | 15 mins |
+| Reviewing The GitHub Issue Labels | Review | [#7](https://github.com/bounswe/bounswe2023group5/issues/7) | 15 mins |
+| Repository Research and Creating Its Page on Wiki | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 4 hours |
+| Creating Personal Information Page | Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 1 hours |
 | Examining the previous years’ group repositories, issue structures, wiki pages | Research | - | 2 hours |
 
 </ul>
