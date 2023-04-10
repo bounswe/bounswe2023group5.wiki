@@ -40,7 +40,7 @@
 * [Ege Ekşi]()
 * [Halis Bal]()
 * [Harun Sami Çelik]()
-* [Mehmet Said Yolcu]()
+* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu)
 * [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir)
 
 </details>
