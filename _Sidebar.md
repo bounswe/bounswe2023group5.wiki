@@ -28,7 +28,7 @@
 
 * [Ali Başaran]()
 * [Alperen Bırçak]()
-* [Arda Kabadayı]()
+* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1-(Group-5))
 * [Bilal Atım]()
 * [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Can-Uzduran)
 * [Çisel Zümbül]()
