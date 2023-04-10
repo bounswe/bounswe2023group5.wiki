@@ -34,8 +34,8 @@
 
 <br/>
 
-## 1. Executive Summary
-### 1.1 Introduction/Project Description
+# 1. Executive Summary
+## 1.1 Introduction/Project Description
 
 Our project is a multi-faceted social media platform geared towards the main players of the gaming industry, those being developers, gamers and event organizers. The projects main goal is to become a  social media for video game enthusiasts to use for interacting with the community and discovering further communities they'd be interested in. Our secondary goal is to differantiate ourselves from existing social media that fills these niches, such as Reddit, by having unique core functionalities. The main functionalities users will interact with are the "Games", "Groups" and "Events" functionalities.
 
@@ -70,7 +70,7 @@ which might be useful for us for the next semester. We will decide language pref
 and make some research about the project features. For example, we want to add a feature that enables users to signing up to our application with using their Steam accounts. For this feature we will make some research about the feasibility of it and read the Steam Web Api documentation. Also we will learn how to use Figma because it will help us to concretize the designs in our minds.</p>
 
 
-## 2. List and Status of Deliverables
+# 2. List and Status of Deliverables
 
 | Deliverable Name | Delivery Status | Due Date | Delivery Date |
 | --- | --- | --- | --- |
@@ -82,10 +82,42 @@ and make some research about the project features. For example, we want to add a
 | Communication Plan | Delivered | 10/04/2023, Monday | 06/03/2023, Monday |
 | Milestone Report | Delivered | 10/04/2023, Monday | 10/04/2023, Monday |
 
-## 3. Evaluation of Deliverables
+# 3. Evaluation of Deliverables
 
-## 4. Evaluation of Tools and Processes
+# 4. Evaluation of Tools and Processes
 
-## 5. Table of Work Done by Each Team Member
+# 5. Table of Work Done by Each Team Member
 
-## 6. Deliverables
+# 6. Deliverables
+
+## 1. Requirements
+### 1.1 Software Requirement Specification
+* [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
+### 1.2 Mockups
+* [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
+* [Events Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
+* [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
+* [Game Reviews Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Game-Reviews-Mockup)
+* [Games Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Games-Page)
+* [Group Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Group-Pages)
+* [Home Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Home-Page)
+* [Profile Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Profile-Page-Mockup)
+
+### 1.3 Scenarios
+
+* [Unregistered User Scenario: Sign Up](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Sign-Up)
+* [Unregistered User Scenario: Search for a Game and Browse the Game Forum](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Search-for-a-Game-and-Browse-the-Game-Forum)
+* [Registered User Scenario: Create An E Sport Event](https://github.com/bounswe/bounswe2023group5/wiki/User-Scenario-For-Create-An-E-Sport-Event)
+* [Registered User Scenario: Create Post in a Game Forum](https://github.com/bounswe/bounswe2023group5/wiki/Registered-User-Scenario:-Create-Post-in-a-Game-Forum)
+* [Registered User Scenario: Search For Groups and Join A Group](https://github.com/bounswe/bounswe2023group5/wiki/Registered-User-Scenerio:-Search-For-Groups-and-Join-A-Group)
+
+
+
+## 2. Software design documents in UML
+
+
+
+
+## 3. Project plan, RAM
+
+
