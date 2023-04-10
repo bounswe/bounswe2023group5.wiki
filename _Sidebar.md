@@ -18,10 +18,6 @@
 
 ***
 
-### :phone: [Communication Plan](https://github.com/bounswe/bounswe2023group5/wiki/Communication-Plan)
-
-***
-
 ### 📝 Requirements
 * [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
 
@@ -77,9 +73,14 @@
 
 ***
 
+### :phone: [Communication Plan](https://github.com/bounswe/bounswe2023group5/wiki/Communication-Plan)
+
+***
+
 ### 📝 [RAM](https://github.com/bounswe/bounswe2023group5/wiki/RAM)
  
 ***
+
 
 
 ### 📚 Research
