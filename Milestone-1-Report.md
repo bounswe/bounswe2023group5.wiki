@@ -47,7 +47,7 @@ The forum functionality of the project is a multi purpose component that handles
 
 The events functionality is an another core functionality of our project. The events page will be used to advertise various events, by professional event organizers or other community members. Those events range from large gaming conventions to online machinima performances. Gamers can filter those events to their interests and find opportunities to socialise with other gamers, participate in fun events or find new interests. 
 
-There will be a lot of other functionalities to make the users experience more streamlined and interactive. The platform will allow users to have a profile page to customize their online apperance. Users will be able to follow forums to have a central feed to consume content. More proffesional members of the community will be able to promote events, games and forum posts, which will act as a revenue generator.
+There will be a lot of other functionalities to make the users experience more streamlined and interactive. Some of the highlights are: a customizable profile page that users can use to track their and others activites or highglight their achievements, a central feed users can use to browse all the forums they are subscribed to, a promotion system to act as a revenue generator, and a annotation feature to enchance the image posts.
 
 In summary, we hope to create a central hub for the masive hobby that is video gaming. We tailored our core functionalities in a way that will result in a community driven social media that will also cater to proffesional users, so that the user does not feel alienated. We also think we achieved to differantiate ourselves from other social media so gamers will have a reason to choose us over competitors.
 
