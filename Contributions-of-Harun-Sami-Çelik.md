@@ -1,3 +1,6 @@
+# Member
+
+# Responsibilities
 As a member of this group, I had various responsibilities. Those were:
 
 * Creating the Trello Page: I was responsible for creating the Trello page that is used to mindstorm ideas and unofficialy divide up tasks.
