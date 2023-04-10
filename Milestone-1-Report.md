@@ -1,7 +1,5 @@
 # Table Of Contents
 
-# Table of contents
-
 - [Table Of Contents](#table-of-contents)
   - [1. Executive Summary](#1-executive-summary)
     - [Introduction](#introduction)
