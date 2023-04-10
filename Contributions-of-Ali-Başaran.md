@@ -1,9 +1,7 @@
 ## Member: Ali Başaran
-My name is Ali Başaran, I am a junior computer engineering student. I am interested in deep learning and robotics. I am currently working at Cognitive Learning and Robotics Lab (Colors) at Bogazici University. I was a data science and automation intern in Nokia.
-
-I like doing sports and watching sports matches generally. I like playing football and watching football. I also go to gym regularly. In addition to sports, I like music. I listen music and play guitar in my free times. I am also a gamer. Especially, I like playing fps games
-
-I am a member of group 5. We are junior computer engineering students. We all are taking the CMPE352 course 2023 spring semester. Our group's project is a video game review platform where users discuss video games, create related events and find friends to play together and share their achievements. We are doing mockups, class diagrams sequence etc. before implementation.
+Name: [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
+<br/>
+Group: 5
 
 
 ## Responsibilities
