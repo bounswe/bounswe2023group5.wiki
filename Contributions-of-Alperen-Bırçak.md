@@ -20,7 +20,6 @@ Overall, I feel I was an active member of the projects development.
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-
 | Watching Learning Materials about GitHub| Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour |
 | Filling Up My Available Slots on Survey the To Decide On A Regular Meeting Time| Discussion| [#6](https://github.com/bounswe/bounswe2023group5/issues/6) | 15 mins
 | Reviewing The GitHub Issue Labels| Review | [#7](https://github.com/bounswe/bounswe2023group5/issues/7) | 15 mins|
