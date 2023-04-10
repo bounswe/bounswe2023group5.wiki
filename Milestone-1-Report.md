@@ -31,6 +31,8 @@
 - [Table Of Contents](#table-of-contents)
 - [1. Executive Summary](#1-executive-summary)
   - [1.1 Introduction/Project Description](#11-ntroductionproject-description)
+  - [1.2 Project Status](#12-project-status)
+  - [1.3 Future Plans](#13-future-plans)
 - [2. List and Status of Deliverables](#2-list-and-status-of-deliverables)
 - [3. Evaluation of Deliverables](#3-evaluation-of-deliverables)
     - [3.1 Project Repository](#31-project-repository)
