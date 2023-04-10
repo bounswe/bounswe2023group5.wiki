@@ -23,10 +23,10 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Attending Introductory Meeting | Discussion | [#1](https://github.com/bounswe/bounswe2023group5/issues/1) | 2 hours
+| Attending to the Introductory Meeting | Discussion | [#1](https://github.com/bounswe/bounswe2023group5/issues/1) | 2 hours
 | Watching Learning Materials about GitHub | Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour
 | Assigning Moderators and Note Takers for Meetings | Discussion | [#6](https://github.com/bounswe/bounswe2023group5/issues/6) | 20 minutes
-| Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3 hours
+| Researching a Repository | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3 hours
 | Creating Personal Information Page | Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 2 hours
 | Attending Meeting #1 | Discussion | [#16](https://github.com/bounswe/bounswe2023group5/issues/16) | 1 hour
 
