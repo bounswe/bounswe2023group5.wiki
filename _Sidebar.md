@@ -37,7 +37,7 @@
 * [Halis Bal]()
 * [Harun Sami Çelik]()
 * [Mehmet Said Yolcu]()
-* [Zeynep Baydemir]()
+* [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir)
 
 </details>
 
