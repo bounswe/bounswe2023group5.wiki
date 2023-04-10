@@ -20,7 +20,7 @@ Overall, I feel I was an active member of the projects development.
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Attending The Introductory Meeting With Team Members | Discussion | [#1](https://github.com/bounswe/bounswe2023group5/issues/1) | 2 hours
+
 | Watching Learning Materials about GitHub| Research | [#5](https://github.com/bounswe/bounswe2023group5/issues/5) | 1 hour |
 | Filling Up My Available Slots on Survey the To Decide On A Regular Meeting Time| Discussion| [#6](https://github.com/bounswe/bounswe2023group5/issues/6) | 15 mins
 | Reviewing The GitHub Issue Labels| Review | [#7](https://github.com/bounswe/bounswe2023group5/issues/7) | 15 mins|
@@ -92,9 +92,8 @@ Overall, I feel I was an active member of the projects development.
 | Designing UseCase Diagram For Group | Design | [#57](https://github.com/bounswe/bounswe2023group5/issues/57) | 3 hours|
 | Writing the Intoduction/Project Description Part of the Executive Summary | Design | [#119](https://github.com/bounswe/bounswe2023group5/issues/119) | 4 hours|
 | Creating My Contributions Table and Report | Documentation | [#118](https://github.com/bounswe/bounswe2023group5/issues/118) | 2 hours 30 mins|
-
 | Moderating Weekly Team Meeting [#6](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%235-Notes-30.03.2023)| Discussion | - | 2 hours|
-| Moderating [Milestone 1](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Meeting-Notes-08.04.2023) Meeting| Discussion | - | 1 hours 30 mins|
+| Moderating [Milestone 1](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Meeting-Notes-08.04.2023) Meeting | Discussion | - | 1 hours 30 mins|
 
 </ul>
 </details>
