@@ -1,3 +1,17 @@
+### Responsibilities
+<p>As a member of the project team, I have contributed to various tasks related to the design and documentation of the project. My specific responsibilities include:
+   <ul>
+       <li>Creating requirements</bold>: I was responsible for creating the requirements related to events, including both the user and system parts. I've also take part on creating the non-functional requirements that ensure the project's performance, scalability, and security.</li>
+
+<li>Designing diagrams: I was responsible for creating the use case, class, and sequence diagrams for the event and reporting features. In addition, I've taken some parts on designing the class diagram for Tags.</li>
+
+<li>Creating Meeting Note template: I was responsible for creating the meeting note template that helps the team to standardize the content and appearance of weekly meeting notes.</li>
+
+<li>Creating the README page: I was responsible for designing the initial descriptive README page of our repository, which allows for rapid access to team members' personal information page. Additionally, one can view the project description and team members easily through our README page.</li>
+</ul>
+
+To sum up, I have contributed equally to the team's efforts, working on various design and documentation tasks to ensure the project's success and organization of the team.</p>
+
 <details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
 <details><summary>Week 1</summary>
 <ul>
@@ -68,6 +82,12 @@
 </details>
   
 </blockquote></details>
+
+### Management Related Significant Issues:
+
+Mainly, I have two issues related to management and organization of the repository
+* [Creating the initial descriptive README page of the repository](https://github.com/bounswe/bounswe2023group5/issues/9) for rapid access to each member's personal information page and giving initial informations about our team such as team members and project description
+* [Creating meeting note template](https://github.com/bounswe/bounswe2023group5/issues/13) in order to standardize contents and appearance of meeting notes.
 
 
 <!-- <details><summary><h2> Contributions for Cmpe 451</h2></summary><blockquote>
