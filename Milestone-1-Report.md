@@ -192,6 +192,7 @@ Every two or three weeks depending on the workload on the time interval we've pl
 
 
 ## 6.2 Software design documents in UML
+* [Use Case Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Use-Case-Diagram)
 
 
 
