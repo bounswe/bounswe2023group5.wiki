@@ -26,6 +26,10 @@
 * [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
 
 ***
+### Diagrams 
+* [Use Case Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Use-Case-Diagram)
+* Class Diagram()
+* Sequence Diagrams()
 
 ### Milestones
 * [Milestone 1](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Report) 
