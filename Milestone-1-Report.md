@@ -168,6 +168,20 @@ Weekly meetings plays a crucial role for our development process. After covering
 Every two or three weeks depending on the workload on the time interval we've planned a meeting with our stakeholder who is our teaching assistant. We're mostly discuss about what we've done and the overall quality of our work. Most important aspect of these meetings are her feedback about resultant work of group. After these meeting we're updating our work according to her feedbacks. Hence, we keep ourselves updated everytime we're adding a new feature to our product. This type of meetings play a crucial role for our development process since there are lots of tasks to handle and it might be the case that not every group member pay enough attention to their tasks and overall work plan may fall behind, yet it's became easier for us to reecover from any fallbacks with the help of pinpoint feedbacks and comments of our teaching assistant.
 
 # 5. Table of Work Done by Each Team Member
+* [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ali-Başaran)
+* [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Alperen-B%C4%B1r%C3%A7ak)
+* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1)
+* [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Bilal-At%C4%B1m)
+* [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Can-Uzduran)
+* [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-%C3%87isel-Z%C3%BCmb%C3%BCl)
+* [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Deniz-%C3%9Cnal)
+* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ege-Ek%C5%9Fi)
+* [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Halis-Bal)
+* [Harun Sami Çelik]()
+* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu)
+* [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir)
+
+
 
 # 6. Deliverables
 
