@@ -1,6 +1,6 @@
 
 ## Member
-I'm Çisel Zümbül and I'm a proud member of Group 5. In order to get to know me better, you can check [here].(https://github.com/bounswe/bounswe2023group5/wiki/%C3%87isel-Z%C3%BCmb%C3%BCl)
+I'm Çisel Zümbül and I'm a proud member of Group 5. In order to get to know me better, you can check [here](https://github.com/bounswe/bounswe2023group5/wiki/%C3%87isel-Z%C3%BCmb%C3%BCl).
 
 ## Responsibilities
 My primary responsibilities as a member of Group 5, given the project's emphasis on effective communication, involved engaging in all group discussions and meetings, contributing my thoughts and perspectives to the team, and providing constructive feedback to other team members after carefully reviewing their work. Also completing assigned tasks and requests in a timely and efficient manner in order not to cause my team to lag behind the project schedule were one of the responsibilities of mine. Additionally, conducting research on topics that requires detailed investigation, presenting my findings with my team were some of the responsibilities assigned to me. As a member of the group, I was also assigned with the task of contributing to the requirement elicitation process and formalization of those. Furthermore, I played role in the design aspect of the project, whereby I made significant contributions to the development of various design artifacts, including mockups, scenarios, as well as class, use case, and sequence diagrams. 
