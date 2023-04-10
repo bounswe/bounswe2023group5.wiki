@@ -21,7 +21,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 ### Main Contributions
 
-<details><summary>Week 2</summary>
+<details><summary>Week 1</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -35,7 +35,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 </ul>
 </details>
-<details><summary>Week 3</summary>
+<details><summary>Week 2</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -47,7 +47,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 
 
-<details><summary>Week 4</summary>
+<details><summary>Week 3</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -58,7 +58,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 </ul>
 </details>
 
-<details><summary>Week 5</summary>
+<details><summary>Week 4</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -67,7 +67,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 </ul>
 </details>
 
-<details><summary>Week 6</summary>
+<details><summary>Week 5</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -81,7 +81,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 </ul>
 </details>
 
-<details><summary>Week 7</summary>
+<details><summary>Week 6</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
