@@ -54,6 +54,7 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | Repository Research | Research | [#8](https://github.com/bounswe/bounswe2023group5/issues/8) | 3 hours |
 | Selecting a Brainstorming Platform and Setting Up the Environment| Discussion | [#11](https://github.com/bounswe/bounswe2023group5/issues/11) | 2 hours|
 | Creating Personal Information Page| Documentation | [#12](https://github.com/bounswe/bounswe2023group5/issues/12) | 2 hours |
+| Attending to the Meeting 1 | Discussion | [#16](https://github.com/bounswe/bounswe2023group5/issues/16) | 1 hour |
 
 </ul>
 </details>
@@ -65,6 +66,7 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | --- | --- | --- | --- |
 | Researching Game Review Platforms and Brainstoriming About Requirements| Research | [#15](https://github.com/bounswe/bounswe2023group5/issues/15) | 4 hours |
 | Designing the Issue Template | Design | [#17](https://github.com/bounswe/bounswe2023group5/issues/17) | 3 hours |
+| Attending to the Meeting 2 | Discussion | [#20](https://github.com/bounswe/bounswe2023group5/issues/20) | 2 hours
 
 </ul>
 </details>
@@ -77,6 +79,7 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | --- | --- | --- | --- |
 | Designing the Requirements Page| Design | [#22](https://github.com/bounswe/bounswe2023group5/issues/22) | 2 hours |
 | Determining the Functional Requirements of Game Review Feature | Documentation | [#23](https://github.com/bounswe/bounswe2023group5/issues/23) | 5 hours |
+| Attending to the Meeting 3  | Discussion | [#24](https://github.com/bounswe/bounswe2023group5/issues/24) | 2 hours
 
 </ul>
 </details>
@@ -88,7 +91,7 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Designing the Mockup of Reviews Page| Design | [#31](https://github.com/bounswe/bounswe2023group5/issues/31) | 3 hours |
-| Taking Notes of Meeting #4 and Adding Them to Wiki | Documentation | [#36](https://github.com/bounswe/bounswe2023group5/issues/36) | 2 hours |
+| Attending to the Meeting 4 and Adding Notes to Wiki | Documentation | [#36](https://github.com/bounswe/bounswe2023group5/issues/36) | 3 hours |
 
 </ul>
 </details>
@@ -101,7 +104,7 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | --- | --- | --- | --- |
 | Designing Mockup of Forum Page| Design | [#38](https://github.com/bounswe/bounswe2023group5/issues/38) | 3 hours |
 | Designing Mockup of Games Page| Design | [#39](https://github.com/bounswe/bounswe2023group5/issues/39) | 3 hours |
-
+| Attending to the Meeting 5  | Discussion | [#44](https://github.com/bounswe/bounswe2023group5/issues/44) | 2 hours
 </ul>
 </details>
 
@@ -113,7 +116,8 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | --- | --- | --- | --- |
 | Designing Class Diagram: Recommendation| Design | [#45](https://github.com/bounswe/bounswe2023group5/issues/45) | 3 hours |
 | Designing Class Diagram: User Activity| Design | [#46](https://github.com/bounswe/bounswe2023group5/issues/46) | 3 hours |
-| Connecting the Classes and Completing the Class Diagram| Design | [#71](https://github.com/bounswe/bounswe2023group5/issues/71) | 3 hours |
+| Attending to the Meeting 6  | Discussion | [#67](https://github.com/bounswe/bounswe2023group5/issues/67) | 2 hours |
+
 
 </ul>
 </details>
@@ -126,9 +130,11 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | --- | --- | --- | --- |
 | Connecting the Classes and Completing the Class Diagram| Design | [#71](https://github.com/bounswe/bounswe2023group5/issues/71) | 3 hours |
 | Designing Use Case Diagram: Moderator| Design | [#73](https://github.com/bounswe/bounswe2023group5/issues/73) | 1 hours |
+| Attending to the Milestone 1 Meeting| Discussion | [#86](https://github.com/bounswe/bounswe2023group5/issues/86) | 1 hours |
 | Designing Sequence Diagram: Moderator| Design| [#88](https://github.com/bounswe/bounswe2023group5/issues/88) | 2 hours |
 | Adding Contributions of Ali Başaran| Documentation | [#89](https://github.com/bounswe/bounswe2023group5/issues/89) | 3 hours |
 | Creating User Scenario for the Guest User| Design | [#91](https://github.com/bounswe/bounswe2023group5/issues/91) | 3 hours |
+| Adding Deliverable Links to the Milestone Report 1 | Documentation | [#117](https://github.com/bounswe/bounswe2023group5/issues/91) | 2 hours |
 
 </ul>
 </details>
