@@ -63,7 +63,7 @@
 * [Unregistered User Scenario: Sign Up](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Sign-Up)
 * [Unregistered User Scenario: Search for a Game and Browse the Game Forum](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Search-for-a-Game-and-Browse-the-Game-Forum)
 * [Registered User Scenario: Create An E Sport Event](https://github.com/bounswe/bounswe2023group5/wiki/User-Scenario-For-Create-An-E-Sport-Event)
-
+* [Registered User Scenario: Create Post in a Game Forum](https://github.com/bounswe/bounswe2023group5/wiki/Registered-User-Scenario:-Create-Post-in-a-Game-Forum)
 
 ***
 
