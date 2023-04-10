@@ -7,7 +7,7 @@ Group: 5
    <ul>
        <li>Creating requirements</bold>: I was responsible for creating the requirements related to events, including both the user and system parts. I've also take part on creating the non-functional requirements that ensure the project's performance, scalability, and security.</li>
 
-<li>Designing diagrams: I was responsible for creating the use case, class, and sequence diagrams for the event and reporting features. In addition, I've taken some parts on designing the class diagram for Tags.</li>
+<li>Designing diagrams: I was responsible for creating the use case, class, and sequence diagrams for the event and reporting features. In addition, I've taken some parts on designing the class diagram for tags.</li>
 
 <li>Creating Meeting Note template: I was responsible for creating the meeting note template that helps the team to standardize the content and appearance of weekly meeting notes.</li>
 
