@@ -175,8 +175,8 @@ Every two or three weeks depending on the workload on the time interval we've pl
 ### 6.1.1 Software Requirement Specification
 * [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
 ### 6.1.2 Mockups
-* [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
-* [Events Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
+* [Authentication Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
+* [Events Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
 * [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
 * [Game Reviews Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Game-Reviews-Mockup)
 * [Games Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Games-Page)
