@@ -22,6 +22,22 @@
 
 ***
 
+### 🎇  Contributions
+* [Ali Başaran]()
+* [Alperen Bırçak]()
+* [Arda Kabadayı]()
+* [Bilal Atım]()
+* [Can Uzduran]()
+* [Çisel Zümbül]()
+* [Deniz Ünal]()
+* [Ege Ekşi]()
+* [Halis Bal]()
+* [Harun Sami Çelik]()
+* [Mehmet Said Yolcu]()
+* [Zeynep Baydemir]()
+
+***
+
 ### 🪧 Mock Up
 * [Authentication Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
 * [Events Page Mock Up](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
