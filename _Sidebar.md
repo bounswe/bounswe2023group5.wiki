@@ -99,7 +99,7 @@
 ***
 
 ### 📱 Practice App
-* [Practice App Documentation](https://github.com/bounswe/bounswe2023group5/wiki/Practice-App-Frontend-Documentation)
+* [Practice App Frontend Documentation](https://github.com/bounswe/bounswe2023group5/wiki/Practice-App-Frontend-Documentation)
 
 
 
