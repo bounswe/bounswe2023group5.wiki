@@ -1,6 +1,8 @@
 # How will you add your api request page to frontend?
 ## **Important!** After making your changes, open a pull request without pushing directly and don't forget to add the front-end team as a reviewer. 
 #### 1) First, you need to write your API post and get functions in the APIFunctions folder. Below you can find an example of the Post and Get functions.
+
+Don forget that you can use the utility fonctions getAPIUrl() and getUserEmail() !
 ![image](https://user-images.githubusercontent.com/9443815/236843932-ade707a1-38fb-45c4-945d-379ec85dc36f.png)
 
 #### 2) You need to write your elements correctly in the "apidata.js" file.
