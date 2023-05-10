@@ -9,14 +9,14 @@
 * Value of element key is an object which has 4 keys. First key is name, which is the title of your api. There is also postFunction, getFunction and form.
 * Form is an object and there are two elements. First element is buttonText and its value is text on the submit button. Second element is input and its value is also an object.
 * In input objects value, we can add as many input elements as we want to the input object value dictionary from the below input elements.
-* On your request page, you can get 2 types of input from the user.
+* On your request page, you can get 4 types of input from the user.
 
 ![image](https://user-images.githubusercontent.com/82322653/236806288-36b0754b-3811-430a-bb34-0df1f7c27b13.png)
 
-| Text Input | Select Input |
-| --- | --- |
-| You can get the input that the user writes in the text section. |You can take the selected option as input by providing options to the user. | 
-| Text Input has 3 fields. **type** must be "text", **name** must be a unique name and **label** should be the label name. | Select Input has 4 fields. **type** must be "select", **name** must be a unique name, **label** should be the label name ,and options is an array whose elements are objects. Option objects have two keys, name and value.  |
+| Text Input | Number Input | Bool Input | Select Input |
+| --- | --- | --- | --- |
+| You can get the input that the user writes in the text section. | You can get the number that the user writes in the text section. | You can get the input from a switch. |You can take the selected option as input by providing options to the user. | 
+| Text Input has 3 fields. **type** must be "text", **name** must be a unique name and **label** should be the label name. | Number Input has 3 fields. **type** must be "number", **name** must be a unique name and **label** should be the label name. | Bool Input has 3 fields. **type** must be "bool", **name** must be a unique name and **label** should be the label name. | Select Input has 4 fields. **type** must be "select", **name** must be a unique name, **label** should be the label name ,and options is an array whose elements are objects. Option objects have two keys, name and value.  |
 
 #### 3) Check the below example and its output
 ![image](https://user-images.githubusercontent.com/82322653/236811638-52666c80-9907-412e-b052-9ac802d7eb25.png) 
