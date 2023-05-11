@@ -101,6 +101,13 @@
 
 ### 📱 Practice App
 * [Practice App Frontend Documentation](https://github.com/bounswe/bounswe2023group5/wiki/Practice-App-Frontend-Documentation)
+***
 
+### API Documentation
+<details close>
+<summary>API Documentation for Practice App </summary>
+
+* [Top Games](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Top-Games)
+</details>
 
 
