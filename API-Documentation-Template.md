@@ -1,5 +1,9 @@
-Note: Do not copy this note to your page. Only change the italic parts and inside of the json code blocks to create your API Documentation for Practice App page. When re-writing the italic parts, write them in un-italicized form. You can check already created API Documentation pages also.
-End Note
+### Note: 
+- Do not copy this note to your page. 
+- Only change the italic parts and inside of the json code blocks to create your API Documentation for Practice App page. When re-writing the italic parts, write them in un-italicized form. 
+- You can check already created API Documentation pages also.
+- After you have created your page, do not forget to link them under **API Documentation/API Documentation for Practice App** heading on the sidebar. Please follow an alphabetical order in the list
+### End Note
 
 ## *Functionality* - POST
 - **Endpoint**: */api/v1/games/functionality*
