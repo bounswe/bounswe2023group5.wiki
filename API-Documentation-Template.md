@@ -2,10 +2,14 @@ Note: Do not copy this note to your page. Only change the italic parts and insid
 End Note
 
 ## *Functionality* - POST
-- **Endpoint**: */path/to/functionality*
+- **Endpoint**: */api/v1/games/functionality*
 - **Definition**: *Description of what will be done through that endpoint with the given verb*
-- **Query Parameters**: *query_parameter1:type1, query_parameter2_part2... or None* (*is it required?*)
+- **Query Parameters**: *query_parameter1:type1, query_parameter2:part2... or None* (*is it required?*)
 - **Body Data**: *body_parameter1:type1 , body_parameter2:type2 ... or None* (*is it required*)
+- **Example Request Query**: 
+```
+http://localhost:3001/api/v1/games/functionality?query_parameter1=type1
+```
 - **Example Request Body**: (*some description if the whole body cannot be shown*
 )
 ```json
@@ -22,10 +26,14 @@ End Note
 ```
 
 ## *Functionality* - GET
-- **Endpoint**: */path/to/functionality*
+- **Endpoint**: *api/v1/games/functionality*
 - **Definition**: *Description of what will be done through that endpoint with the given verb*
 - **Query Parameters**: *query_parameter1:type1, query_parameter2_part2... or None* (*is it required?*)
 - **Body Data**: *body_parameter1:type1 , body_parameter2:type2 ... or None* (*is it required*)
+- **Example Request Query**: 
+```
+http://localhost:3001/api/v1/games/functionality?query_parameter1=type1
+```
 - **Example Request Body**: (*some description if the whole body cannot be shown*
 )
 ```json
