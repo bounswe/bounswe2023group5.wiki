@@ -96,6 +96,7 @@
 * [Personal Information Template](https://github.com/bounswe/bounswe2023group5/wiki/Personal-Information-Page-Template)
 * [Meeting Note Template](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-Note-Template)
 * [Contributions Template](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-Page-Template)
+* [API Documentation Template](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-Template)
 ***
 
 ### 📱 Practice App
