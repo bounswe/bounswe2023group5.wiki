@@ -3,6 +3,10 @@
 - **Definition**: Requests the data for the top 100 games from a third party API and inserts them into the database
 - **Query Parameters**: None
 - **Body Data**: userEmail:string (it is required)
+- **Example Request Query**: 
+```
+http://localhost:3001/api/v1/games/topgames
+```
 - **Example Request Body**:
 ```json
 {
@@ -22,7 +26,11 @@
 - **Definition**: Returns the top 100 games that are added to the database for the user with email as *userEmail*
 - **Query Parameters**: userEmail: string (it is required)
 - **Body Data**: None
-- **Example Request**: `/api/v1/games/topgames?userEmail=john@mail.com`
+- **Example Request Query**: 
+```
+http://localhost:3001/api/v1/games/topgames?userEmail=john@mail.com
+```
+- **Example Request Body**: None
 - **Example Response Body**: (There are 100 json objects in the response only two of them is shown in the example)
 ```json
 [
