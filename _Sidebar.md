@@ -37,7 +37,7 @@
 * [Practice App report](https://github.com/bounswe/bounswe2023group5/wiki/Practice-App-Report)
 ***
 
-### 🎇 Contributions
+### 🎇 General Contributions
 <details close>
 <summary>Cmpe 352 Contributions</summary>
 
