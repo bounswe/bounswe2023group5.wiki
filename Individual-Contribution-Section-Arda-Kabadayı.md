@@ -59,7 +59,7 @@ Group: 5
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Attending Weekly Team Meeting #10| Discussion | - | 1 hour 30 mins|
+| Attending Weekly Team Meeting [#10](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%2310-Notes-11.05.2023)| Discussion | - | 1 hour 30 mins|
 | Creating Individual Contribution Section for Milestone Report | Documentation | [#327](https://github.com/bounswe/bounswe2023group5/issues/327) | 4 hours|
 | Writing Summary Of Practice App To The Report | Documentation | [#317](https://github.com/bounswe/bounswe2023group5/issues/317) | 2 hours|
 | Creating a Documentation Page for Game By Category API | Documentation | [#306](https://github.com/bounswe/bounswe2023group5/issues/306) | 2 hours|
