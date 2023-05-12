@@ -43,6 +43,8 @@ Group: 5
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Attending Weekly Team Meeting [#9](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%239-Notes-04.05.2023) | Discussion | - | 2 hours|
+| Implementing a Get Endpoint for Practice App | Feature | [#279](https://github.com/bounswe/bounswe2023group5/issues/279) | 5 hours |
+| Implementing a Post Endpoint for Practice App | Feature | [#281](https://github.com/bounswe/bounswe2023group5/issues/281) | 5 hours |
 
 </ul>
 </details>
@@ -53,9 +55,10 @@ Group: 5
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Attending Weekly Team Meeting [#10](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%2310-Notes-11.05.2023)| Discussion | - | 1 hour 30 mins|
-| Creating Individual Contribution Section for Milestone Report | Documentation | [#327](https://github.com/bounswe/bounswe2023group5/issues/327) | 4 hours|
-| Writing Summary Of Practice App To The Report | Documentation | [#317](https://github.com/bounswe/bounswe2023group5/issues/317) | 2 hours|
-| Creating a Documentation Page for Game By Category API | Documentation | [#306](https://github.com/bounswe/bounswe2023group5/issues/306) | 2 hours|
+| Creating Rock Paper Scissors Frontend Page | Feature | [#340](https://github.com/bounswe/bounswe2023group5/issues/340) | 2 hours |
+| Implementing Tests for Choice Endpoints | Test | [#342](https://github.com/bounswe/bounswe2023group5/issues/342) | 2 hours |
+| Creating Individual Contribution Section for Milestone Report | Documentation | [#344](https://github.com/bounswe/bounswe2023group5/issues/344) | 2 hours|
+| Creating a Documentation Page for Rock Paper Scissors API | Documentation | [#341](https://github.com/bounswe/bounswe2023group5/issues/341) | 2 hours|
 
 </ul>
 </details>
