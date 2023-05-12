@@ -47,7 +47,9 @@ us to identify the user, hence in a simple terms we can personalize our applicat
 Each team member implemented his/her own personal API that is using a third party external API. In order to enable user to select which API (s)he going to use, we
 implemented a dropdown mechanism. Via this feature, user can select which API (s)he going to use.
 
-![image](https://github.com/canuzdrn/learning-github/assets/99494301/66a3e381-f8ee-43f4-a40b-cc462a9b5455)
+<p align="center">
+  <img src="https://github.com/canuzdrn/learning-github/assets/99494301/66a3e381-f8ee-43f4-a40b-cc462a9b5455" />
+</p>
 
 * For further steps we will be using **Hearthstone Cards** as our API (Details in [here](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App---Card-By-Name))
 
