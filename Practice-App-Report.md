@@ -72,7 +72,8 @@ as the sorting criterion.
 ![image](https://github.com/canuzdrn/learning-github/assets/99494301/ba7bab3d-f24f-41ad-ba6c-f35d3237c8bb)
 
 
-
+## URL of practice app code and the tag
+* Tag Url: https://github.com/bounswe/bounswe2023group5/releases/tag/Group5-Practice-App-Release-v.0.1
 
 
 ## Any information we may need to test your application
