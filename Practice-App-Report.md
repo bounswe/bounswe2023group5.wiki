@@ -81,22 +81,23 @@ Every team member was also responsible for searching for third APIs that we can 
 * To stop the application, run "docker compose down".
 
 ## Challenges We Met As A Group:
-* Deciding as a team which tool to use for building the Practice App,
-* Dividing the team into frontend and backend groups and allowing everyone to choose the group they prefer,
-* Assigning tasks to each member to ensure everyone has a task they can and want to work on,
-* Listing the things everyone needs to learn, such as Javascript, Docker, React,
-* Setting up meetings within each group for frontend and backend separately,
-* Effectively using Github with the group members,
-* Ensuring effective communication between group members,
-* Writing clear and comprehensive documentation about the tasks to be done,
-* Reading, understanding, and implementing the documentation written,
-* Taking note of information, tasks, and warnings shared on communication channels,
-* Ensuring important messages do not get lost amidst excessive communication,
-* Checking and reviewing the work of other group members,
-* Providing help to struggling team members,
-* Merging the work done by different team members,
-* Resolving conflicts that arise,
-* Approving merge requests,
-* Identifying and resolving errors,
-* Failing to complete tasks on time leading to delays in other tasks,
-* Branch clutter caused by failure to delete branches after merging.
+* Deciding as a team which tool to use for building the Practice App
+* Dividing the team into frontend and backend groups and allowing everyone to choose the group they prefer
+* Assigning tasks to each member to ensure everyone has a task they can and want to work on
+* Listing the things everyone needs to learn, such as Javascript, Docker, React
+* Setting up meetings within each group for frontend and backend separately
+* Effectively using Github with the group members
+* Ensuring effective communication between group members
+* Writing clear and comprehensive documentation about the tasks to be done
+* Reading, understanding, and implementing the documentation written
+* Taking note of information, tasks, and warnings shared on communication channels
+* Ensuring important messages do not get lost amidst excessive communication
+* Checking and reviewing the work of other group members
+* Providing help to struggling team members
+* Merging the work done by different team members
+* Resolving conflicts that arise
+* Approving merge requests
+* Identifying and resolving errors
+* Failing to complete tasks on time leading to delays in other tasks
+* Branch clutter caused by failure to delete branches after merging
+* Testing each task before merging it
