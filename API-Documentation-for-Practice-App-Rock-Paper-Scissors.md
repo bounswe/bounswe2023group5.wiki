@@ -40,7 +40,7 @@ http://localhost:3001/api/v1/games/choice?userEmail=john@mail.com
     "user_choice": "scissors"
     "user_beats": "paper"
     "ai_choice": "paper"
-    "ai_beat"s: "rock"
+    "ai_beats": "rock"
     "result": "You win"
     }
 ]
