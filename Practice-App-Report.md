@@ -11,7 +11,7 @@
 * [Mehmet Said Yolcu]()
 * [Can Uzduran]()
 * [Deniz Ünal]()
-* [Çisel Zümbül]()
+* [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section--%C3%87isel-Z%C3%BCmb%C3%BCl)
 
 # 2. Executive Summary
 ## Summary Of Project
