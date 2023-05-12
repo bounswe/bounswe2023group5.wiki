@@ -102,7 +102,7 @@ These tests are responsible for ensuring that the API endpoint POST /api/v1/game
     expect(response.headers["content-type"]).toMatch(/json/);
     expect(response.body.status).toEqual("success");
     expect(response.body.message).toEqual(
-      "Game reviews for the game Human: Fall Flat are inserted to the database successfully"
+      "Games are inserted to database successfully"
     );
   });
 ```
@@ -120,11 +120,11 @@ These tests are responsible for ensuring that the API endpoint POST /api/v1/game
   });
    }
 ```
-  - Case 3: When game name field is missing, it should return status code 400 and an error message stating that all necessary fields should be provided.
+  - Case 3: When steamid field is missing, it should return status code 400 and an error message stating that all necessary fields should be provided.
 
 ```javascript
-    test("should respond with status code 400 and a error message in json with missing email", async function () {
-    const response = await request(app).post(url).send(missingEmailData);
+    test("should respond with status code 400 and a error message in json with missing steamid", async function () {
+    const response = await request(app).post(url).send(missingSteamidData);
     expect(response.status).toEqual(400);
     expect(response.headers["content-type"]).toMatch(/json/);
     expect(response.body.status).toEqual("Error");
@@ -132,19 +132,6 @@ These tests are responsible for ensuring that the API endpoint POST /api/v1/game
       "You should provide all the necessary fields"
     );
   });
-```
- - Case 4: When sort option is provided, it should still return status code 201 and a success message.
-```javascript
-    test("should respond with status code 400 and a error message in json with missing game name", async function () {
-    const response = await request(app).post(url).send(missingGameNameData);
-    expect(response.status).toEqual(400);
-    expect(response.headers["content-type"]).toMatch(/json/);
-    expect(response.body.status).toEqual("Error");
-    expect(response.body.message).toEqual(
-      "You should provide all the necessary fields"
-    );
-  });
-  
 ```
 
 ### GET /user
