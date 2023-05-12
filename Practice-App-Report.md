@@ -6,7 +6,7 @@
 * [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Bilal-At%C4%B1m)
 * [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Can-Uzduran)
 * [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section--%C3%87isel-Z%C3%BCmb%C3%BCl)
-* [Deniz Ünal]()
+* [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Deniz-%C3%9Cnal)
 * [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ege-Ek%C5%9Fi)
 * [Halis Bal]()
 * [Harun Sami Çelik]()
