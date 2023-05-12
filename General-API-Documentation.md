@@ -869,7 +869,7 @@ http://localhost:3001/api/v1/games/choice?userEmail=john@mail.com
 ]
 ```
 
-## API Documentation for Game by Deal
+## API Documentation for Practice App Game By Deal
 
 ### *Functionality* - POST
 - **Endpoint**: */api/v1/games/deal*
