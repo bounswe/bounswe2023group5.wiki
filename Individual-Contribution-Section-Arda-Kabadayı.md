@@ -65,7 +65,7 @@ Group: 5
 | Creating a Documentation Page for Game By Category API | Documentation | [#306](https://github.com/bounswe/bounswe2023group5/issues/306) | 2 hours|
 | Writing Summary Of Practice App To The Report | Documentation | [#317](https://github.com/bounswe/bounswe2023group5/issues/317) | 2 hours|
 | Creating a Tag For Practice App | Feature | [#351](https://github.com/bounswe/bounswe2023group5/issues/351) | 1 hour|
-| Creating Read Me For Backend | Documentation | [#354](https://github.com/bounswe/bounswe2023group5/issues/354) | 1 hours|
+| Creating Read Me For Backend | Documentation | [#354](https://github.com/bounswe/bounswe2023group5/issues/354) | 1 hour|
 
 
 
