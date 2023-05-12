@@ -34,7 +34,7 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 ***
 
 <details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
-<details><summary>Week 1</summary>
+<details><summary>Week 1 (01.03.23) </summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -50,7 +50,7 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 </ul>
 </details>
 
-<details><summary>Week 2</summary>
+<details><summary>Week 2 (09.03.23 - 15.03.23)</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -61,7 +61,7 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 </ul>
 </details>
 
-<details><summary>Week 3</summary>
+<details><summary>Week 3 (16.03.23 - 22.03.23)</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -74,7 +74,7 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 </ul>
 </details>
 
-<details><summary>Week 4</summary>
+<details><summary>Week 4 (23.03.23 - 29.03.23)</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -88,7 +88,7 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 </ul>
 </details>
 
-<details><summary>Week 5</summary>
+<details><summary>Week 5 (30.03.23 - 05.04.23)</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -102,7 +102,7 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 </ul>
 </details>
 
-<details><summary>Week 6</summary>
+<details><summary>Week 6 (06.04.23 - 12.04.23)</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -118,7 +118,7 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 </ul>
 </details>
 
-<details><summary>Week 7 - (13.04.23 - 19.04.23 <b>Mostly Spring Break</b>) </summary>
+<details><summary>Week 7 (13.04.23 - 19.04.23 <b>Mostly Spring Break</b>) </summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
