@@ -187,5 +187,79 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
 ```
 ## Sample Calls
 
+### Sample Call POST /api/v1/games/review
+ - Request
+```json
+   {
+    "userEmail": "ciselzumbul09@gmail.com",
+    "gameNameCriteria": "We were here together"
+   }
+```
+ - Response
+```json 
+   {
+    "status": "success",
+    "message": "Game reviews for the game We Were Here Together are inserted to the database successfully"
+   }
+```
+### Sample Call GET /api/v1/games/review?userEmail=
+ - Response
+```json 
+   [
+    {
+        "_id": "645e89755404d4b5fb64e316",
+        "user_email": "ciselzumbul09@gmail.com",
+        "game_name": "We Were Here Together",
+        "game_id": 8600,
+        "reviews": [
+            {
+                "review_text": "We Were Here Together is ultimately a bit of a let down on console. Some of the biggest puzzles are quite frustrating, some of the others rely on a poorly designed user interface, and the ones we most enjoyed were the shorter ones anyway. There are better coop puzzlers to spend your cash, time, and friendships on.",
+                "publish_date": "2021-02-23T00:00:00.000Z",
+                "_id": "645e89755404d4b5fb64e317"
+            },
+            {
+                "review_text": "We Were Here Together is a \"escape room\" type of videogame, exclusively for two players online. Communication through voice chat is essential to solve the puzzles, but some of them are not very intuitive and the story is weak. If you've got someone to play with (and a bit of patience) you'll have a very unique experience.",
+                "publish_date": "2021-02-22T00:00:00.000Z",
+                "_id": "645e89755404d4b5fb64e318"
+            },
+            {
+                "review_text": "We Were Here Together is a fun escape the room type of puzzle game with an interesting story and beautiful aesthetic and soundtrack. It's let down by some unnecessary difficulty and teething console issues with regards to controls.",
+                "publish_date": "2020-06-04T00:00:00.000Z",
+                "_id": "645e89755404d4b5fb64e319"
+            }
+        ],
+        "createdAt": "2023-05-12T18:46:13.632Z",
+        "updatedAt": "2023-05-12T18:46:13.632Z",
+        "__v": 0
+    },
+    {
+        "_id": "645822de18f58fece9cb3950",
+        "user_email": "ciselzumbul09@gmail.com",
+        "game_name": "Human: Fall Flat",
+        "game_id": 2906,
+        "reviews": [
+            {
+                "review_text": "Human: Fall Flat’s slapstick controls and ridiculous animation do a great job of making repeated, frustrating, and unfair failure at physics puzzles seem fun for a while. And when that fun runs out, you can extend it by bringing in a friend and drawing silly things on your goofball character. If you don’t play it, watch someone play it.",
+                "publish_date": "2016-07-28T04:00:00.000Z",
+                "_id": "645822de18f58fece9cb3951"
+            },
+            {
+                "review_text": "An abrupt ending that doesn't have much of a climax and some moments of fist-clenching frustration keep Human: Fall Flat from the upper echelons of puzzle gaming, but it's still something I plan on going back to with friends. Plus, it lets you draw on your character, leading to the butt you see in all of the screenshots. Apparently, I wasn't the only one who thought this was hilarious. This one was for you, Laura!",
+                "publish_date": "2016-08-06T04:00:00.000Z",
+                "_id": "645822de18f58fece9cb3952"
+            },
+            {
+                "review_text": "Human Fall Flat is a game that’s aware of how unusual it is and builds to its own strengths. Bob’s ungainly controls work particularly well in the invitingly designed worlds that let you play around, cheat and conspire with a co-op buddy.",
+                "publish_date": "2016-07-27T04:00:00.000Z",
+                "_id": "645822de18f58fece9cb3953"
+            }
+        ],
+        "createdAt": "2023-05-07T22:14:54.465Z",
+        "updatedAt": "2023-05-07T22:14:54.465Z",
+        "__v": 0
+    }
+]
+```
+
 ## Challenges
 In this project, I've encountered some challenges. Firstly, I wasn't familiar enough the Node.js and the JEST testing framework. I also haven't used non relational database before. Funny thing, we've chosen all of these technologies to implement things easily, however considering the time spent to get to learn them, maybe they weren't the best choices after all. Secondly, we had hard time in understanding the description of the project, we couldn't come to a mutual understanding for a long time, ended up having a lot of long meetings to make sure we were on the same page and this kept us from even starting to the project. Due to this delays, we had to do everything almost at the last moment and it was very stressful. To address these challenges in future projects, it would be important to carefully evaluate the technology choices considering the team's expertise and project requirements. Additionally, we shouldn't hesitate to ask many questions to ensure everyone understands the project objectives and timeline, which can help avoid delays and prevent a last-minute rush to complete the project.
