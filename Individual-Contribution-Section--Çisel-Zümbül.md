@@ -63,10 +63,41 @@
 </blockquote>
 
 ## Third Party APIs
+OpenCritic is a website that compiles reviews of video games from various online publications and calculates an average score based on these review scores. For the practice app, I'm utilizing two different endpoints from the [OpenCritic API](https://rapidapi.com/opencritic-opencritic-default/api/opencritic-api). The purpose of my page is to display a few reviews to users about the game they have searched for.
+
+<h3> Utilized endpoints </h3>
+
+   <blockquote> 
+<h3> GET: Game Search </h3>
+     Searches OpenCritic for games with similar names or titles.<br>
+     <b>route:</b> <i>https://opencritic-api.p.rapidapi.com/games/search
+</blockquote>
+
+ <blockquote> 
+<h3> GET: Reviews For Game </h3>
+     Gets reviews for a game with a specific Game ID. <br>
+     <b>route:</b> <i>https://opencritic-api.p.rapidapi.com/reviews/game/{gameid}
+</blockquote>
+
+For a detailed documentation, you can check [here](https://app.swaggerhub.com/apis-docs/OpenCritic/OpenCritic-API/1.0.0#/Search/searchGames).
 
 ## Created API Functions
+ <blockquote> 
+<h3> POST: Insert Game Reviews </h3>
+      Allows users to search for the top three reviews for a game of their choice from OpenCritic's database of game reviews. Users can input the name of the game in the request body, and the endpoint will issue a request to the Game Search endpoint of the OpenCritic API to obtain the unique ID of the game. Subsequently, the endpoint queries the Game Reviews endpoint using the obtained ID to retrieve the top three reviews for the game. The reviews are then stored in the database together with the user's email address provided in the request body.<br>
+     <b>route:</b> <i>api/v1/games/review
+</blockquote>
+
+<blockquote>
+<h3> GET: Get Game Reviews By Email </h3>
+     Allows users to access a chronologically ordered list of the reviews they have previously searched. Accomplishes that by querying the database with the user's email address, which is provided in the request as a query parameter<br>
+     <b>route:</b> <i>api/v1/games/review
+</blockquote>
+
+For a detailed documentation, visit [this page](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Game-Reviews).
 
 ## Unit Tests
+
 
 ## Sample Calls
 
