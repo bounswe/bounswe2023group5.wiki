@@ -107,6 +107,7 @@
 ***
 
 ### API Documentation
+* [General Documentation for APIs](https://github.com/bounswe/bounswe2023group5/wiki/General-API-Documentation)
 <details close>
 <summary>API Documentation for Practice App </summary>
 
