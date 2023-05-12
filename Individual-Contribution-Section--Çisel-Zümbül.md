@@ -186,8 +186,232 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
   });
 ```
 ## Sample Calls
+### Sample Call to OpenCritic API GET .../games/search
+  - Request
+```javascript
+ {
+  method: 'GET',
+  url: 'https://opencritic-api.p.rapidapi.com/game/search',
+  params: {
+    criteria: 'the withcer 3'
+  },
+  headers: {
+    'X-RapidAPI-Key': "apikey",
+    'X-RapidAPI-Host': 'opencritic-api.p.rapidapi.com'
+  }
+}
+```
+- Response
+```json
+ {
+  [
+  {
+    "id": 463,
+    "name": "The Witcher 3: Wild Hunt",
+    "dist": 0.615385
+  },
+  {
+    "id": 1557,
+    "name": "The Witness",
+    "dist": 0.631579
+  },
+  {
+    "id": 13938,
+    "name": "The Past Within",
+    "dist": 0.636364
+  },
+  {
+    "id": 188,
+    "name": "The Evil Within",
+    "dist": 0.636364
+  },
+  {
+    "id": 11681,
+    "name": "Within the Blade",
+    "dist": 0.652174
+  },
+  {
+    "id": 4502,
+    "name": "The Evil Within 2",
+    "dist": 0.666667
+  },
+  {
+    "id": 6430,
+    "name": "The Walker",
+    "dist": 0.684211
+  },
+  {
+    "id": 5147,
+    "name": "Maria the Witch",
+    "dist": 0.695652
+  },
+  {
+    "id": 5701,
+    "name": "The Wizards",
+    "dist": 0.7
+  },
+  {
+    "id": 13244,
+    "name": "The Guild 3",
+    "dist": 0.7
+  }
+]
+```
+### Sample Call to OpenCritic API GET .../games/review
+- Response
+```javascript
+{
+  method: 'GET',
+  url: 'https://opencritic-api.p.rapidapi.com/reviews/game/463',
+  params: {sort: 'blend'},
+  headers: {
+    'X-RapidAPI-Key': 'apikey',
+    'X-RapidAPI-Host': 'opencritic-api.p.rapidapi.com'
+  }
+}
+```
+- Response
+```json
+[
+  {
+    "_id": "5d866f6d93765d6778740c57",
+    "magic": 5600,
+    "isChosen": true,
+    "title": null,
+    "publishedDate": "2015-05-21T04:00:00.000Z",
+    "externalUrl": "http://www.pcgamer.com/the-witcher-3-review/",
+    "snippet": "A big, beautiful, sprawling action RPG full of rich stories, and suffused with an oppressive darkness.",
+    "language": "en-us",
+    "score": 92,
+    "npScore": 100,
+    "isQuoteManual": null,
+    "Authors": [
+      {
+        "_id": "5d866f6d93765d6778740c58",
+        "id": 732,
+        "name": "Shaun Prescott",
+        "image": false
+      }
+    ],
+    "ScoreFormat": {
+      "id": 17,
+      "name": "0 to 100, whole numbers",
+      "shortName": "x / 100",
+      "scoreDisplay": " / 100",
+      "isNumeric": true,
+      "isSelect": false,
+      "isStars": false,
+      "numDecimals": 0,
+      "base": 1,
+      "options": null
+    },
+    "Platforms": [
+      {
+        "_id": "5d866f6d93765d6778740c59",
+        "id": 27,
+        "name": "PC",
+        "shortName": "PC"
+      }
+    ],
+    "alias": "Shaun Prescott",
+    "game": {
+      "id": 463,
+      "name": "The Witcher 3: Wild Hunt"
+    },
+    "Outlet": {
+      "name": "PC Gamer",
+      "isContributor": false,
+      "id": 162,
+      "imageSrc": {
+        "og": "outlet/162/o/FpKaL1Hj.jpg",
+        "sm": "outlet/162/Tzt3P7so.jpg",
+        "lg": "outlet/162/LQgtWlmu.jpg"
+      }
+    },
+    "createdAt": "2019-09-21T18:43:57.510Z",
+    "updatedAt": "2022-08-11T16:47:27.325Z",
+    "__v": 0,
+    "blend_magic": 5600
+  },
+  {
+    "_id": "5d866f6c93765d6778740bdc",
+    "magic": 5600,
+    "isChosen": true,
+    "title": null,
+    "publishedDate": "2015-05-12T04:00:00.000Z",
+    "externalUrl": "http://www.ign.com/articles/2015/05/12/the-witcher-3-the-wild-hunt-review",
+    "snippet": "Massive in size, and meticulously detailed, The Witcher 3 ends Geralt's story on a high note.",
+    "language": "en-us",
+    "score": 93,
+    "npScore": 100,
+    "isQuoteManual": null,
+    "Authors": [
+      {
+        "_id": "5d866f6c93765d6778740bdd",
+        "id": 196,
+        "name": "Vince Ingenito",
+        "image": false
+      }
+    ],
+    "ScoreFormat": {
+      "id": 18,
+      "name": "0 to 10 incl decimals",
+      "shortName": "x.x / 10.0",
+      "scoreDisplay": " / 10.0",
+      "isNumeric": true,
+      "isSelect": false,
+      "isStars": false,
+      "numDecimals": 1,
+      "base": 10,
+      "options": null
+    },
+    "Platforms": [
+      {
+        "_id": "5d866f6c93765d6778740be0",
+        "id": 6,
+        "name": "PlayStation 4",
+        "shortName": "PS4"
+      },
+      {
+        "_id": "5d866f6c93765d6778740bdf",
+        "id": 7,
+        "name": "Xbox One",
+        "shortName": "XB1"
+      },
+      {
+        "_id": "5d866f6c93765d6778740bde",
+        "id": 27,
+        "name": "PC",
+        "shortName": "PC"
+      }
+    ],
+    "alias": "Vince Ingenito",
+    "game": {
+      "id": 463,
+      "name": "The Witcher 3: Wild Hunt"
+    },
+    "Outlet": {
+      "name": "IGN",
+      "isContributor": false,
+      "id": 56,
+      "imageSrc": {
+        "og": "outlet/56/o/ljTZSOGp.jpg",
+        "sm": "outlet/56/1v75XFcW.jpg",
+        "lg": "outlet/56/AmLzvUhj.jpg"
+      }
+    },
+    "createdAt": "2019-09-21T18:43:56.011Z",
+    "updatedAt": "2022-08-11T16:47:21.953Z",
+    "__v": 0,
+    "blend_magic": 5600
+  }
+...
+...
+...
+]
+```
 
-### Sample Call POST /api/v1/games/review
+### Sample Call POST .../api/v1/games/review
  - Request
 ```json
    {
@@ -202,7 +426,7 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
     "message": "Game reviews for the game We Were Here Together are inserted to the database successfully"
    }
 ```
-### Sample Call GET /api/v1/games/review?userEmail=
+### Sample Call GET .../api/v1/games/review?userEmail=ciselzumbul09@gmail.com
  - Response
 ```json 
    [
