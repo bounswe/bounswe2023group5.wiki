@@ -11,7 +11,7 @@ http://localhost:3001/api/v1/games/category
 ```json
 {
     "category":"superhero",
-    "userEmail":"ardaka"
+    "userEmail":"test@email.com"
 }
 ```
 - **Example Response Body**:
@@ -36,7 +36,7 @@ http://localhost:3001/api/v1/games/category?userEmail=john@mail.com
 ```json
 [
     {
-        "user_email": "ardaka",
+        "user_email": "test@email.com",
         "category": "superhero",
         "games": [
             {
