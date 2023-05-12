@@ -20,9 +20,7 @@ Group: 5
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Learning Docker and Swagger| Research | [#122](https://github.com/bounswe/bounswe2023group5/issues/122) | 4 hours|
-| Learning NodeJS | Research | [#132](https://github.com/bounswe/bounswe2023group5/issues/132) | 3 hours|
-| Search For A Sample API| Research | [#133](https://github.com/bounswe/bounswe2023group5/issues/133) | 3 hours|
+
 
 </ul>
 </details>
@@ -33,6 +31,8 @@ Group: 5
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Attending Weekly Team Meeting [#8](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%238-Notes-27.04.2023) | Discussion | - | 2 hours|
+| Learning Docker and Swagger| Research | [#154](https://github.com/bounswe/bounswe2023group5/issues/154) | 4 hours|
+| Search For A Sample API| Research | [#155](https://github.com/bounswe/bounswe2023group5/issues/155) | 3 hours|
 
 </ul>
 </details>
@@ -43,13 +43,6 @@ Group: 5
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Attending Weekly Team Meeting [#9](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%239-Notes-04.05.2023) | Discussion | - | 2 hours|
-| Setting Up Back-End Environment for Practice App  | Feature | [#156](https://github.com/bounswe/bounswe2023group5/issues/158) | 6 hours|
-| Creating a Remote Database in Aws | Feature | [#159](https://github.com/bounswe/bounswe2023group5/issues/159) | 2 hours|
-| Implementing a Post Endpoint | Feature | [#170](https://github.com/bounswe/bounswe2023group5/issues/170) | 4 hours|
-| Implementing a Get Endpoint | Feature | [#171](https://github.com/bounswe/bounswe2023group5/issues/171) | 3 hours|
-| Creating the Schema of MongoDb GameByCategory Collection | Feature | [#173](https://github.com/bounswe/bounswe2023group5/issues/173) | 1 hour|
-| Creating GameByCategory Frontend Page | Feature | [#230](https://github.com/bounswe/bounswe2023group5/issues/230) | 3 hours|
-| Writing Unit Tests For GameByCategory Endpoints | Test | [#263](https://github.com/bounswe/bounswe2023group5/issues/263) | 4 hours|
 
 </ul>
 </details>
@@ -74,209 +67,152 @@ Group: 5
 <h3> Utilized endpoints </h3>
 
    <blockquote> 
-<h3> GET: Category </h3>
-     Searches information about the games based on the given category.<br>
-     <b>route:</b> <i>https://www.freetogame.com/api/games?category=category_name
+<h3> GET: Choice </h3>
+     Returns a Rock Paper Scissors game played with an ai via our choice.<br>
+     <b>route:</b> <i>https://www.freetogame.com/api/games?choice=choice_name
 </blockquote>
 
-For the api doc, you can check [here](https://www.freetogame.com/api-doc).
+For the api doc, you can check [here](https://rapidapi.com/mer747/api/rock-paper-scissors13/).
 
 ## Created API Functions
  <blockquote> 
-<h3> POST: Insert Games Based on Category </h3>
-      Allows users to search for the games based on their category choice from FreeToGame's database. Users can input the category in the request body, and the endpoint will issue a request to url(https://www.freetogame.com/api/games?category=category_name) of the FreeToGame API to obtain the informations about games. These informations are then stored in the database together with the user's email address and category provided in the request body.<br>
-     <b>route:</b> <i>api/v1/games/category
+<h3> POST: Insert Games Based on Choice </h3>
+      Allows users to search for the games based on their Rock Paper Scissors choice from FreeToGame's database. Users can input the choice in the request body, and the endpoint will issue a request to url(https://www.freetogame.com/api/games?choice=choice_name) of the FreeToGame API to obtain the informations about games. These informations are then stored in the database together with the user's email address and choice provided in the request body.<br>
+     <b>route:</b> <i>api/v1/games/choice
 </blockquote>
 
 <blockquote>
-<h3> GET: Get GamesByCategory Responses via Email </h3>
-     Allows users to access a chronologically ordered list of the games(based on the category) they have previously searched. Accomplishes that by querying the database with the user's email address, which is provided in the request as a query parameter<br>
-     <b>route:</b> <i>api/v1/games/category
+<h3> GET: Get RockPaperScissors Responses via Email </h3>
+     Allows users to access a chronologically ordered list of the games they have previously played. Accomplishes that by querying the database with the user's email address, which is provided in the request as a query parameter<br>
+     <b>route:</b> <i>api/v1/games/choice
 </blockquote>
 
-For a detailed documentation, visit [this page](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Game-By-Category).
+For a detailed documentation, visit [this page](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Rock-Paper-Scissors).
 
 ## Unit Tests
 For the unit tests JEST framework is used. Regarding the use of JEST framework for unit tests, it is worth noting that this approach allows for a more robust and comprehensive testing process. By implementing various tests, covering each possible scenario, we can ensure that the code is functioning as expected under different conditions and inputs.
 
-### POST /category
+### POST /choice
 These tests are responsible for ensuring that the API endpoint POST /api/v1/games/review works correctly when valid data is provided in the request body. It should return a HTTP status code of 201 stating some database objects are created and a success message if all necessary fields are provided.
 
 #### Test Cases:
   - Case 1: When correct data is provided, it should return status code 201 and a success message
 ```javascript
-  test("should respond with status code 201 and a success message in json with correct data  ", async function () {
-    const response = await request(app).post(url).send(correctPostData);
-    expect(response.status).toEqual(201);
-    expect(response.headers["content-type"]).toMatch(/json/);
-    expect(response.body.status).toEqual("success");
-    expect(response.body.message).toEqual(
-      "Games are inserted to database successfully"
-    );
-  });
+    test("should respond with status code 201 and a success message in json with correct data  ", async function () {
+      const response = await request(app).post(url).send(correctPostData);
+      expect(response.status).toEqual(201);
+      expect(response.headers["content-type"]).toMatch(/json/);
+      expect(response.body.status).toEqual("success");
+      expect(response.body.message).toEqual(
+        "Game info is inserted to database successfully"
+      );
+    });
 ```
   - Case 2: When email field is missing, it should return status code 400 and an error message stating that all necessary fields should be provided.
 ```javascript
-   test("should respond with status code 400 and a error message in json with missing email", async function () {
-    const response = await request(app).post(url).send(missingEmailData);
-
-    expect(response.status).toEqual(400);
-    expect(response.headers["content-type"]).toMatch(/json/);
-    expect(response.body.status).toEqual("Error");
-    expect(response.body.message).toEqual(
-      "You should provide all the necessary fields"
-    );
-  });
+     test("should respond with status code 400 and a error message in json with missing email", async function () {
+      const response = await request(app).post(url).send(missingEmailData);
+  
+      expect(response.status).toEqual(400);
+      expect(response.headers["content-type"]).toMatch(/json/);
+      expect(response.body.status).toEqual("Error");
+      expect(response.body.message).toEqual(
+        "You should provide all the necessary fields"
+      );
+    });
 ```
-  - Case 3: When category field is missing, it should return status code 400 and an error message stating that all necessary fields should be provided.
+  - Case 3: When choice field is missing, it should return status code 400 and an error message stating that all necessary fields should be provided.
 
 ```javascript
-     test("should respond with status code 400 and a error message in json with missing category", async function () {
-    const response = await request(app).post(url).send(missingCategoryData);
-    expect(response.status).toEqual(400);
-    expect(response.headers["content-type"]).toMatch(/json/);
-    expect(response.body.status).toEqual("Error");
-    expect(response.body.message).toEqual(
-      "You should provide all the necessary fields"
-    );
-  });
+    test("should respond with status code 400 and a error message in json with missing choice", async function () {
+      const response = await request(app).post(url).send(missingChoiceData);
+      expect(response.status).toEqual(400);
+      expect(response.headers["content-type"]).toMatch(/json/);
+      expect(response.body.status).toEqual("Error");
+      expect(response.body.message).toEqual(
+        "You should provide all the necessary fields"
+      );
+    });
 ```
- - Case 4: When wrong category is provided, it should return status code 400 and an error message stating that no category found, please check the correct parameters.
+ - Case 4: When wrong choice is provided, it should return status code 400 and an error message stating that no choice found, please check the correct parameters.
 ```javascript
-     test("should respond with status code 400 and a error message in json with wrong category", async function () {
-    const response = await request(app).post(url).send(wrongCategory);
-
-    expect(response.status).toEqual(400);
-    expect(response.headers["content-type"]).toMatch(/json/);
-    expect(response.body.status).toEqual("Error");
-    expect(response.body.message).toEqual(
-      "No category found, please check the correct parameters."
-    );
-  });
+    test("should respond with status code 400 and a error message in json with wrong choice", async function () {
+      const response = await request(app).post(url).send(wrongChoice);
+  
+      expect(response.status).toEqual(400);
+      expect(response.headers["content-type"]).toMatch(/json/);
+      expect(response.body.status).toEqual("Error");
+      expect(response.body.message).toEqual(
+        "No choice found, please check the correct parameters."
+      );
+    });
   
 ```
 
 ### GET /review
-These test are responsible for ensuring that the API endpoint GET /api/v1/games/category works correctly when valid data is provided in the query parameter. It should return a HTTP status code of 200 and game reviews from the database if a registered user's email address is provided. To be able to test the GET endpoint, first some seed data is created, upon completion of the tests this data is removed in order not to leave dirty data in the database.
+These test are responsible for ensuring that the API endpoint GET /api/v1/games/choice works correctly when valid data is provided in the query parameter. It should return a HTTP status code of 200 and game reviews from the database if a registered user's email address is provided. To be able to test the GET endpoint, first some seed data is created, upon completion of the tests this data is removed in order not to leave dirty data in the database.
 
 #### Test Cases:
-- Case 1: When a registered user's email is provided, it should return status code 200 and previous responses that is made to /category endpoint that is associated with that user's email address. 
+- Case 1: When a registered user's email is provided, it should return status code 200 and previous responses that is made to /choice endpoint that is associated with that user's email address. 
 ```javascript
-   test("should respond with status code 200 and a success message in json with correct data  ", async function () {
-    const response = await request(app).get(registeredUserUrl);
-    expect(response.status).toEqual(200);
-    expect(response.headers["content-type"]).toMatch(/json/);
-    expect(response.body.length).toEqual(3);
-    expect(response.body[0].user_email).toBeDefined();
-    expect(response.body[0].game_id).toBeDefined();
-    expect(response.body[0].name).toBeDefined();
-    expect(response.body[0].thumbnail).toBeDefined();
-    expect(response.body[0].short_description).toBeDefined();
-    expect(response.body[0].platform).toBeDefined();
-    expect(response.body[0].publisher).toBeDefined();
-    expect(response.body[0].developer).toBeDefined();
-    expect(response.body[0].release_date).toBeDefined();
-    expect(response.body[0].createdAt).toBeDefined();
-  });
+    test("should respond with status code 200 and a success message in json with correct data  ", async function () {
+      const response = await request(app).get(registeredUserUrl);
+      expect(response.status).toEqual(200);
+      expect(response.headers["content-type"]).toMatch(/json/);
+      expect(response.body[0].user_email).toBeDefined();
+      expect(response.body[0].user_choice).toBeDefined();
+      expect(response.body[0].user_beats).toBeDefined();
+      expect(response.body[0].ai_choice).toBeDefined();
+      expect(response.body[0].ai_beats).toBeDefined();
+      expect(response.body[0].result).toBeDefined();
+    });
 
 ```
  - Case 2: When a non-registered user's email is provided, it should return an empty array.
 ```javascript
     test("should return an empty array with a non registered user email ", async function () {
-    const response = await request(app).get(nonRegisteredUserUrl);
-    expect(response.status).toEqual(200);
-    expect(response.headers["content-type"]).toMatch(/json/);
-    expect(response.body.length).toEqual(0);
-  });
+      const response = await request(app).get(nonRegisteredUserUrl);
+      expect(response.status).toEqual(200);
+      expect(response.headers["content-type"]).toMatch(/json/);
+      expect(response.body.length).toEqual(0);
+    });
 ```
 ## Sample Calls
-### Third Party Api Sample Call(GET https://www.freetogame.com/api/games?category=superhero)
+### Third Party Api Sample Call(GET https://www.freetogame.com/api/games?choice=paper)
 
 #### Response
 ```json
 [
     {
-        "id": 525,
-        "title": "MultiVersus",
-        "thumbnail": "https://www.freetogame.com/g/525/thumbnail.jpg",
-        "short_description": "The Warner Bros lineup meets Smash in Player First Games’ MultiVersus.",
-        "game_url": "https://www.freetogame.com/open/multiversus",
-        "genre": "Fighting",
-        "platform": "PC (Windows)",
-        "publisher": "Warner Bros. Games",
-        "developer": "Player First Games",
-        "release_date": "2022-07-19",
-        "freetogame_profile_url": "https://www.freetogame.com/multiversus"
-    },
-    {
-        "id": 541,
-        "title": "Marvel Snap",
-        "thumbnail": "https://www.freetogame.com/g/541/thumbnail.jpg",
-        "short_description": "A fast paced strategy card game set in the Marvel universe.",
-        "game_url": "https://www.freetogame.com/open/marvel-snap",
-        "genre": "Card Game",
-        "platform": "PC (Windows)",
-        "publisher": "Nuverse",
-        "developer": "Second Dinner Studios, Inc.",
-        "release_date": "2022-10-18",
-        "freetogame_profile_url": "https://www.freetogame.com/marvel-snap"
-    },
-    {
-        "id": 453,
-        "title": "Gotham City Impostors",
-        "thumbnail": "https://www.freetogame.com/g/453/thumbnail.jpg",
-        "short_description": "A free to play multiplayer FPS that pits vigilantes dressed up like Batman against criminals dressed up like the Joker",
-        "game_url": "https://www.freetogame.com/open/gotham-city-impostors",
-        "genre": "Shooter",
-        "platform": "PC (Windows)",
-        "publisher": "Warner Bros. Interactive Entertainment",
-        "developer": "Monolith Productions, Inc.",
-        "release_date": "2012-08-31",
-        "freetogame_profile_url": "https://www.freetogame.com/gotham-city-impostors"
-    },
-    {
-        "id": 260,
-        "title": "DC Universe Online",
-        "thumbnail": "https://www.freetogame.com/g/260/thumbnail.jpg",
-        "short_description": "A free-to-play, comics based MMORPG set in the popular DC Comics universe.",
-        "game_url": "https://www.freetogame.com/open/dcuo",
-        "genre": "MMORPG",
-        "platform": "PC (Windows)",
-        "publisher": "Daybreak Games",
-        "developer": "Daybreak Games",
-        "release_date": "2011-01-11",
-        "freetogame_profile_url": "https://www.freetogame.com/dcuo"
-    },
-    {
-        "id": 288,
-        "title": "Champions Online",
-        "thumbnail": "https://www.freetogame.com/g/288/thumbnail.jpg",
-        "short_description": "A superhero MMORPG created by the same studio behind City of Heroes.",
-        "game_url": "https://www.freetogame.com/open/champions-online",
-        "genre": "MMORPG",
-        "platform": "PC (Windows)",
-        "publisher": "Perfect World Entertainment",
-        "developer": "Cryptic Studios",
-        "release_date": "2009-09-01",
-        "freetogame_profile_url": "https://www.freetogame.com/champions-online"
-    },
-    {
-        "id": 430,
-        "title": "Urban Rivals",
-        "thumbnail": "https://www.freetogame.com/g/430/thumbnail.jpg",
-        "short_description": "A free to play browser based card-game with a high player base and comic-book inspired world!",
-        "game_url": "https://www.freetogame.com/open/urban-rivals",
-        "genre": "Card Game",
-        "platform": "Web Browser",
-        "publisher": "Boostr ",
-        "developer": "Acute Mobile",
-        "release_date": "2006-01-17",
-        "freetogame_profile_url": "https://www.freetogame.com/urban-rivals"
-    }
+        user_email: "test@email.com",
+        user_choice: "paper",
+        user_beats: "rock",
+        ai_choice: "paper",
+        ai_beats: "rock",
+        result: "Draw",
+      },
+  
+      {
+        user_email: "test@email.com",
+        user_choice: "scissors",
+        user_beats: "paper",
+        ai_choice: "rock",
+        ai_beats: "scissors",
+        result: "You lose",
+      },
+  
+      {
+        user_email: "test@email.com",
+        user_choice: "rock",
+        user_beats: "scissors",
+        ai_choice: "scissors",
+        ai_beats: "paper",
+        result: "You win",
+      }
 ]
 ```
 
-### Practice App Api Sample Post Call(POST /api/v1/games/category)
+### Practice App Api Sample Post Call(POST /api/v1/games/choice)
 
 #### Request
 ```json
