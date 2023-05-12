@@ -1,4 +1,4 @@
-## Important Issues Related to the Practice Application
+## Contributions
 <details><summary>Week 8 </summary>
 <ul>
 
@@ -39,7 +39,7 @@
 </ul>
 </details>
 
-<details><summary>Week 12 (11.05.23 - 17.05.23) </summary>
+<details><summary>Week 12 </summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
