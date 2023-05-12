@@ -5,7 +5,7 @@
 - **Body Data**: userEmail:string (it is required), gameid:string(it is required)
 - **Example Request Query**: 
 ```
-http://ec2-16-16-200-79.eu-north-1.compute.amazonaws.com:3001/api/v1/games/achievement/
+http://ec2-16-16-200-79.eu-north-1.compute.amazonaws.com:3001/api/v1/games/achievement
 ```
 - **Example Request Body**:
 ```json
