@@ -38,7 +38,7 @@
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
 | Adding The Notes Of Weekly Team Meeting [#8](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%238-Notes-27.04.2023) | Discussion | [#156](https://github.com/bounswe/bounswe2023group5/issues/156) | 1 hour|
-| Moderating Weekly Team Meeting #9 | Discussion | [#168](https://github.com/bounswe/bounswe2023group5/issues/168) | 1 hour 45 mins|
+| Moderating Weekly Team Meeting [#9](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%239-Notes-04.05.2023) | Discussion | - | 1 hour 45 mins|
 | Implementing a Post Endpoint for Practice App | Feature | [#193](https://github.com/bounswe/bounswe2023group5/issues/193) | 5 hours|
 | Creating the Schema of MongoDb GameReview Collection for Practice App | Feature | [#191](https://github.com/bounswe/bounswe2023group5/issues/191) | 2 hours|
 
@@ -50,7 +50,7 @@
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Attending Weekly Team Meeting #10| Discussion | - | 1 hour 30 mins|
+| Attending Weekly Team Meeting [#10](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%2310-Notes-11.05.2023)| Discussion | - | 1 hour 30 mins|
 | Implementing a Get Endpoint for Practice App | Feature | [#237](https://github.com/bounswe/bounswe2023group5/issues/237) | 4 hours|
 | Creating Game Reviews Frontend Page for Practice App | Feature | [#242](https://github.com/bounswe/bounswe2023group5/issues/242) | 1 hour|
 | Writing Unit Tests For Game Review Endpoints | Test | [#252](https://github.com/bounswe/bounswe2023group5/issues/252) | 2 hours |
