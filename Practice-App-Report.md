@@ -33,6 +33,46 @@ In conclusion, our practice app is a web-based platform that offers a different 
 As a team, we began by holding a meeting where everyone read and discussed the project description, laying the foundation for a coherent approach to the project. In the same meeting, we made the decision to learn how to use Git effectively, which is essential for version control when working on software development projects. We also held a poll to decide on the framework we would use and chose **Node** for backend, **React** for frontend and **Jest/Supertest** for testing, taking into account the advantages of these tools for our project. Every team member took the initiative to become familiar with these technologies, ensuring that they could make significant contributions to the project.
 Every team member was also responsible for searching for third APIs that we can utilize in our application. After researching external APIs, we've designed a cohesive app and assigned each team member an endpoint. However, we later realized that we needed to utilize at least one external API per team member and adjusted their design accordingly. We successfully adapted to this changes and assigned a task to each member to find an external API of their choice. Each team member selected a functionality about games, which is the main theme of our next term project. In order to provide this functionality each team member implemented their POST and GET endpoints, wrote frontend code for their feature, and tested it thoroughly using unit tests. After locally deploying the project using Docker, everybody is also performed manuel tests ensuring the availability and functionality of our application. The final result was an application with various functionalities relating to games on each page, which met all the requirements outlined in the project description. Overall, the team's structured approach, collaboration, and technical capability made the project a success. 
 
+## Description of the Basic Functionality of the Project
+### Login
+Since we decided to seperate each user's requests, queries and collections seperately, we need to identify them. Hence we are decided to implement this feature via
+using email addresses of the users. So at the very start of the project, visitor comes accross with a login page and via entering his/her email address (s)he enables
+us to identify the user, hence in a simple terms we can personalize our application to each user via this feature.
+
+![image](https://github.com/canuzdrn/learning-github/assets/99494301/f4a7ff04-1639-4ce4-a158-4d49309e4d64)
+
+* For further steps we will be using **reportadmin@mail.com** as our user identifier
+
+### API Selection
+Each team member implemented his/her own personal API that is using a third party external API. In order to enable user to select which API (s)he going to use, we
+implemented a dropdown mechanism. Via this feature, user can select which API (s)he going to use.
+
+![image](https://github.com/canuzdrn/learning-github/assets/99494301/66a3e381-f8ee-43f4-a40b-cc462a9b5455)
+
+* For further steps we will be using **Hearthstone Cards** as our API (Details in [here](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App---Card-By-Name))
+
+### Sample Requests and Responses
+One can use this selected API by giving a Hearthstone Card name as a string input and add this card to their collection (personal) by clicking **Submit Button** 
+(will use POST endpoint of the implemented API -- besides GET endpoint of the external API). For illustration purposes we will be adding the card named "Screaming
+Banshee" to the collection of our user (remember the user that has logged in already).
+
+![image](https://github.com/canuzdrn/learning-github/assets/99494301/5bdec5c0-eba6-4f9c-ab46-1527dfad98c3)
+
+After clicking "Submit" button user, can his/her collection of cards. Below example is occured after adding one card
+
+![image](https://github.com/canuzdrn/learning-github/assets/99494301/89a559c7-6264-4834-81ee-6d41a39f8976)
+
+
+Users may add as many cards to their collection as they want (as MongoDb Schema holds). Below example is occured after adding 3 cards that are named "Screaming
+Banshee", "Bone Breaker" and "Deathchiller". One can also observed that, occurences of cards are shown in a sorted order where timestamp (creation time) is taken
+as the sorting criterion.
+
+![image](https://github.com/canuzdrn/learning-github/assets/99494301/ba7bab3d-f24f-41ad-ba6c-f35d3237c8bb)
+
+
+
+
+
 ## Any information we may need to test your application
 
 * Clone the application locally.
