@@ -114,6 +114,7 @@
 * [Games By Genre](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Games-By-Genre)
 * [Games By Category](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Game-By-Category)
 * [Game Suggestions](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Game-Suggestions)
+* [Esport Tournaments](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Esport-Tournaments)
 </details>
 
 
