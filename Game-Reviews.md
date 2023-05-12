@@ -10,11 +10,18 @@
 ```
 http://localhost:3001/api/v1/games/review
 ```
-- **Example Request Body**:
+- **Example Request Bodies**:
 ```json
 {
     "userEmail":"john@mail.com",
     "gameNameCriteria": "human fall flat"
+}
+```
+```json
+{
+    "userEmail":"john@mail.com",
+    "gameNameCriteria": "human fall flat"
+    "sort": "score-high"
 }
 ```
 - **Example Response Body**:
