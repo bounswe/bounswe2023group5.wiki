@@ -8,7 +8,7 @@
 * [Harun Sami Çelik]()
 * [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ege-Ek%C5%9Fi)
 * [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Arda-Kabaday%C4%B1)
-* [Can Uzduran]()
+* [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Can-Uzduran)
 * [Deniz Ünal]()
 * [Mehmet Said Yolcu]()
 * [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section--%C3%87isel-Z%C3%BCmb%C3%BCl)
