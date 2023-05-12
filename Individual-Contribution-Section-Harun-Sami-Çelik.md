@@ -65,14 +65,14 @@ Group: 5
 </blockquote>
 
 ## Third Party APIs
-[FreeToGame](https://www.freetogame.com/) is a platform that creates an ecosystem that brings all the best Free-to-Play Games and MMO Games into one place while rewarding gamers with free premium in-game loot, special offers and exclusive perks. They also have an api to list all the Free-to-Play Games and MMO Games. For the practice app, I'm utilizing one endpoint from the [FreeToGame API](https://www.freetogame.com/api-doc). The purpose of my page is to display informations about the games based on the given category.
+[Rock Paper Scissors API](https://rapidapi.com/mer747/api/rock-paper-scissors13/) 
 
 <h3> Utilized endpoints </h3>
 
    <blockquote> 
 <h3> GET: Choice </h3>
      Returns a Rock Paper Scissors game played with an ai via our choice.<br>
-     <b>route:</b> <i>https://www.freetogame.com/api/games?choice=choice_name
+     <b>route:</b> <i>https://rock-paper-scissors13.p.rapidapi.com/?choice=paper
 </blockquote>
 
 For the api doc, you can check [here](https://rapidapi.com/mer747/api/rock-paper-scissors13/).
