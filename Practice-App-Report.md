@@ -33,6 +33,12 @@ In conclusion, our practice app is a web-based platform that offers a different 
 As a team, we began by holding a meeting where everyone read and discussed the project description, laying the foundation for a coherent approach to the project. In the same meeting, we made the decision to learn how to use Git effectively, which is essential for version control when working on software development projects. We also held a poll to decide on the framework we would use and chose **Node** for backend, **React** for frontend and **Jest/Supertest** for testing, taking into account the advantages of these tools for our project. Every team member took the initiative to become familiar with these technologies, ensuring that they could make significant contributions to the project.
 Every team member was also responsible for searching for third APIs that we can utilize in our application. After researching external APIs, we've designed a cohesive app and assigned each team member an endpoint. However, we later realized that we needed to utilize at least one external API per team member and adjusted their design accordingly. We successfully adapted to this changes and assigned a task to each member to find an external API of their choice. Each team member selected a functionality about games, which is the main theme of our next term project. In order to provide this functionality each team member implemented their POST and GET endpoints, wrote frontend code for their feature, and tested it thoroughly using unit tests. After locally deploying the project using Docker, everybody is also performed manuel tests ensuring the availability and functionality of our application. The final result was an application with various functionalities relating to games on each page, which met all the requirements outlined in the project description. Overall, the team's structured approach, collaboration, and technical capability made the project a success. 
 
+## Any information we may need to test your application
+
+* Clone the application locally.
+* Go to api folder
+* Run npm install
+* Run npm run test(You need to have an .env file).
 
 ## Docker Build Instructions
 
