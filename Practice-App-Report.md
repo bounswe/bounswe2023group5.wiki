@@ -11,7 +11,7 @@
 * [Halis Bal]()
 * [Harun Sami Çelik]()
 * [Mehmet Said Yolcu]()
-* [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributons-For-Practice-App:-Zeynep-Baydemir)
+* [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-For-Practice-App:-Zeynep-Baydemir)
 
 # 2. Executive Summary
 ## Summary Of Project
