@@ -182,34 +182,17 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
 
 #### Response
 ```json
-[
     {
-        user_email: "test@email.com",
-        user_choice: "paper",
-        user_beats: "rock",
-        ai_choice: "paper",
-        ai_beats: "rock",
-        result: "Draw",
-      },
-  
-      {
-        user_email: "test@email.com",
-        user_choice: "scissors",
-        user_beats: "paper",
-        ai_choice: "rock",
-        ai_beats: "scissors",
-        result: "You lose",
-      },
-  
-      {
-        user_email: "test@email.com",
-        user_choice: "rock",
-        user_beats: "scissors",
-        ai_choice: "scissors",
-        ai_beats: "paper",
-        result: "You win",
-      }
-]
+    "user": {
+        "name": "paper",
+        "beats": "rock"
+    },
+    "ai": {
+        "name": "rock",
+        "beats": "scissors"
+    },
+    "result": "You win"
+}
 ```
 
 ### Practice App Api Sample Post Call(POST /api/v1/games/choice)
@@ -217,7 +200,7 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
 #### Request
 ```json
 {
-    "category":"superhero",
+    "choice":"paper",
     "userEmail":"ardaka"
 }
 ```
@@ -226,12 +209,12 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
 ```json
 {
     "status": "success",
-    "message": "Games are inserted to database successfully"
+    "message": "Game info is inserted to database successfully"
 }
 ```
 
 
-### Practice App Api Sample Get Call(GET /api/v1/games/category?userEmail=test@email.com)
+### Practice App Api Sample Get Call(GET /api/v1/games/choice?userEmail=test@email.com)
 
 #### Response
 ```json
