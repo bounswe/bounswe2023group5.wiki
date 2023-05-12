@@ -1,5 +1,5 @@
-<details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
-
+## Contributions 
+<blockquote>
 <details><summary>Week 7 (13.04.23 - 19.04.23 <b>Mostly Spring Break</b>) </summary>
 <ul>
 
@@ -60,3 +60,14 @@
 | Creating Individual Contribution Section for Milestone Report | Documentation | [#322](https://github.com/bounswe/bounswe2023group5/issues/322) | 4 hours |
 </ul>
 </details>
+</blockquote>
+
+## Third Party APIs
+
+## Created API Functions
+
+## Unit Tests
+
+## Sample Calls
+
+## Challenges
