@@ -116,6 +116,8 @@ as the sorting criterion.
     * API_KEY
 
     * API_KEY_GAME_REVIEW
+    
+    * X-RapidAPI-Key
 
 * Run "docker compose build", this builds the images of the project.
 
