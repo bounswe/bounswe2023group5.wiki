@@ -101,7 +101,8 @@ For the unit tests JEST framework is used. Regarding the use of JEST framework f
 
 ### POST /review
 These tests are responsible for ensuring that the API endpoint POST /api/v1/games/review works correctly when valid data is provided in the request body. It should return a HTTP status code of 201 stating some database objects are created and a success message if all necessary fields are provided.
-Test Cases:
+
+#### Test Cases:
   - Case 1: When correct data is provided, it should return status code 201 and a success message
 ```javascript
    test("should respond with status code 201 and a success message in json with correct data  ", async function () {
@@ -158,7 +159,7 @@ Test Cases:
 ### GET /review
 These test are responsible for ensuring that the API endpoint GET /api/v1/games/review works correctly when valid data is provided in the query parameter. It should return a HTTP status code of 200 and game reviews from the database if a registered user's email address is provided, otherwise it should return a not found error message. To be able to test the GET endpoint, first some seed data is created, upon completion of the tests this data is removed in order not to leave dirty data in the database.
 
-Test Cases:
+#### Test Cases:
 - Case 1: When a registered user's email is provided, it should return status code 200 and all game reviews associated with that user's email address. 
 ```javascript
  test("should respond with status code 200 and a success message in json with correct data  ", async function () {
@@ -179,7 +180,6 @@ Test Cases:
 ```javascript
     test("should return a not found error with a non registered user email ", async function () {
     const response = await request(app).get(nonRegisteredUserUrl);
-
     expect(response.status).toEqual(404);
     expect(response.headers["content-type"]).toMatch(/json/);
     expect(response.body.message).toEqual("There is no game that you've searched for its reviews before");
