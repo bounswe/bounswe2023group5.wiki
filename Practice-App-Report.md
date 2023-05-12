@@ -7,7 +7,7 @@
 * [Can Uzduran]()
 * [Çisel Zümbül]()
 * [Deniz Ünal]()
-* [Ege Ekşi]()
+* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ege-Ek%C5%9Fi)
 * [Halis Bal]()
 * [Harun Sami Çelik]()
 * [Mehmet Said Yolcu]()
