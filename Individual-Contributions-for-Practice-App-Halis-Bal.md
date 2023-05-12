@@ -242,3 +242,5 @@ Since it is a private API, you should create your own workflow and enter your AP
 
 
 ## Challenges
+- Prior to working on this project, my exposure to NodeJS and Docker was minimal. As a result, the process of gaining experience in these areas proved to be challenging. However, I am confident that I have made significant progress in these domains.
+- I had prior experience using GitHub, but I hadn't collaborated on a repository with 12 individuals simultaneously. Initially, I found it difficult to keep track of the numerous branches and their progression in an organized manner. However, as I gained more experience, it became less complicated.
