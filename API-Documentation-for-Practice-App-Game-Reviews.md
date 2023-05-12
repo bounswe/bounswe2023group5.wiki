@@ -51,9 +51,7 @@ http://localhost:3001/api/v1/games/review?userEmail=john@mail.com
         "game_id": 2906,
         "reviews": [
             {
-                "review_text": "Human: Fall Flat’s slapstick controls and ridiculous animation do a great job of making \
-                                repeated, frustrating, and unfair failure at physics puzzles seem fun for a while. \
-                                And when that fun runs out, you can extend it by bringing in a friend and drawing silly things on your goofball character. If you don’t play it, watch someone play it.",
+                "review_text": "Human: Fall Flat’s slapstick controls and ridiculous animation do a great job of making repeated, frustrating, and unfair failure at physics puzzles seem fun for a while. And when that fun runs out, you can extend it by bringing in a friend and drawing silly things on your goofball character. If you don’t play it, watch someone play it.",
                 "publish_date": "2016-07-28T04:00:00.000Z"
             },
             {
