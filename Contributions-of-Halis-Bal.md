@@ -93,6 +93,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | Designing Sequence Diagram: Forum | Design | [#78](https://github.com/bounswe/bounswe2023group5/issues/78) | 2 hours
 | Creating User Scenario For Creating a Post After Viewing a Forum | Design | [#92](https://github.com/bounswe/bounswe2023group5/issues/92) | 2 hours
 | Adding Personal Contribution Page | Documentation | [#97](https://github.com/bounswe/bounswe2023group5/issues/97) | 2 hours
+| Attending Weekly Team Meeting [#7](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%237-18.04.2023) | Discussion | - | 1 hour 30 mins
 </ul>
 </details>
 
@@ -112,9 +113,7 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue | Time Spent
 | --- | --- | --- | --- |
-| Implementing a Post Endpoint for Practice App | Feature | [#203](https://github.com/bounswe/bounswe2023group5/issues/203) | 5 hours
-| Implementing a Get Endpoint for Practice App | Feature | [#213](https://github.com/bounswe/bounswe2023group5/issues/213) | 2 hours
-| Creating the Schema of MongoDb GameSuggestions Collection for Practice App | Feature | [#214](https://github.com/bounswe/bounswe2023group5/issues/214) | 1 hours
+| Attending Weekly Team Meeting [#8](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%238-Notes-27.04.2023) | Discussion | - | 2 hours
 </ul>
 </details>
 
@@ -123,6 +122,19 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue | Time Spent
 | --- | --- | --- | --- |
+| Attending Weekly Team Meeting [#9](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%239-Notes-04.05.2023) | Discussion | - | 2 hours
+| Implementing a Post Endpoint for Practice App | Feature | [#203](https://github.com/bounswe/bounswe2023group5/issues/203) | 5 hours
+| Implementing a Get Endpoint for Practice App | Feature | [#213](https://github.com/bounswe/bounswe2023group5/issues/213) | 2 hours
+| Creating the Schema of MongoDb GameSuggestions Collection for Practice App | Feature | [#214](https://github.com/bounswe/bounswe2023group5/issues/214) | 1 hours
+</ul>
+</details>
+
+<details><summary>Week 11</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Attending Weekly Team Meeting [#10](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%2310-Notes-11.05.2023) | Discussion | - | 1 hours 30 mins
 | Creating GameSuggestions Frontend Page | Feature | [#253](https://github.com/bounswe/bounswe2023group5/issues/253) | 2 hours
 | Writing Unit Tests For Game Suggestion Endpoints | Test | [#254](https://github.com/bounswe/bounswe2023group5/issues/254) | 2 hours
 | Updating GameSuggestions API | Feature | [#265](https://github.com/bounswe/bounswe2023group5/issues/265) | 2 hours
