@@ -119,6 +119,7 @@
 * [Game Suggestions](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Game-Suggestions)
 * [Esport Tournaments](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Esport-Tournaments)
 * [Achievement By Game Id](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Achievement-By-Game-Id)
+* [Rock Paper Scissors](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Rock-Paper-Scissors)
 </details>
 
 
