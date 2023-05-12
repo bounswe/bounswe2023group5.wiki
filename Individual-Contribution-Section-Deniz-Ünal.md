@@ -148,83 +148,972 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
   });
 ```
 ## Sample Calls
-### Sample Call to OpenCritic API GET .../games/search
+### Sample Call to SteamWeb API GET .../GetOwnedGames
   - Request
 ```javascript
  {
   method: 'GET',
-  url: 'https://opencritic-api.p.rapidapi.com/game/search',
+  url: 'hhttp://api.steampowered.com/IPlayerService/GetOwnedGames/v0001/',
   params: {
-    criteria: 'the withcer 3'
-  },
-  headers: {
-    'X-RapidAPI-Key': "apikey",
-    'X-RapidAPI-Host': 'opencritic-api.p.rapidapi.com'
+    key: '5664356',
+    steamid: '76561198310035929',
+    format: 'json'
   }
 }
 ```
 - Response
 ```json
  {
-  [
-  {
-    "id": 463,
-    "name": "The Witcher 3: Wild Hunt",
-    "dist": 0.615385
-  },
-  {
-    "id": 1557,
-    "name": "The Witness",
-    "dist": 0.631579
-  },
-  {
-    "id": 13938,
-    "name": "The Past Within",
-    "dist": 0.636364
-  },
-  {
-    "id": 188,
-    "name": "The Evil Within",
-    "dist": 0.636364
-  },
-  {
-    "id": 11681,
-    "name": "Within the Blade",
-    "dist": 0.652174
-  },
-  {
-    "id": 4502,
-    "name": "The Evil Within 2",
-    "dist": 0.666667
-  },
-  {
-    "id": 6430,
-    "name": "The Walker",
-    "dist": 0.684211
-  },
-  {
-    "id": 5147,
-    "name": "Maria the Witch",
-    "dist": 0.695652
-  },
-  {
-    "id": 5701,
-    "name": "The Wizards",
-    "dist": 0.7
-  },
-  {
-    "id": 13244,
-    "name": "The Guild 3",
-    "dist": 0.7
-  }
-]
+    "response": {
+        "game_count": 117,
+        "games": [
+            {
+                "appid": 10,
+                "playtime_forever": 84,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 84,
+                "rtime_last_played": 1664529811
+            },
+            {
+                "appid": 80,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 100,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 20,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 50,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 70,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 130,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 220,
+                "playtime_forever": 821,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1534236352
+            },
+            {
+                "appid": 340,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 280,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 360,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 320,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 380,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 400,
+                "playtime_forever": 153,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1511705104
+            },
+            {
+                "appid": 420,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 35700,
+                "playtime_forever": 83,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 83,
+                "rtime_last_played": 1669889528
+            },
+            {
+                "appid": 41500,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 550,
+                "playtime_forever": 357,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 75,
+                "rtime_last_played": 1651595322
+            },
+            {
+                "appid": 34030,
+                "playtime_forever": 151,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1471894120
+            },
+            {
+                "appid": 22380,
+                "playtime_forever": 880,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1532083872
+            },
+            {
+                "appid": 620,
+                "playtime_forever": 1447,
+                "playtime_windows_forever": 274,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1576274257
+            },
+            {
+                "appid": 105600,
+                "playtime_forever": 9112,
+                "playtime_windows_forever": 2276,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 151,
+                "rtime_last_played": 1676120173
+            },
+            {
+                "appid": 20920,
+                "playtime_forever": 329,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1492939140
+            },
+            {
+                "appid": 107100,
+                "playtime_forever": 82,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 82,
+                "rtime_last_played": 1678820023
+            },
+            {
+                "appid": 72850,
+                "playtime_forever": 16590,
+                "playtime_windows_forever": 369,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 70,
+                "rtime_last_played": 1598511537
+            },
+            {
+                "appid": 214170,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 49520,
+                "playtime_forever": 2755,
+                "playtime_windows_forever": 756,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1569960846
+            },
+            {
+                "appid": 200710,
+                "playtime_forever": 760,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1537200850
+            },
+            {
+                "appid": 219780,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 220240,
+                "playtime_forever": 695,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1476196928
+            },
+            {
+                "appid": 214510,
+                "playtime_forever": 763,
+                "playtime_windows_forever": 2,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1567588280
+            },
+            {
+                "appid": 227300,
+                "playtime_forever": 174,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1542461186
+            },
+            {
+                "appid": 238960,
+                "playtime_2weeks": 454,
+                "playtime_forever": 122257,
+                "playtime_windows_forever": 10647,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 7279,
+                "rtime_last_played": 1683883250
+            },
+            {
+                "appid": 35720,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 242760,
+                "playtime_forever": 345,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1566658451
+            },
+            {
+                "appid": 248820,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 218620,
+                "playtime_forever": 110,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1476624432
+            },
+            {
+                "appid": 219990,
+                "playtime_forever": 4786,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1544876612
+            },
+            {
+                "appid": 226840,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 278360,
+                "playtime_forever": 226,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1561557444
+            },
+            {
+                "appid": 285160,
+                "playtime_forever": 182,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 182,
+                "rtime_last_played": 1662892573
+            },
+            {
+                "appid": 286160,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 274190,
+                "playtime_forever": 808,
+                "playtime_windows_forever": 798,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 10,
+                "rtime_last_played": 1655372754
+            },
+            {
+                "appid": 237930,
+                "playtime_forever": 168,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1469620347
+            },
+            {
+                "appid": 310560,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 317400,
+                "playtime_forever": 840,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1531940904
+            },
+            {
+                "appid": 319910,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 203160,
+                "playtime_forever": 595,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1519322805
+            },
+            {
+                "appid": 221380,
+                "playtime_forever": 1683,
+                "playtime_windows_forever": 353,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 5,
+                "rtime_last_played": 1614432758
+            },
+            {
+                "appid": 261640,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 730,
+                "playtime_forever": 95739,
+                "playtime_windows_forever": 39273,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 54959,
+                "rtime_last_played": 1682635728
+            },
+            {
+                "appid": 333600,
+                "playtime_forever": 94,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 94,
+                "rtime_last_played": 1677166279
+            },
+            {
+                "appid": 362890,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 365720,
+                "playtime_forever": 1,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 1,
+                "rtime_last_played": 1592314999
+            },
+            {
+                "appid": 322330,
+                "playtime_forever": 16,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 16,
+                "rtime_last_played": 1665774644
+            },
+            {
+                "appid": 230230,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 373420,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 385800,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 395170,
+                "playtime_forever": 317,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 142,
+                "rtime_last_played": 1663594212
+            },
+            {
+                "appid": 391540,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 412830,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 413150,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 413410,
+                "playtime_forever": 10,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 10,
+                "rtime_last_played": 1659297058
+            },
+            {
+                "appid": 413420,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 420110,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 391220,
+                "playtime_forever": 1139,
+                "playtime_windows_forever": 1139,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1572704994
+            },
+            {
+                "appid": 453480,
+                "playtime_forever": 6357,
+                "playtime_windows_forever": 304,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 4280,
+                "rtime_last_played": 1630920917
+            },
+            {
+                "appid": 491950,
+                "playtime_forever": 354,
+                "playtime_windows_forever": 193,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 161,
+                "rtime_last_played": 1628695564
+            },
+            {
+                "appid": 541570,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 555220,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 555950,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 578080,
+                "playtime_forever": 7510,
+                "playtime_windows_forever": 7510,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1664630878
+            },
+            {
+                "appid": 602520,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 219640,
+                "playtime_forever": 143,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 13,
+                "rtime_last_played": 1646653336
+            },
+            {
+                "appid": 632360,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 633060,
+                "playtime_forever": 238,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 238,
+                "rtime_last_played": 1628854669
+            },
+            {
+                "appid": 646570,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 305050,
+                "playtime_forever": 778,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1561832503
+            },
+            {
+                "appid": 323580,
+                "playtime_forever": 425,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1561029965
+            },
+            {
+                "appid": 698780,
+                "playtime_forever": 115,
+                "playtime_windows_forever": 73,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 32,
+                "rtime_last_played": 1601304697
+            },
+            {
+                "appid": 567640,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 435150,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 8980,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 729040,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 743390,
+                "playtime_forever": 191,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 191,
+                "rtime_last_played": 1665306062
+            },
+            {
+                "appid": 368230,
+                "playtime_forever": 760,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1562411726
+            },
+            {
+                "appid": 819030,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 57300,
+                "playtime_forever": 45,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 16,
+                "rtime_last_played": 1643886814
+            },
+            {
+                "appid": 239200,
+                "playtime_forever": 1,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 1,
+                "rtime_last_played": 1643729358
+            },
+            {
+                "appid": 825630,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 750920,
+                "playtime_forever": 334,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 334,
+                "rtime_last_played": 1656681551
+            },
+            {
+                "appid": 365450,
+                "playtime_forever": 23,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 23,
+                "rtime_last_played": 1682666258
+            },
+            {
+                "appid": 899970,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 222880,
+                "playtime_forever": 468,
+                "playtime_windows_forever": 412,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 56,
+                "rtime_last_played": 1646652695
+            },
+            {
+                "appid": 930910,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 945360,
+                "playtime_forever": 214,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 214,
+                "rtime_last_played": 1610744594
+            },
+            {
+                "appid": 96000,
+                "playtime_forever": 204,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1561978536
+            },
+            {
+                "appid": 231430,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 893180,
+                "playtime_forever": 144,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 144,
+                "rtime_last_played": 1667035490
+            },
+            {
+                "appid": 44350,
+                "playtime_forever": 1671,
+                "playtime_windows_forever": 1064,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 1584883909
+            },
+            {
+                "appid": 690640,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 1150690,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 1113000,
+                "playtime_forever": 7572,
+                "playtime_windows_forever": 505,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 7067,
+                "rtime_last_played": 1659971175
+            },
+            {
+                "appid": 1289310,
+                "playtime_forever": 83,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 83,
+                "rtime_last_played": 1604744380
+            },
+            {
+                "appid": 1293230,
+                "playtime_forever": 34,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 34,
+                "rtime_last_played": 1669629209
+            },
+            {
+                "appid": 1350650,
+                "playtime_forever": 500,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 500,
+                "rtime_last_played": 1678523055
+            },
+            {
+                "appid": 1406990,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 245170,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 787480,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 1158850,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 1687950,
+                "playtime_forever": 1734,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 1734,
+                "rtime_last_played": 1678812636
+            },
+            {
+                "appid": 239140,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 204450,
+                "playtime_forever": 285,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 285,
+                "rtime_last_played": 1643885821
+            },
+            {
+                "appid": 346110,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 407530,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 493540,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            },
+            {
+                "appid": 1144770,
+                "playtime_forever": 0,
+                "playtime_windows_forever": 0,
+                "playtime_mac_forever": 0,
+                "playtime_linux_forever": 0,
+                "rtime_last_played": 0
+            }
+        ]
+    }
+}
 ```
 
-### Sample Call  Implemented API Function POST .../api/v1/games/review
+### Sample Call  Implemented API Function POST .../api/v1/games/user
  - Request
 ```json
    {
-    "userEmail": "denem@gmail.com",
+    "userEmail": "test@email.com",
     "steamid": "76561198310035929"
     "minPlaytime": "100"
    }
@@ -236,61 +1125,33 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
     "message": "Games are inserted to database successfully"
    }
 ```
-### Sample Call Implemented API Function GET .../api/v1/games/review?userEmail=ciselzumbul09@gmail.com
+### Sample Call Implemented API Function GET .../api/v1/games/user?userEmail=test@email.com
  - Response
 ```json 
-   [
+  [
     {
-        "_id": "645e89755404d4b5fb64e316",
-        "user_email": "ciselzumbul09@gmail.com",
-        "game_name": "We Were Here Together",
-        "game_id": 8600,
-        "reviews": [
+        "user_email": "test@email.com",
+        "games": [
             {
-                "review_text": "We Were Here Together is ultimately a bit of a let down on console. Some of the biggest puzzles are quite frustrating, some of the others rely on a poorly designed user interface, and the ones we most enjoyed were the shorter ones anyway. There are better coop puzzlers to spend your cash, time, and friendships on.",
-                "publish_date": "2021-02-23T00:00:00.000Z",
-                "_id": "645e89755404d4b5fb64e317"
+                "game_id": 238960,
+                "playtime": 2037,
+                "playtime_on_windows": 177,
+                "_id": "645ea333b54cef6e634189a8"
             },
             {
-                "review_text": "We Were Here Together is a \"escape room\" type of videogame, exclusively for two players online. Communication through voice chat is essential to solve the puzzles, but some of them are not very intuitive and the story is weak. If you've got someone to play with (and a bit of patience) you'll have a very unique experience.",
-                "publish_date": "2021-02-22T00:00:00.000Z",
-                "_id": "645e89755404d4b5fb64e318"
+                "game_id": 730,
+                "playtime": 1595,
+                "playtime_on_windows": 654,
+                "_id": "645ea333b54cef6e634189a9"
             },
             {
-                "review_text": "We Were Here Together is a fun escape the room type of puzzle game with an interesting story and beautiful aesthetic and soundtrack. It's let down by some unnecessary difficulty and teething console issues with regards to controls.",
-                "publish_date": "2020-06-04T00:00:00.000Z",
-                "_id": "645e89755404d4b5fb64e319"
+                "game_id": 578080,
+                "playtime": 125,
+                "playtime_on_windows": 125,
+                "_id": "645ea333b54cef6e634189aa"
             }
         ],
-        "createdAt": "2023-05-12T18:46:13.632Z",
-        "updatedAt": "2023-05-12T18:46:13.632Z",
-        "__v": 0
-    },
-    {
-        "_id": "645822de18f58fece9cb3950",
-        "user_email": "ciselzumbul09@gmail.com",
-        "game_name": "Human: Fall Flat",
-        "game_id": 2906,
-        "reviews": [
-            {
-                "review_text": "Human: Fall Flat’s slapstick controls and ridiculous animation do a great job of making repeated, frustrating, and unfair failure at physics puzzles seem fun for a while. And when that fun runs out, you can extend it by bringing in a friend and drawing silly things on your goofball character. If you don’t play it, watch someone play it.",
-                "publish_date": "2016-07-28T04:00:00.000Z",
-                "_id": "645822de18f58fece9cb3951"
-            },
-            {
-                "review_text": "An abrupt ending that doesn't have much of a climax and some moments of fist-clenching frustration keep Human: Fall Flat from the upper echelons of puzzle gaming, but it's still something I plan on going back to with friends. Plus, it lets you draw on your character, leading to the butt you see in all of the screenshots. Apparently, I wasn't the only one who thought this was hilarious. This one was for you, Laura!",
-                "publish_date": "2016-08-06T04:00:00.000Z",
-                "_id": "645822de18f58fece9cb3952"
-            },
-            {
-                "review_text": "Human Fall Flat is a game that’s aware of how unusual it is and builds to its own strengths. Bob’s ungainly controls work particularly well in the invitingly designed worlds that let you play around, cheat and conspire with a co-op buddy.",
-                "publish_date": "2016-07-27T04:00:00.000Z",
-                "_id": "645822de18f58fece9cb3953"
-            }
-        ],
-        "createdAt": "2023-05-07T22:14:54.465Z",
-        "updatedAt": "2023-05-07T22:14:54.465Z",
-        "__v": 0
+        "createdAt": "2023-05-12T20:36:03.383Z"
     }
 ]
 ```
