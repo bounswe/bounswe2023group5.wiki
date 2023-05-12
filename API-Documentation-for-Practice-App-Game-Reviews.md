@@ -1,4 +1,9 @@
 ## Game Reviews - POST
+
+<blockquote><b>!!!VERY IMPORTANT NOTE!!! <br> 
+You can only issue 25 requests per day to this endpoint due to the external api restrictions. 
+</blockquote>
+
 - **Endpoint**: /api/v1/games/reviews
 - **Definition**: Requests game review data from an external api
 - **Query Parameters**: None
