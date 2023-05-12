@@ -39,7 +39,8 @@ Since we decided to seperate each user's requests, queries and collections seper
 using email addresses of the users. So at the very start of the project, visitor comes accross with a login page and via entering his/her email address (s)he enables
 us to identify the user, hence in a simple terms we can personalize our application to each user via this feature.
 
-![image](https://github.com/canuzdrn/learning-github/assets/99494301/f4a7ff04-1639-4ce4-a158-4d49309e4d64)
+![login](https://github.com/bounswe/bounswe2023group5/assets/99494301/7cc9b20a-6ee4-4b5f-a651-5af72fe36247)
+
 
 * For further steps we will be using **reportadmin@mail.com** as our user identifier
 
@@ -48,7 +49,7 @@ Each team member implemented his/her own personal API that is using a third part
 implemented a dropdown mechanism. Via this feature, user can select which API (s)he going to use.
 
 <p align="center">
-  <img src="https://github.com/canuzdrn/learning-github/assets/99494301/66a3e381-f8ee-43f4-a40b-cc462a9b5455" />
+  <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/232b122f-74e7-4f4c-b367-d340c28dac67" />
 </p>
 
 * For further steps we will be using **Hearthstone Cards** as our API (Details in [here](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App---Card-By-Name))
@@ -58,18 +59,19 @@ One can use this selected API by giving a Hearthstone Card name as a string inpu
 (will use POST endpoint of the implemented API -- besides GET endpoint of the external API). For illustration purposes we will be adding the card named "Screaming
 Banshee" to the collection of our user (remember the user that has logged in already).
 
-![image](https://github.com/canuzdrn/learning-github/assets/99494301/5bdec5c0-eba6-4f9c-ab46-1527dfad98c3)
+![after1](https://github.com/bounswe/bounswe2023group5/assets/99494301/6d34c2ed-c145-4ac8-81ee-812daf0bfc6b)
 
 After clicking "Submit" button user, can his/her collection of cards. Below example is occured after adding one card
 
-![image](https://github.com/canuzdrn/learning-github/assets/99494301/89a559c7-6264-4834-81ee-6d41a39f8976)
+![after2](https://github.com/bounswe/bounswe2023group5/assets/99494301/4020dda1-170c-40ba-8da6-79925a081fab)
 
 
 Users may add as many cards to their collection as they want (as MongoDb Schema holds). Below example is occured after adding 3 cards that are named "Screaming
 Banshee", "Bone Breaker" and "Deathchiller". One can also observed that, occurences of cards are shown in a sorted order where timestamp (creation time) is taken
 as the sorting criterion.
 
-![image](https://github.com/canuzdrn/learning-github/assets/99494301/ba7bab3d-f24f-41ad-ba6c-f35d3237c8bb)
+![after3](https://github.com/bounswe/bounswe2023group5/assets/99494301/d022fc49-f2f8-4762-846f-e31fef7be962)
+
 
 
 ## URL of practice app code and the tag
