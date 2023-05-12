@@ -168,8 +168,14 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Attending and Note Taking Weekly Team Meeting [#8](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%238-Notes-27.04.2023) | Discussion | - | 2 hours|
-
+| Attending Weekly Team Meeting #10| Discussion | - | 1 hour 30 mins|
+| Implementing a Get Endpoint for Practice App | Feature | [#237](https://github.com/bounswe/bounswe2023group5/issues/237) | 4 hours|
+| Creating Game Reviews Frontend Page for Practice App | Feature | [#242](https://github.com/bounswe/bounswe2023group5/issues/242) | 1 hour|
+| Writing Unit Tests For Game Review Endpoints | Test | [#252](https://github.com/bounswe/bounswe2023group5/issues/252) | 2 hours |
+| Research about Swagger | Research | [#125](https://github.com/bounswe/bounswe2023group5/issues/125) | 1 hour 30 mins|
+| Creating a Documentation Page for Game Reviews API | Documentation | [#288](https://github.com/bounswe/bounswe2023group5/issues/288) | 2 hours |
+| Preparing "Overall Status" Part of the Milestone Report | Documentation | [#321](https://github.com/bounswe/bounswe2023group5/issues/321) | 2 hours |
+| Creating Individual Contribution Section for Milestone Report | Documentation | [#322](https://github.com/bounswe/bounswe2023group5/issues/322) | 4 hours |
 </ul>
 </details>
 
