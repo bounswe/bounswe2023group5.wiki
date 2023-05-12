@@ -61,6 +61,7 @@ Group: 5
 | Creating Individual Contribution Section for Milestone Report | Documentation | [#330](https://github.com/bounswe/bounswe2023group5/issues/330) |
 | Create A General Documentation Page for Practice App | Documentation | [#333](https://github.com/bounswe/bounswe2023group5/issues/333) |
 | Creating a Documentation Page for Card By Name API | Documentation | [#308](https://github.com/bounswe/bounswe2023group5/issues/308) |
+| Describe the Functionality of the Project Under Practice App Report | Documentation | [#362](https://github.com/bounswe/bounswe2023group5/issues/363) |
 
 </ul>
 </details>
