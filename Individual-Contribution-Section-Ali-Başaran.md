@@ -61,7 +61,7 @@ Group: 5
 |Creating the Schema of MongoDb GameByCategory Collection| Feature | [#228](https://github.com/bounswe/bounswe2023group5/issues/228) | 1 hour |
 | Creating Achievement Rates Frontend Page | Feature | [#238](https://github.com/bounswe/bounswe2023group5/issues/238) | 1 hour |
 | Creating Unit Tests for Achievement Endpoint | Feature | [#239](https://github.com/bounswe/bounswe2023group5/issues/239) | 3 hours |
-| Hiding Unnecessary Fields in Frontend | Bug| [#261](https://github.com/bounswe/bounswe2023group5/issues/261) | 3 hours |
+| Hiding Unnecessary Fields in Frontend | Bug| [#261](https://github.com/bounswe/bounswe2023group5/issues/261) | 1 hours |
 | Game Id to Game Name Convertion for Achievements Endpoint | Feature | [#280](https://github.com/bounswe/bounswe2023group5/issues/280) | 2 hours |
 | Multiple Tests Trying to Connect the Same Port | Bug | [#294](https://github.com/bounswe/bounswe2023group5/issues/294) | 2 hours |
 | Creating a Documentation Page for Achievements by Game Id API | Documentation | [#320](https://github.com/bounswe/bounswe2023group5/issues/320) | 2 hour |
