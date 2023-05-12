@@ -101,4 +101,39 @@
 |  Evaluation of Scenarios and Mockups, and Software Design Documents in UML | Documentation| [#111](https://github.com/bounswe/bounswe2023group5/issues/111) | 3 hours |
 </ul>
 </details>
+<details><summary>Week 8</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+</ul>
+</details>
+<details><summary>Week 9</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Learning React | Research | [#166](https://github.com/bounswe/bounswe2023group5/issues/166) | 3 hours |
+| Learning CSS And Flexbox | Research | [#167](https://github.com/bounswe/bounswe2023group5/issues/167) | 3 hours |
+| Creating The JSONViewer Component | Feature | [#172](https://github.com/bounswe/bounswe2023group5/issues/172) | 6 hours |
+| Change the Styles of the JsonViewer Component | Design | [#184](https://github.com/bounswe/bounswe2023group5/issues/184) | 2 hours |
+| Adding Meeting Notes #9 | Documentation | [#168](https://github.com/bounswe/bounswe2023group5/issues/168) | 2 hours |
+</ul>
+</details>
+<details><summary>Week 10</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Fixing the Unique Key Warning in JsonViewer Component | Bug | [#199](https://github.com/bounswe/bounswe2023group5/issues/199) | 1 hour |
+| Enhancement Request for JSONViewer Component: Updating on Form Submit and Page Change | Research | [#219](https://github.com/bounswe/bounswe2023group5/issues/219) | 1 hour |
+| Implementing a Post Endpoint for Practice App | Feature | [#246](https://github.com/bounswe/bounswe2023group5/issues/246) | 4 hours |
+| Implementing a Get Endpoint for Practice App | Feature | [#247](https://github.com/bounswe/bounswe2023group5/issues/247) | 2 hours |
+| Creating the Schema of MongoDb YugiohCard Collection | Feature | [#247](https://github.com/bounswe/bounswe2023group5/issues/247) | 1 hour |
+| Creating YugiohCard Frontend Page | Feature | [#269](https://github.com/bounswe/bounswe2023group5/issues/269) | 2 hours |
+| Creating Unit Test For YugiohCard endpoint | Feature | [#270](https://github.com/bounswe/bounswe2023group5/issues/270) | 2 hours |
+| Creating a Documentation Page for YugiohCard API | Documentation | [#287](https://github.com/bounswe/bounswe2023group5/issues/287) | 1 hour |
+| Creating Individual Contribution Section for Milestone Report: Ege Ekşi | Documentation | [#331](https://github.com/bounswe/bounswe2023group5/issues/331) | 3 hours |
+</ul>
+</details>
 </blockquote></details>
