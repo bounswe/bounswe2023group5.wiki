@@ -96,6 +96,42 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 </ul>
 </details>
 
+<details><summary>Week 8</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Practice App: Learning NodeJS | Research | [#127](https://github.com/bounswe/bounswe2023group5/issues/127) | 5 hours
+| Practice App: Learning Docker and Swagger | Research | [#128](https://github.com/bounswe/bounswe2023group5/issues/128) | 3 hours
+| Practice App: Search For A Sample API | Research | [#134](https://github.com/bounswe/bounswe2023group5/issues/134) | 2 hours
+</ul>
+</details>
+
+<details><summary>Week 9</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Implementing a Post Endpoint for Practice App | Feature | [#203](https://github.com/bounswe/bounswe2023group5/issues/203) | 5 hours
+| Implementing a Get Endpoint for Practice App | Feature | [#213](https://github.com/bounswe/bounswe2023group5/issues/213) | 2 hours
+| Creating the Schema of MongoDb GameSuggestions Collection for Practice App | Feature | [#214](https://github.com/bounswe/bounswe2023group5/issues/214) | 1 hours
+</ul>
+</details>
+
+<details><summary>Week 10</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Creating GameSuggestions Frontend Page | Feature | [#253](https://github.com/bounswe/bounswe2023group5/issues/253) | 2 hours
+| Writing Unit Tests For Game Suggestion Endpoints | Test | [#254](https://github.com/bounswe/bounswe2023group5/issues/254) | 2 hours
+| Updating GameSuggestions API | Feature | [#265](https://github.com/bounswe/bounswe2023group5/issues/265) | 2 hours
+| Creating a Documentation Page for Game Suggestions API | Documentation | [#305](https://github.com/bounswe/bounswe2023group5/issues/305) | 2 hours
+| Creating Individual Contribution Section for Milestone Report | Documentation | [#329](https://github.com/bounswe/bounswe2023group5/issues/329) | 1 hours
+
+</ul>
+</details>
+
 ### Management Related Significant Issues:
 I have following issues related to management
 * [Designing and Creating GitHub Issue Labels](https://github.com/bounswe/bounswe2023group5/issues/7) to make it easier to manage our issues on GitHub.
