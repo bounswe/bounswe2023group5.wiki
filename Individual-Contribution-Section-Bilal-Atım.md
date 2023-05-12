@@ -166,9 +166,6 @@ These tests are responsible for ensuring that the API endpoint POST /api/v1/game
     expect(response.status).toEqual(400);
     expect(response.headers["content-type"]).toMatch(/json/);
     expect(response.body.status).toEqual("Error");
-    expect(response.body.message).toEqual(
-      "No genre found, please check the correct parameters."
-    );
   });
   
 ```
