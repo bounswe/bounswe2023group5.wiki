@@ -76,6 +76,6 @@ After testing the app using POSTMAN, we locally deployed the project using Docke
 
 * Run "docker compose build", this builds the images of the project.
 
-* Run "docker compose up", this runs the images as configured in the compose.yml
+* Run "docker compose up --detach", this runs the images as configured in the compose.yml
 
 * To stop the application, run "docker compose down".
