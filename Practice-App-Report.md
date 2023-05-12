@@ -1,32 +1,19 @@
 # Practice App Report (Group 5)
-### Contributors
+# 1. Table of Work Done by Each Team Member
+* [Ali Başaran]()
+* [Alperen Bırçak]()
+* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Arda-Kabaday%C4%B1)
+* [Bilal Atım]()
+* [Can Uzduran]()
+* [Çisel Zümbül]()
+* [Deniz Ünal]()
+* [Ege Ekşi]()
+* [Halis Bal]()
+* [Harun Sami Çelik]()
+* [Mehmet Said Yolcu]()
+* [Zeynep Baydemir]()
 
-- [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
-
-- [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Alperen-B%C4%B1r%C3%A7ak)
-
-- [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Arda-Kabaday%C4%B1)
-
-- [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Bilal-At%C4%B1m)
-
-- [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Can-Uzduran)
-
-- [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/%C3%87isel-Z%C3%BCmb%C3%BCl)
-
-- [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Deniz-%C3%9Cnal)
-
-- [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Ege-Ek%C5%9Fi)
-
-- [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
-
-- [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Harun-Sami-%C3%87elik)
-
-- [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Mehmet-Said-Yolcu)
-
-- [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Zeynep-Baydemir)
-
-
-# 1. Executive Summary
+# 2. Executive Summary
 ## Summary Of Project
 
 Our practice app is a game application that uses a combination of 12 POST and 12 GET methods to gather information from users and make requests to an external API. The response that is received from the external API is then stored in a database and can be accessed using the GET methods. The application requires users to enter their email addresses to access the APIs and corresponding collections from the database.
