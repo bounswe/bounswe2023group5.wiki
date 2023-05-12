@@ -1,6 +1,6 @@
 # Practice App Report (Group 5)
 # 1. Table of Work Done by Each Team Member
-* [Ali Başaran]()
+* [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ali-Başaran)
 * [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribitions-for-Alperen-B%C4%B1r%C3%A7ak)
 * [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Arda-Kabaday%C4%B1)
 * [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Bilal-At%C4%B1m)
