@@ -178,11 +178,11 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
     });
 ```
 ## Sample Calls
-### Third Party Api Sample Call(GET https://www.freetogame.com/api/games?choice=paper)
+### Third Party Api Sample Call(GET https://rock-paper-scissors13.p.rapidapi.com/?choice=paper)
 
 #### Response
 ```json
-    {
+{
     "user": {
         "name": "paper",
         "beats": "rock"
@@ -201,7 +201,7 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
 ```json
 {
     "choice":"paper",
-    "userEmail":"ardaka"
+    "userEmail":"harunsami@gamil.com"
 }
 ```
 
@@ -220,71 +220,18 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
 ```json
 [
     {
-        "user_email": "test@email.com",
-        "category": "superhero",
-        "games": [
-            {
-                "game_id": 525,
-                "name": "MultiVersus",
-                "short_description": "The Warner Bros lineup meets Smash in Player First Games’ MultiVersus.",
-                "platform": "PC (Windows)",
-                "publisher": "Warner Bros. Games",
-                "developer": "Player First Games",
-                "release_date": "2022-07-19",
-                "_id": "645e161dd8d8b9a3c1ce5929"
-            },
-            {
-                "game_id": 541,
-                "name": "Marvel Snap",
-                "short_description": "A fast paced strategy card game set in the Marvel universe.",
-                "platform": "PC (Windows)",
-                "publisher": "Nuverse",
-                "developer": "Second Dinner Studios, Inc.",
-                "release_date": "2022-10-18",
-                "_id": "645e161dd8d8b9a3c1ce592a"
-            },
-            {
-                "game_id": 453,
-                "name": "Gotham City Impostors",
-                "short_description": "A free to play multiplayer FPS that pits vigilantes dressed up like Batman against criminals dressed up like the Joker",
-                "platform": "PC (Windows)",
-                "publisher": "Warner Bros. Interactive Entertainment",
-                "developer": "Monolith Productions, Inc.",
-                "release_date": "2012-08-31",
-                "_id": "645e161dd8d8b9a3c1ce592b"
-            },
-            {
-                "game_id": 260,
-                "name": "DC Universe Online",
-                "short_description": "A free-to-play, comics based MMORPG set in the popular DC Comics universe.",
-                "platform": "PC (Windows)",
-                "publisher": "Daybreak Games",
-                "developer": "Daybreak Games",
-                "release_date": "2011-01-11",
-                "_id": "645e161dd8d8b9a3c1ce592c"
-            },
-            {
-                "game_id": 288,
-                "name": "Champions Online",
-                "short_description": "A superhero MMORPG created by the same studio behind City of Heroes.",
-                "platform": "PC (Windows)",
-                "publisher": "Perfect World Entertainment",
-                "developer": "Cryptic Studios",
-                "release_date": "2009-09-01",
-                "_id": "645e161dd8d8b9a3c1ce592d"
-            },
-            {
-                "game_id": 430,
-                "name": "Urban Rivals",
-                "short_description": "A free to play browser based card-game with a high player base and comic-book inspired world!",
-                "platform": "Web Browser",
-                "publisher": "Boostr ",
-                "developer": "Acute Mobile",
-                "release_date": "2006-01-17",
-                "_id": "645e161dd8d8b9a3c1ce592e"
-            }
-        ],
-        "createdAt": "2023-05-12T10:34:05.643Z"
+    "user_email": "test@email.com",
+        {
+    "user": {
+        "name": "paper",
+        "beats": "rock"
+    },
+    "ai": {
+        "name": "rock",
+        "beats": "scissors"
+    },
+    "result": "You win",
+    "createdAt": "2023-05-12T10:34:05.643Z"
     }
 ]
 ```
@@ -293,5 +240,4 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
 
 ## Challenges
 
-I faced with 3 main challenges. The first challenge is about using mongodb. Beforehand, I did not have much experience with mongo 
-db and non-relational databases. So I spent some to understand the concept of non-relational databases. Then, while I working on mongo I realized that deploying a database to aws is easy with mongo atlas. So I decided to also learn about mongo atlas and how to deploy a database to aws. The second challenge is about testing. Prior to this project I did not write any test to an endpoint. So, first I tried to understand how to write unit tests. Then I learned about Jest and Supertest modules which is used to test nodejs endpoints. The last challenge is about git. I had some prior experience with git but I do have some experience with merge conflicts. I read some information about merge conflicts and how to solve them. I realized that it is easily done with using github. Otherwise resolving with git commands is harder. 
+I needed to learn many things that I didn't have much experience with, despite having a moderate amount of knowledge beforehand. Such as git commands, Docker, Swagger, mongodb and nodeJS. 
