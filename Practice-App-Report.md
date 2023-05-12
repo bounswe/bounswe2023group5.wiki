@@ -76,8 +76,8 @@ as the sorting criterion.
 
 ## URL of practice app code and the tag
 * Tag Url: https://github.com/bounswe/bounswe2023group5/releases/tag/Group5-Practice-App-Release-v.0.1
-* Dockerized App Url: http://ec2-13-50-112-118.eu-north-1.compute.amazonaws.com/
-* Deployed Server Url: http://ec2-16-170-216-250.eu-north-1.compute.amazonaws.com:3001
+* Deployed App (Frontend) Url: http://ec2-13-50-112-118.eu-north-1.compute.amazonaws.com/
+* Deployed Backend Url: http://ec2-16-170-216-250.eu-north-1.compute.amazonaws.com:3001
 
 ## Documented API
 * One can view the all functionalities of the external APIs that have been used as well as documentation of each implemented endpoints of team members from [here](https://github.com/bounswe/bounswe2023group5/wiki/General-API-Documentation)
