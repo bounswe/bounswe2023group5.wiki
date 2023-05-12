@@ -36,8 +36,12 @@ http://localhost:3001/api/v1/games/choice?userEmail=john@mail.com
 ```json
 [
     {
-
     "user_email": "a@a"
+    "user_choice": "scissors"
+    "user_beats": "paper"
+    "ai_choice": "paper"
+    "ai_beat"s: "rock"
+    "result": "You win"
     }
 ]
 ```
