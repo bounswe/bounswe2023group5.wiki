@@ -34,7 +34,7 @@ Hello everyone! I'm Çisel, a senior computer engineering student at Boğaziçi 
 ***
 
 <details><summary><h2> Contributions for Cmpe 352</h2></summary><blockquote>
-<details><summary>Week 1 (01.03.23) </summary>
+<details><summary>Week 1 (01.03.23 - 08.03.23) </summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
