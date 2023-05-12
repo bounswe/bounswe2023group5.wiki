@@ -27,7 +27,7 @@
 
 
 # 1. Executive Summary
-## 1.1 Summary Of Project
+## Summary Of Project
 
 Our practice app is a game application that uses a combination of 12 POST and 12 GET methods to gather information from users and make requests to an external API. The response that is received from the external API is then stored in a database and can be accessed using the GET methods. The application requires users to enter their email addresses to access the APIs and corresponding collections from the database.
 
@@ -101,3 +101,5 @@ Every team member was also responsible for searching for third APIs that we can 
 * Failing to complete tasks on time leading to delays in other tasks
 * Branch clutter caused by failure to delete branches after merging
 * Testing each task before merging it
+
+
