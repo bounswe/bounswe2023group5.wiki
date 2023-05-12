@@ -33,6 +33,7 @@
 
 ### 📬 Deliverables
 * [Milestone 1 report](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Report) 
+* [Practice App report](https://github.com/bounswe/bounswe2023group5/wiki/Practice-App-Report)
 ***
 
 ### 🎇 Contributions
