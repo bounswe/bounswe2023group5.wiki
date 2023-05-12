@@ -74,7 +74,7 @@ as the sorting criterion.
 
 ## URL of practice app code and the tag
 * Tag Url: https://github.com/bounswe/bounswe2023group5/releases/tag/Group5-Practice-App-Release-v.0.1
-
+* Dockerized App Url: http://ec2-13-50-112-118.eu-north-1.compute.amazonaws.com/ 
 
 ## Any information we may need to test your application
 
