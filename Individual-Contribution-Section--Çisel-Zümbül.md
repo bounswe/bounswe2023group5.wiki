@@ -97,8 +97,94 @@ For a detailed documentation, you can check [here](https://app.swaggerhub.com/ap
 For a detailed documentation, visit [this page](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Game-Reviews).
 
 ## Unit Tests
+For the unit tests JEST framework is used. Regarding the use of JEST framework for unit tests, it is worth noting that this approach allows for a more robust and comprehensive testing process. By implementing various tests, covering each possible scenario, we can ensure that the code is functioning as expected under different conditions and inputs.
 
+### POST /review
+These tests are responsible for ensuring that the API endpoint POST /api/v1/games/review works correctly when valid data is provided in the request body. It should return a HTTP status code of 201 stating some database objects are created and a success message if all necessary fields are provided.
+Test Cases:
+  - Case 1: When correct data is provided, it should return status code 201 and a success message
+```javascript
+   test("should respond with status code 201 and a success message in json with correct data  ", async function () {
+    const response = await request(app).post(url).send(correctPostData);
+    expect(response.status).toEqual(201);
+    expect(response.headers["content-type"]).toMatch(/json/);
+    expect(response.body.status).toEqual("success");
+    expect(response.body.message).toEqual(
+      "Game reviews for the game Human: Fall Flat are inserted to the database successfully"
+    );
+  });
+```
+  - Case 2: When email field is missing, it should return status code 400 and an error message stating that all necessary fields should be provided.
+```javascript
+   {
+    test("should respond with status code 400 and a error message in json with missing email", async function () {
+    const response = await request(app).post(url).send(missingEmailData);
+    expect(response.status).toEqual(400);
+    expect(response.headers["content-type"]).toMatch(/json/);
+    expect(response.body.status).toEqual("Error");
+    expect(response.body.message).toEqual(
+      "You should provide all the necessary fields"
+    );
+  });
+   }
+```
+  - Case 3: When game name field is missing, it should return status code 400 and an error message stating that all necessary fields should be provided.
 
+```javascript
+    test("should respond with status code 400 and a error message in json with missing email", async function () {
+    const response = await request(app).post(url).send(missingEmailData);
+    expect(response.status).toEqual(400);
+    expect(response.headers["content-type"]).toMatch(/json/);
+    expect(response.body.status).toEqual("Error");
+    expect(response.body.message).toEqual(
+      "You should provide all the necessary fields"
+    );
+  });
+```
+ - Case 4: When sort option is provided, it should still return status code 201 and a success message.
+```javascript
+    test("should respond with status code 400 and a error message in json with missing game name", async function () {
+    const response = await request(app).post(url).send(missingGameNameData);
+    expect(response.status).toEqual(400);
+    expect(response.headers["content-type"]).toMatch(/json/);
+    expect(response.body.status).toEqual("Error");
+    expect(response.body.message).toEqual(
+      "You should provide all the necessary fields"
+    );
+  });
+  
+```
+
+### GET /review
+These test are responsible for ensuring that the API endpoint GET /api/v1/games/review works correctly when valid data is provided in the query parameter. It should return a HTTP status code of 200 and game reviews from the database if a registered user's email address is provided, otherwise it should return a not found error message. To be able to test the GET endpoint, first some seed data is created, upon completion of the tests this data is removed in order not to leave dirty data in the database.
+
+Test Cases:
+- Case 1: When a registered user's email is provided, it should return status code 200 and all game reviews associated with that user's email address. 
+```javascript
+ test("should respond with status code 200 and a success message in json with correct data  ", async function () {
+    const response = await request(app).get(registeredUserUrl);
+    expect(response.status).toEqual(200);
+    expect(response.headers["content-type"]).toMatch(/json/);
+    expect(response.body.length).toEqual(2);
+    expect(response.body[0].user_email).toBeDefined();
+    expect(response.body[1].user_email).toBeDefined();
+    expect(response.body[0].game_id).toBeDefined();
+    ...
+    ...
+    ...
+  });
+
+```
+ - Case 2: When a non-registered user's email is provided, it should return status code 404 and a not found error message.
+```javascript
+    test("should return a not found error with a non registered user email ", async function () {
+    const response = await request(app).get(nonRegisteredUserUrl);
+
+    expect(response.status).toEqual(404);
+    expect(response.headers["content-type"]).toMatch(/json/);
+    expect(response.body.message).toEqual("There is no game that you've searched for its reviews before");
+  });
+```
 ## Sample Calls
 
 ## Challenges
