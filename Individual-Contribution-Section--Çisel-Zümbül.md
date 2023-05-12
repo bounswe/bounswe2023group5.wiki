@@ -271,6 +271,7 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
 }
 ```
 - Response
+  - Returns 20 review object but here only two is shown.
 ```json
 [
   {
@@ -405,13 +406,10 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
     "__v": 0,
     "blend_magic": 5600
   }
-...
-...
-...
 ]
 ```
 
-### Sample Call POST .../api/v1/games/review
+### Sample Call  Implemented API Function POST .../api/v1/games/review
  - Request
 ```json
    {
@@ -426,7 +424,7 @@ These test are responsible for ensuring that the API endpoint GET /api/v1/games/
     "message": "Game reviews for the game We Were Here Together are inserted to the database successfully"
    }
 ```
-### Sample Call GET .../api/v1/games/review?userEmail=ciselzumbul09@gmail.com
+### Sample Call Implemented API Function GET .../api/v1/games/review?userEmail=ciselzumbul09@gmail.com
  - Response
 ```json 
    [
