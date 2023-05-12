@@ -50,11 +50,13 @@
 | --- | --- | --- | --- |
 | Attending Weekly Team Meeting #10| Discussion | - | 1 hour 30 mins|
 | Implementing a Get Endpoint for Practice App | Feature | [#205](https://github.com/bounswe/bounswe2023group5/issues/205) | 4 hours|
-| Creating Game Reviews Frontend Page for Practice App | Feature | [#245](https://github.com/bounswe/bounswe2023group5/issues/245) | 1 hour|
-| Writing Unit Tests For Game Review Endpoints | Test | [#252](https://github.com/bounswe/bounswe2023group5/issues/252) | 2 hours |
-| Creating a Documentation Page for Game Reviews API | Documentation | [#297](https://github.com/bounswe/bounswe2023group5/issues/297) | 2 hours |
+| Creating Games Played On Windows Frontend Page for Practice App | Feature | [#245](https://github.com/bounswe/bounswe2023group5/issues/245) | 1 hour|
+| Writing Unit Tests For /user Endpoints | Test | [#365](https://github.com/bounswe/bounswe2023group5/issues/365) | 2 hours |
+| Creating a Documentation Page for Game By User API | Documentation | [#297](https://github.com/bounswe/bounswe2023group5/issues/297) | 2 hours |
 | Preparing "Docker Instructions" Part of the Milestone Report | Documentation | [#359](https://github.com/bounswe/bounswe2023group5/issues/359) | 2 hours |
 | Creating Individual Contribution Section for Milestone Report | Documentation | [#358](https://github.com/bounswe/bounswe2023group5/issues/358) | 4 hours |
+| Dockerizing the App | Feature | [#208](https://github.com/bounswe/bounswe2023group5/issues/208) | 6 hours |
+| Deploying the App | Feature | [#262](https://github.com/bounswe/bounswe2023group5/issues/262) | 6 hours |
 </ul>
 </details>
 </blockquote>
