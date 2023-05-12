@@ -1,17 +1,17 @@
 # Practice App Report (Group 5)
 # 1. Table of Work Done by Each Team Member
-* [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ali-Başaran)
-* [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribitions-for-Alperen-B%C4%B1r%C3%A7ak)
-* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Arda-Kabaday%C4%B1)
 * [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Bilal-At%C4%B1m)
-* [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Can-Uzduran)
-* [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section--%C3%87isel-Z%C3%BCmb%C3%BCl)
-* [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Deniz-%C3%9Cnal)
-* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ege-Ek%C5%9Fi)
 * [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contributions-for-Practice-App-Halis-Bal)
-* [Harun Sami Çelik]()
-* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Mehmet-Said-Yolcu)
+* [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ali-Başaran)
 * [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Zeynep-Baydemir)
+* [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribitions-for-Alperen-B%C4%B1r%C3%A7ak)
+* [Harun Sami Çelik]()
+* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ege-Ek%C5%9Fi)
+* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Arda-Kabaday%C4%B1)
+* [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Can-Uzduran)
+* [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Deniz-%C3%9Cnal)
+* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Mehmet-Said-Yolcu)
+* [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section--%C3%87isel-Z%C3%BCmb%C3%BCl)
 
 
 # 2. Executive Summary
