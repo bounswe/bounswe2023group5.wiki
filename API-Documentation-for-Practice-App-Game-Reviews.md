@@ -31,6 +31,25 @@ http://localhost:3001/api/v1/games/review
     "message": "Game reviews for the game Human: Fall Flat are inserted to the database successfully"
 }
 ```
+- **!!! Erroneous Request Bodies**:
+```json
+{
+    "gameNameCriteria": "human fall flat"
+}
+```
+```json
+{
+    "userEmail":"john@mail.com"
+}
+```
+- **!!! Error Response**:
+```json
+{
+    "id": 4,
+    "status": "Error",
+    "message": "You should provide all the necessary fields"
+}
+```
 
 ## Game Reviews - GET
 - **Endpoint**: /api/v1/games/review
@@ -90,4 +109,18 @@ http://localhost:3001/api/v1/games/review?userEmail=john@mail.com
        }
     }
 ]
+```
+
+- **!!! Erroneous Request Query**: 
+```
+http://localhost:3001/api/v1/games/review?userEmail=notfoundindatabase@email.com
+```
+
+- **!!! Error Response:**
+```json
+{
+    "id": 1,
+    "status": "Error",
+    "message": "There is no game that you've searched for its reviews before"
+}
 ```
