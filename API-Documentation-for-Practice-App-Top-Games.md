@@ -2,7 +2,7 @@
 - **Endpoint**: /api/v1/games/topgames
 - **Definition**: Requests the data for the top 100 games from a third party API and inserts them into the database
 - **Query Parameters**: None
-- **Body Data**: userEmail:string (it is required)
+- **Body Data**: userEmail:string (it is required), number:integer (it is required)
 - **Example Request Query**: 
 ```
 http://localhost:3001/api/v1/games/topgames
@@ -10,7 +10,8 @@ http://localhost:3001/api/v1/games/topgames
 - **Example Request Body**:
 ```json
 {
-    "userEmail":"john@mail.com"
+    "userEmail":"john@mail.com",
+    "number":2
 }
 ```
 - **Example Response Body**:
@@ -23,7 +24,7 @@ http://localhost:3001/api/v1/games/topgames
 
 ## Top Games - GET
 - **Endpoint**: /api/v1/games/topgames
-- **Definition**: Returns the top 100 games that are added to the database for the user with email as *userEmail*
+- **Definition**: Returns the top n games that are added to the database for the user with email as *userEmail*. n is the number of games added to the database by this user in the last post request.
 - **Query Parameters**: userEmail: string (it is required)
 - **Body Data**: None
 - **Example Request Query**: 
@@ -31,7 +32,7 @@ http://localhost:3001/api/v1/games/topgames
 http://localhost:3001/api/v1/games/topgames?userEmail=john@mail.com
 ```
 - **Example Request Body**: None
-- **Example Response Body**: (There are 100 json objects in the response only two of them is shown in the example)
+- **Example Response Body**: (There may be up to 100 json objects in the response only two of them is shown in the example)
 ```json
 [
     {
