@@ -1,17 +1,17 @@
 # Practice App Report (Group 5)
 # 1. Table of Work Done by Each Team Member
-* [Ali Başaran]()
-* [Alperen Bırçak]()
-* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Arda-Kabaday%C4%B1)
 * [Bilal Atım]()
-* [Can Uzduran]()
-* [Çisel Zümbül]()
-* [Deniz Ünal]()
-* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ege-Ek%C5%9Fi)
 * [Halis Bal]()
-* [Harun Sami Çelik]()
-* [Mehmet Said Yolcu]()
+* [Ali Başaran]()
 * [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-For-Practice-App:-Zeynep-Baydemir)
+* [Alperen Bırçak]()
+* [Harun Sami Çelik]()
+* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ege-Ek%C5%9Fi)
+* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Arda-Kabaday%C4%B1)
+* [Mehmet Said Yolcu]()
+* [Can Uzduran]()
+* [Deniz Ünal]()
+* [Çisel Zümbül]()
 
 # 2. Executive Summary
 ## Summary Of Project
