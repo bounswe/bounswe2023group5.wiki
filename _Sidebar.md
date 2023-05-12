@@ -111,6 +111,7 @@
 * [Yugioh Card](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Yugioh-Card)
 * [Games By User](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Games-By-User)
 * [Game Reviews](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Game-Reviews)
+* [Games By Genre](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Games-By-Genre)
 </details>
 
 
