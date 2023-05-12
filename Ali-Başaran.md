@@ -134,11 +134,57 @@ I like playing fps games, especially Valorant and Cs:Go. I am currently learning
 | Designing Sequence Diagram: Moderator| Design| [#88](https://github.com/bounswe/bounswe2023group5/issues/88) | 2 hours |
 | Adding Contributions of Ali Başaran| Documentation | [#89](https://github.com/bounswe/bounswe2023group5/issues/89) | 3 hours |
 | Creating User Scenario for the Guest User| Design | [#91](https://github.com/bounswe/bounswe2023group5/issues/91) | 3 hours |
-| Adding Deliverable Links to the Milestone Report 1 | Documentation | [#117](https://github.com/bounswe/bounswe2023group5/issues/91) | 2 hours |
+| Adding Deliverable Links to the Milestone Report 1 | Documentation | [#117](https://github.com/bounswe/bounswe2023group5/issues/117) | 2 hours |
 
 </ul>
 </details>
 
+<details><summary>Week 8</summary>
+
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Practice App: Learning NodeJS | Research | [#121](https://github.com/bounswe/bounswe2023group5/issues/121) | 6 hours |
+| Practice App: Search For A Sample API| Research| [#147](https://github.com/bounswe/bounswe2023group5/issues/147) | 2 hours |
+| Practice App: Learning Docker and Swagger | Research | [#148](https://github.com/bounswe/bounswe2023group5/issues/148) | 3 hours |
+</ul>
+
+</details>
+
+<details><summary>Week 9</summary>
+
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Learning React | Research | [#162](https://github.com/bounswe/bounswe2023group5/issues/162) | 3 hours |
+| Learning CSS And Flexbox | Research| [#163](https://github.com/bounswe/bounswe2023group5/issues/163) | 2 hours |
+| Creating The JSONViewer Component | Feature | [#172](https://github.com/bounswe/bounswe2023group5/issues/172) | 5 hours |
+| Change the Styles of the JsonViewer Component | Design | [#184](https://github.com/bounswe/bounswe2023group5/issues/184) | 2 hours |
+</ul>
+
+</details>
+<details><summary>Week 10</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Fixing the Unique Key Warning in JsonViewer Component | Bug | [#199](https://github.com/bounswe/bounswe2023group5/issues/199) | 1 hour |
+| Enhancement Request for JSONViewer Component: Updating on Form Submit and Page Change  | Enhancement | [#219](https://github.com/bounswe/bounswe2023group5/issues/219) | 1 hour |
+| Implementing a Post Endpoint for Practice App| Feature | [#221](https://github.com/bounswe/bounswe2023group5/issues/221) | 4 hours |
+| Implementing a Get Endpoint for Practice App| Feature| [#222](https://github.com/bounswe/bounswe2023group5/issues/222) | 2 hours |
+|Creating the Schema of MongoDb GameByCategory Collection| Feature | [#228](https://github.com/bounswe/bounswe2023group5/issues/228) | 1 hour |
+| Creating Achievement Rates Frontend Page | Feature | [#238](https://github.com/bounswe/bounswe2023group5/issues/238) | 1 hour |
+| Creating Unit Tests for Achievement Endpoint | Feature | [#239](https://github.com/bounswe/bounswe2023group5/issues/239) | 3 hours |
+| Game Id to Game Name Convertion for Achievements Endpoint | Feature | [#280](https://github.com/bounswe/bounswe2023group5/issues/280) | 2 hours |
+| Multiple Tests Trying to Connect the Same Port | Bug | [#294](https://github.com/bounswe/bounswe2023group5/issues/294) | 2 hours |
+| Creating a Documentation Page for Achievements by Game Id API | Documentation | [#320](https://github.com/bounswe/bounswe2023group5/issues/320) | 1 hour |
+| Creating Individual Contribution Section for Milestone Report | Documentation| [#332](https://github.com/bounswe/bounswe2023group5/issues/332) | 3 hours |
+| Unit Tests Do Not Terminate | Bug | [#336](https://github.com/bounswe/bounswe2023group5/issues/336) | 1 hour |
+</ul>
+
+</details>
 
 </blockquote></details>
 
