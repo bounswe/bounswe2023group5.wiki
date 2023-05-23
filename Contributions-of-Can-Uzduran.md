@@ -96,6 +96,54 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 | Merging All Sequence Diagrams Into One | Design | [#107](https://github.com/bounswe/bounswe2023group5/issues/107) |
 | Writing Evaluation of Tools and Processes That We Have Used to Manage Our Team Project Section for Our Milestone Report | Documentation | [#108](https://github.com/bounswe/bounswe2023group5/issues/108) |
 | Add Contributions Section to the Repository | Design | [#113](https://github.com/bounswe/bounswe2023group5/issues/113) |
+| Attending Weekly Team Meeting [#7](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%237-18.04.2023) | Discussion | - |
+</ul>
+</details>
+
+<details><summary>Week 8</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Learning Docker and Swagger| Research | [#131](https://github.com/bounswe/bounswe2023group5/issues/131) |
+| Learning NodeJS | Research | [#130](https://github.com/bounswe/bounswe2023group5/issues/130) |
+| Search For A Sample API| Research | [#129](https://github.com/bounswe/bounswe2023group5/issues/129) | 
+</ul>
+</details>
+
+<details><summary>Week 9</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Attending Weekly Team Meeting [#8](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%238-Notes-27.04.2023) | Discussion | - |
+</ul>
+</details>
+
+<details><summary>Week 10</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Attending Weekly Team Meeting [#9](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%239-Notes-04.05.2023) | Discussion | - |
+| Implementing a Post Endpoint | Feature | [#181](https://github.com/bounswe/bounswe2023group5/issues/181) | 
+| Implementing a Get Endpoint | Feature | [#180](https://github.com/bounswe/bounswe2023group5/issues/180) | 
+| Creating the Schema of MongoDb HearthstoneCards Collection | Feature | [#182](https://github.com/bounswe/bounswe2023group5/issues/182) |
+| Creating CardByName Frontend Page | Feature | [#276](https://github.com/bounswe/bounswe2023group5/issues/276) |
+| Writing Unit Tests For CardByName Endpoints | Test | [#278](https://github.com/bounswe/bounswe2023group5/issues/278) | 
+</ul>
+</details>
+
+<details><summary>Week 11</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Attending Weekly Team Meeting [#10](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%2310-Notes-11.05.2023)| Discussion | - |
+| Creating Individual Contribution Section for Milestone Report | Documentation | [#330](https://github.com/bounswe/bounswe2023group5/issues/330) |
+| Create A General Documentation Page for Practice App | Documentation | [#333](https://github.com/bounswe/bounswe2023group5/issues/333) |
+| Creating a Documentation Page for Card By Name API | Documentation | [#308](https://github.com/bounswe/bounswe2023group5/issues/308) |
+| Describe the Functionality of the Project Under Practice App Report | Documentation | [#362](https://github.com/bounswe/bounswe2023group5/issues/363) |
 </ul>
 </details>
   
