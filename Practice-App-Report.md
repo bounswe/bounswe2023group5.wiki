@@ -118,6 +118,8 @@ as the sorting criterion.
 
     * API_KEY_GAME_REVIEW
     
+    * HEARTHSTONE_API_SINGLE_CARD_KEY
+
     * X-RapidAPI-Key
 
 * Run "docker compose build", this builds the images of the project.
