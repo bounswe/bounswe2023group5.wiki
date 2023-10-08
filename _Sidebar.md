@@ -92,6 +92,7 @@
 
 ### 📚 Research
 * [Repository Research](https://github.com/bounswe/bounswe2023group5/wiki/Repository-Research) 
+* [Frontend Tech Research](https://github.com/bounswe/bounswe2023group5/wiki/Frontend-Tech-Research)
 ***
 
 ### 📑 Templates
