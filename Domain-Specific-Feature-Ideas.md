@@ -55,6 +55,7 @@ In posts, comments, etc., users can surround a word in [] to automatically link 
 - Group achievements may be scarce, like every group has achievements based on membership count, etc. (low prio)
 - Higher-level users may get extra emoji achievements, etc.
 - Posts could be tied to achievements.
+- Achievemnts tied to as many things as possible.
 
 ## Avatar System
 
