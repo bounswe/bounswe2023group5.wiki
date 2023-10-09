@@ -47,3 +47,19 @@ Spring Framework is an open-source framework created to address the complexity o
 ### Documentation
 - [Spring Framework Official Documentation](https://docs.spring.io/spring-framework/reference/)
 
+---
+
+## Express.js
+
+
+### Overview
+Express.js, or simply Express, is a minimal and flexible Node.js web application framework that provides a set of features for web and mobile applications.
+
+### Key Features
+- **Middleware:**: Enables modular and mountable software functions.
+- **Routing**: Provides methods to respond to HTTP requests with specific routes.
+- **API Development**: Simplified API creation and management.
+
+### Documentation
+- [Express.js Official Documentation](https://expressjs.com/)
+
