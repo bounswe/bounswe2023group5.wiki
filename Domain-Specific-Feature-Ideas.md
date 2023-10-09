@@ -52,7 +52,7 @@ In posts, comments, etc., users can surround a word in [] to automatically link 
 - Platform-specific achievements for creating large groups, etc.
 - Large groups may get to create their own achievements.
 - Users can have a level/experience system tied to achievements and posts/votes/reviews.
-- Group achievements may be scarce, like every group has achievements based on membership count, etc.
+- Group achievements may be scarce, like every group has achievements based on membership count, etc. (low prio)
 - Higher-level users may get extra emoji achievements, etc.
 - Posts could be tied to achievements.
 
