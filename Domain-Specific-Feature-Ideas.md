@@ -54,6 +54,7 @@ In posts, comments, etc., users can surround a word in [] to automatically link 
 - Users can have a level/experience system tied to achievements and posts/votes/reviews.
 - Group achievements may be scarce, like every group has achievements based on membership count, etc.
 - Higher-level users may get extra emoji achievements, etc.
+- Posts could be tied to achievements.
 
 ## Avatar System
 
