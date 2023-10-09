@@ -34,7 +34,7 @@
   - One Time
   - Freemium
   - Microtransactions
-  - Other (can be added by users)
+- Other (can be added by users)
 
 ### Group Fields
 - **Goal:**
