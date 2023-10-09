@@ -40,3 +40,40 @@ Retrofit is an HTTP client library for Android that simplifies network requests 
 
 ### Documentation
 - [Retrofit Official Documentation](https://github.com/square/retrofit)
+
+---
+
+## Android Studio
+
+### Overview
+Android Studio is the offical integrated development environment (IDE) for Android application development. It is based on IntelliJ IDEA, a Java IDE for software, and incorporates its code editing and developer tools.
+
+### Key Features
+- **Build System**: It has a flexible Gradle-based build system.
+- **Emulator**: It has a fast and feature-rich emulator.
+- **Unified Environment**: It has a unified environment where the coder can develop for all Android devices.
+- **Live Edit**: Composables can be updated in real time in emulators and physical devices.
+
+### Documentation
+- [Android Developers Documentation](https://developer.android.com/docs)
+
+---
+
+## Kotlin
+
+### Overview
+Kotlin is a cross-platform programming language that makes coding concise. It is Google's preferred language for Android app development.
+
+### Key Features
+- **Safer Code**: Kotlin helps the programmer to avoid NullPointerExceptions since nullability is included in its type system.
+- **Expressive and Concise**: Kotlin's language features allow the programmer to write less boilerplate code and project her designs to the program more efficiently.
+- **Structured Concurrency**: Kotlin coroutines facilitate asynchronous programming, making tasks like database updates and network calls simple and performant.
+
+### Documentation
+- [Kotlin Official Documentation](https://kotlinlang.org/docs/home.html)
+
+---
+
+## Resources
+1. https://www.techtarget.com/searchmobilecomputing/definition/Android-Studio
+2. https://developer.android.com/kotlin
