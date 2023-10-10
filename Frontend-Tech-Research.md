@@ -81,3 +81,18 @@ Clsx is a tiny utility for constructing className strings conditionally, out of 
 ### Documentation
 - [Clsx Documentation](https://www.npmjs.com/package/clsx)
 
+--
+## SASS "Syntactically Awesome Style Sheets"
+
+### Overview
+SAAS is a preprocessor scripting language that is used to generate CSS. It adds a layer of functionality and abstraction on top of regular CSS to make it more efficient and maintainable. SASS is often used in web development to streamline the process of writing and managing styles for websites and web applications.
+
+### Key Features
+- **Variables:** Allows you to define variables that can store values, such as colors, fonts, or numerical values. This makes it easy to reuse these values throughout your stylesheets, making them more maintainable.
+- **Nesting:** Allows you nest CSS selectors inside one another, which helps create more organized and readable code.
+- **Mixins:** Allows you to use mixins which are reusable blocks of styles that can be included in multiple selectors. They're similar to functions in programming and help reduce redundancy in your code.
+- **Inheritance:** Allows you share a set of CSS properties from one selector to another. This helps modularize your styles and keep them organized.
+
+### Documentation
+
+- [SASS Documentation](https://sass-lang.com/documentation/)
