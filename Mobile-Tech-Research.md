@@ -74,6 +74,21 @@ Kotlin is a cross-platform programming language that makes coding concise. It is
 
 ---
 
+## Java
+
+### Overview
+Java is an incredibly powerful and [well-established programming language](https://www.webiotic.com/create-a-mobile-app-with-javascript/) with an enormous community and a wealth of libraries and tools that can help anyone build a mobile app. It’s easy to learn, has cross-platform capabilities, and it’s secure, making it a language of choice for app development. Java is a versatile and widely-used programming language known for its platform independence. It has been a popular choice for Android app development before the widespread adoption of Kotlin.
+
+### Key Features
+- **Platform Independence** : Java programs can run on various platforms without modification, thanks to the Java Virtual Machine (JVM).
+- **Strongly Typed** : Java is a statically-typed language, which means variable types are explicitly declared, reducing runtime errors.
+- **Rich Ecosystem** : Java has a vast ecosystem of libraries and frameworks for various application domains.
+
+### Documentation
+[Java Official Documentation](https://docs.oracle.com/en/java/)
+
+
 ## Resources
 1. https://www.techtarget.com/searchmobilecomputing/definition/Android-Studio
 2. https://developer.android.com/kotlin
+3. https://www.webiotic.com/java-mobile-applications-development-what-you-need-to-know/#:~:text=Java%20is%20an%20incredibly%20powerful,of%20choice%20for%20app%20development.
