@@ -17,8 +17,10 @@
 * [Meeting #9 - 04.05.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%239-Notes-04.05.2023)
 * [Meeting #10 - 11.05.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%2310-Notes-11.05.2023)
 
+
 </details>
 
+<details close>
 <summary>Cmpe 451</summary>
 
 * [Meeting #1 - 08.10.2023](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%231-Notes-08.10.2023)
