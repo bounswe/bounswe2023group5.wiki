@@ -43,3 +43,41 @@ Tailwind CSS is a utility-first CSS framework that allows developers to build cu
 ### Documentation
 - [Tailwind CSS Official Documentation](https://tailwindcss.com/docs)
 
+---
+
+## Noty
+
+### Overview
+NOTY is a notification library that makes it easy to create alert - success - error - warning - information - confirmation messages as an alternative the standard alert dialog.
+
+### Key Features
+- The notifications can be positioned at the; top - topLeft - topCenter - topRight - center - centerLeft - centerRight - bottom - bottomLeft bottomCenter - bottomRight
+- There are lots of other options in the API to customise the text, animation, buttons and much more.
+- It also has various callbacks for the buttons, opening closing the notifications and queue control.
+
+### Documentation
+- [Noty Documentation](https://www.npmjs.com/package/noty)
+
+---
+
+## React-Use
+
+### Overview
+React-use package is a popular npm package for React applications that provides a collection of utility hooks that can be used to simplify common tasks when building React components. These hooks are designed to help developers write clean and reusable code.
+
+### Key Features
+- **useLocalStorage:** This hook allows you to easily store and retrieve data in the browser's local storage.
+- **useEffectOnce:** A variation of the useEffect hook that ensures the provided effect function is only executed once during the component's lifecycle.
+- **useKeyPress:** Allows you to listen for key presses and trigger a function when a specific key is pressed.
+
+### Documentation
+- [React Use Documentation](https://github.com/streamich/react-use)
+
+## Clsx
+
+### Overview
+Clsx is a tiny utility for constructing className strings conditionally, out of an object with keys being the class strings, and values being booleans.
+
+### Documentation
+- [Clsx Documentation](https://www.npmjs.com/package/clsx)
+
