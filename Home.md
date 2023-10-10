@@ -51,6 +51,9 @@
 ## 🔎 Research
 
 - [Repository Research](https://github.com/bounswe/bounswe2023group5/wiki/Repository-Research)
+- [Frontend Tech Research](https://github.com/bounswe/bounswe2023group5/wiki/Frontend-Tech-Research)
+- [Mobile Tech Research](https://github.com/bounswe/bounswe2023group5/wiki/Mobile-Tech-Research)
+- [Backend Tech Research](https://github.com/bounswe/bounswe2023group5/wiki/Backend-Tech-Research)
 
 <br>
 
