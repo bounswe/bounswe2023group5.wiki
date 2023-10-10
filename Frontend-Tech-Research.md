@@ -96,3 +96,19 @@ SAAS is a preprocessor scripting language that is used to generate CSS. It adds 
 ### Documentation
 
 - [SASS Documentation](https://sass-lang.com/documentation/)
+
+--
+## LESS
+
+### Overview
+Less is a dynamic CSS preprocessor that simplifies and extends the capabilities of regular CSS similar to SASS. 
+
+### Key Features
+- **Variables** 
+- **Nesting** 
+- **Parent Selector**
+- **Multiple Selectors**
+- **Importing**
+
+### Documentation
+Both documentation and detailed explanation of the key features can be accessed from [here](https://lesscss.org/#).
