@@ -11,8 +11,7 @@ Discord
 🎤 **Moderator:** Alperen Bırçak
 
 ✏️ **Note Taker:** Ali Başaran
-
-✋  **Attendees:**   
+ 
 ✋  **Attendees:**   
 - [x] Ali Başaran
 - [x] Alperen Bırçak
