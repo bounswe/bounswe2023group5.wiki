@@ -43,8 +43,14 @@
 ***
 
 ### 📬 Deliverables
+<details close>
+<summary>Cmpe 352</summary>
+
 * [Milestone 1 report](https://github.com/bounswe/bounswe2023group5/wiki/Milestone-1-Report) 
 * [Practice App report](https://github.com/bounswe/bounswe2023group5/wiki/Practice-App-Report)
+
+</details>
+
 ***
 
 ### 🎇 General Contributions
@@ -119,7 +125,7 @@
 ***
 
 ### API Documentation
-* [General Documentation for APIs](https://github.com/bounswe/bounswe2023group5/wiki/General-API-Documentation)
+* [General Documentation for Practice App APIs](https://github.com/bounswe/bounswe2023group5/wiki/General-API-Documentation)
 <details close>
 <summary>API Documentation for Practice App </summary>
 
