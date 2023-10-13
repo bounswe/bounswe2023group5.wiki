@@ -122,9 +122,6 @@
 
 ### 📱 Practice App
 * [Practice App Frontend Documentation](https://github.com/bounswe/bounswe2023group5/wiki/Practice-App-Frontend-Documentation)
-***
-
-### API Documentation
 * [General Documentation for Practice App APIs](https://github.com/bounswe/bounswe2023group5/wiki/General-API-Documentation)
 <details close>
 <summary>API Documentation for Practice App </summary>
@@ -141,6 +138,8 @@
 * [Achievement By Game Id](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Achievement-By-Game-Id)
 * [Rock Paper Scissors](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation-for-Practice-App-Rock-Paper-Scissors)
 * [Game By Deal](https://github.com/bounswe/bounswe2023group5/wiki/Game-by-Deal)
+***
 </details>
+
 
 
