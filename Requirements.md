@@ -65,7 +65,7 @@
 </details>
 <details><summary><b>1.1.1.4 Forgot Password</b></summary>
     <ul>
-       <li> 1.1.1.4.1 Users shall enter their emails to get a password reset link via email. After clicking on the reset link, on the opened page, users shall enter their new passwords. 
+       <li> 1.1.1.4.1 Users shall enter their emails to get a code to reset password. Providing this code, users shall be able to change their passwords. 
  </li>
     </ul>
 </details>
@@ -83,8 +83,7 @@
        <li> 1.1.2.3 Users should be able to list the games they played. They should be able to add and delete games from that list</li>
        <li> 1.1.2.4 Users should be able to put a link of their game store accounts </li>
        <li> 1.1.2.5 Users should be able to see their last activities</li>
-       <li> 1.1.2.6 Users should be able to make their profile private or public </li>
-       <li> 1.1.2.7 Users should be able to see list their achievements </li>
+       <li> 1.1.2.6 Users should be able to see list their achievements </li>
     </ul>
   </details>
 
@@ -99,8 +98,6 @@
        <li> 1.1.3.1.5 Users shall be able to choose a game to be associated with the group</li>
        <li> 1.1.3.1.6 Users shall choose the membership policy of the group (private, public)
  </li>
-       <li> 1.1.3.1.7 Users shall be able to choose a member quota for the group
- </li>
 </ul>
 </details>
 <details><summary><b>1.1.3.2 Group Finding</b></summary>
@@ -113,46 +110,35 @@
        <li> 1.1.3.2.4 Users shall be able to filter groups by game
  </li>
        <li> 1.1.3.2.5 Users shall be able to filter groups by membership policy
-
  </li>
-       <li> 1.1.3.2.6 Users shall be able to sort groups by popularity
-
- </li>
-       <li> 1.1.3.2.7 Users shall be able to sort groups by creation date </li>
-       <li> 1.1.3.2.8 Users shall be able to sort groups by relevance</li>
 </ul>
 </details>
 <details><summary><b>1.1.3.3 Group Membership</b></summary>
     <ul>
-       <li> 1.1.3.3.1 Users shall be able to enter a public group if there is no quota restriction
+       <li> 1.1.3.3.1 Users shall be able to enter a public group
 
  </li>
        <li> 1.1.3.3.2 Users shall be able to apply to the groups that requires an application process
 
  </li>
-       <li> 1.1.3.3.3 Users shall be able to provide additional information with their application
-
+       <li> 1.1.3.3.3 Users shall be able to leave groups whenever they want
  </li>
-       <li> 1.1.3.3.4 Users shall be able to leave groups whenever they want
- </li>
-       <li> 1.1.3.3.5 Users shall get a notification when they are banned from a group</li>
+       <li> 1.1.3.3.4 Users shall get a notification when they are banned from a group</li>
        <li> 1.1.3.3.5 Users shall get a notification when their application to a private group has been accepted</li>
 </ul>
 </details>
 <details><summary><b>1.1.3.4 Group Moderation</b></summary>
     <ul>
        <li> 1.1.3.4.1 Users shall be granted a moderator role after creating a group</li>
-       <li> 1.1.3.4.2 Moderators shall be able to give moderator role to other members</li>
-       <li> 1.1.3.4.3 Moderators shall be able to give up their moderator role </li>
-       <li> 1.1.3.4.4 Moderators of the private groups shall review applications 
+       <li> 1.1.3.4.2 Moderators of the private groups shall review applications 
 </li>
-       <li> 1.1.3.4.5 Moderators of the private groups shall be able to accept applications 
+       <li> 1.1.3.4.3 Moderators of the private groups shall be able to accept applications 
 </li>
-       <li> 1.1.3.4.6 Moderators of the private groups shall be able to reject applications 
+       <li> 1.1.3.4.4 Moderators of the private groups shall be able to reject applications 
 </li>
-       <li> 1.1.3.4.7 Moderators shall be able to ban users</li>
-       <li> 1.1.3.4.8 Moderators shall be able to view reports created by group members</li>
-       <li> 1.1.3.4.9 Moderators shall get a notification when there is a new application to the private group</li>
+       <li> 1.1.3.4.5 Moderators shall be able to ban users</li>
+       <li> 1.1.3.4.6 Moderators shall be able to view reports created by group members</li>
+       <li> 1.1.3.4.7 Moderators shall get a notification when there is a new application to the private group</li>
  </ul>
 </details>
  </ul>
