@@ -6,13 +6,9 @@
        <li> <b> Comment: Responses given by registered users to a post.</li>
        <li> <b> Comment Owner: User that composed the relevant comment(s) </li>
        <li> <b> Downvote: A type of user feedback that indicates disapproval or dissatisfaction with a particular post or comment.</li>
-       <li> <b> Event: A planned public or social occasion that may occur online or physical (offline)</li>
-       <li> <b> Event Organizer: The person or company that created an event page.</li>
        <li> <b> Forum Entry: A page where user posts some content and other users rate and comment on it.</li>
        <li> <b> Forum Page: The page where all forum entries for related game resides.</li>
        <li> <b> Forum: A section of the platform where users can create and participate in discussions about various topics related to gaming.</li>
-       <li> <b> Game Developer: The person or company that developed at least one game which is registered on the platform</li>
-       <li> <b> GeoTagging: the process of adding geographical identification to various media such as videos, photos or websites </li>
        <li> <b> Group member: A participant in the group.</li>
        <li> <b> Group moderator: A group member with extra powers that concern group membership and moderation.</li>
        <li> <b> Group tag: A predefined identifier used to categorize groups.</li>
@@ -23,15 +19,13 @@
        <li> <b> Post: A unit of content that allows users to share their knowledge, opinions, and experiences related to gaming, and to engage with other like-minded individuals in a discussion about their favorite games.</li>
        <li> <b> Post Owner: User that created the relevant post(s) </li>
        <li> <b> Private group: A group which can limit people who can join by an application process.</li>
-       <li> <b> Promoter: Creator of the promoted forum page</li>
-       <li> <b> Promoting: Giving a forum entry more priority</li>
+       <li> <b> Promoting: Giving a forum entry/game more priority</li>
        <li> <b> Public group: A group which anyone who’d like to join can join</li>
        <li> <b> Report: Activity that is constituted by a user that wants to acknowledge admins that a post or comment does not follow application and/or community standards and violates predetermined rules about moral aspects </li>
        <li> <b> System: The video game review platform.</li>
-       <li> <b> Tag: A descriptive keyword or phrase that is added to a post by the user who created it. It is meant to help categorize and organize the post, and make it easier for other users to find it when searching for content related to specific games, genres, or topics.</li>
+       <li> <b> Tag: A data structure that keeps a descriptive keyword or phrase which is added to a post/group/game by the creator of it. It is meant to help categorize and organize the post/group/game, and make it easier for other users to find it when searching for content related to specific games, genres, or topics.</li>
        <li> <b> Upvote: A type of user feedback that indicates approval or support for a particular post or comment.</li>
        <li> <b> User: A user who has signed up to the system.</li>
-       <li> <b> Visitor: A person who has entered the system either as a guest or as an user and is using the system services.</li>
     </ul>
 </div>
 
@@ -84,6 +78,7 @@
        <li> 1.1.2.4 Users should be able to put a link of their game store accounts </li>
        <li> 1.1.2.5 Users should be able to see their last activities</li>
        <li> 1.1.2.6 Users should be able to see list their achievements </li>
+       <li> 1.1.2.7 Users should be able to gain achievements according to their activities (posts/groups/comments) </li>
     </ul>
   </details>
 
@@ -155,7 +150,10 @@
         <li> 1.1.4.1.6 Users shall be able to update their posts</li>
         <li> 1.1.4.1.7 Users shall be able to delete their posts</li>
         <li> 1.1.4.1.8 Users shall be able to vote on posts</li>
-        <li> 1.1.4.1.9 Users shall be able to embed images or videos to their posts</li>
+        <li> 1.1.4.1.9 Users shall be able to embed images to their posts</li>
+        <li> 1.1.4.1.10 Users shall be able to choose an avatar to represent themselves if related game forum supports avatar feature while posting </li>
+        <li> 1.1.4.1.11 Users shall be able to link an achievement to their forum posts </li>
+        <li> 1.1.4.1.12 Users shall be able to see downvote and upvote of the posts </li>
      </ul>
 </details>
 <details><summary> <b>1.1.4.2 Forum Commenting</b> </summary>
@@ -164,20 +162,17 @@
         <li> 1.1.4.2.2 Users shall be able to update their comments</li>
         <li> 1.1.4.2.3 Users shall be able to delete their comments</li>
         <li> 1.1.4.2.4 Users shall be able to vote on comments</li>
-        <li> 1.1.4.2.5 Users shall be able to embed images or videos to their comments</li>
+        <li> 1.1.4.2.5 Users shall be able to embed images to their comments</li>
         <li> 1.1.4.2.6 Users shall be able to reply to comments made by others on a post</li>
 </ul>
 </details>
 <details><summary> <b>1.1.4.3 Forum Search</b> </summary>
      <ul>
         <li> 1.1.4.3.1 Users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
-        <li> 1.1.4.3.2 Guest users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
-        <li> 1.1.4.3.3 Users shall be able to sort the posts within the forum by their popularity/creation date</li>
-        <li> 1.1.4.3.4 Guest users shall be able to sort the posts within the forum by their popularity/creation date</li>
-        <li> 1.1.4.3.5 Users shall be able to filter posts based on their creation date</li>
-        <li> 1.1.4.3.6 Guest users shall be able to filter posts based on their creation date</li>
-        <li> 1.1.4.3.7 Users shall be able to filter posts based on their category and tags</li>
-        <li> 1.1.4.3.8 Guest users shall be able to filter posts based on their category and tags</li>
+        <li> 1.1.4.3.2 Users shall be able to sort the posts within the forum by their popularity/creation date</li>
+        <li> 1.1.4.3.3 Users shall be able to filter posts based on their creation date</li>
+        <li> 1.1.4.3.4 Users shall be able to filter posts based on their category and tags</li>
+        <li> 1.1.4.3.5 Users shall be able to filter posts based on their achievement</li>
 </ul>
 </details>
 <details><summary> <b>1.1.4.4 Forum Reporting</b> </summary>
@@ -190,8 +185,7 @@
      <ul>
         <li> 1.1.4.5.1 Users shall be able to subscribe to a game forum</li>
         <li> 1.1.4.5.2 Users shall be able to see their notifications in their inbox</li>
-        <li> 1.1.4.5.3 Users shall receive a notification when a new post is posted in a subscribed forum</li>
-        <li> 1.1.4.5.4 Users shall receive a notification when there is a new reply in their posts/comments</li>
+        <li> 1.1.4.5.3 Users shall receive a notification when there is a new reply in their posts/comments</li>
 </ul>
 </details>
 <details><summary> <b>1.1.4.6 Forum Moderation</b> </summary>
@@ -200,89 +194,37 @@
         <li> 1.1.4.6.2 Forum moderators shall be able to delete comments</li>
         <li> 1.1.4.6.3 Forum moderators shall be able to ban registered users</li>
         <li> 1.1.4.6.4 Forum moderators shall be able to review reported registered users</li>
-        <li> 1.1.4.6.5 Forum moderators shall be able to flag inappropriate content</li>
-        <li> 1.1.4.6.6 Forum moderators shall be able to lock posts to prevent further comments</li>
       </ul>
   </details>
 </blockquote>
  </details>
 
-
-<details><summary> <b>1.1.5 Event</b></summary><blockquote>
-  <details><summary> <b>1.1.5.1 Event Creation & Details </b> </summary>
-    <ul>
-       <li> 1.1.5.1.1 Users shall be able to create online/physical events </li>
-       <li> 1.1.5.1.2 Users shall add a title and description for their events </li>
-       <li> 1.1.5.1.3 Users shall be able to add images to their events </li>
-       <li> 1.1.5.1.4 Users shall be able to add tags to their events </li>
-       <li> 1.1.5.1.5 Users shall add a participation link and a time  for their online events </li>
-       <li> 1.1.5.1.6 Users shall add location details of the event via "geotagging" and time details for their physical events </li>
-    </ul>
-</details>
-  <details><summary> <b>1.1.5.2 User Interactions </b> </summary>
-    <ul>
-       <li> 1.1.5.2.1 Users shall be able to edit their event details </li>
-       <li> 1.1.5.2.2 Users shall be able to delete their event </li>
-       <li> 1.1.5.2.3 Users shall be able to join online/physical events </li>
-       <li> 1.1.5.2.4 User shall be able see the information about the events </li>
-       <li> 1.1.5.2.5 Users shall be able to follow events </li>
-       <li> 1.1.5.2.6 Users shall be able to unfollow events </li>
-       <li> 1.1.5.2.7 Users shall be able to upvote/downvote the events </li>
-       <li> 1.1.5.2.8 Users shall be able to sort the events with respect to some/any criteria </li>
-       <li> 1.1.5.2.9 Users should be able to follow/unfollow events with specific tags. </li>
-       <li> 1.1.5.2.10 Users shall be able to comment about events </li>
-       <li> 1.1.5.2.11 Users shall be able to comment on another comment </li>
-       <li> 1.1.5.2.12 Users should be able to add images  to their comments </li>
-       <li> 1.1.5.2.13 Users shall be able to edit their comments </li>
-       <li> 1.1.5.2.14 Users shall be able to delete their comments </li>
-       <li> 1.1.5.2.15 Users shall be able to upvote/downvote other comments </li>
-    </ul>
-</details>
-  <details><summary> <b>1.1.5.3 Reports </b> </summary>
-    <ul>
-       <li> 1.1.5.3.1 Users shall be able to report an event post</li>
-       <li> 1.1.5.3.2 Users shall be able to report a comment made in an event post</li>
-    </ul>
-</details>
-  <details><summary> <b>1.1.5.4 Notifications </b> </summary>
-    <ul>
-       <li> 1.1.5.4.1 Users shall receive notification about the event he/she follows (notification inbox) </li>
-       <li> 1.1.5.4.2 Users shall receive notification when his/her comments get replied by another user (notification inbox) </li>
-    </ul>
-</details>
-</blockquote></details>
-
-
-<details><summary> <b>1.1.6 Game Review</b> </summary><blockquote>
-    <details><summary> <b>1.1.6.1 Reviews</b> </summary><blockquote>
+<details><summary> <b>1.1.5 Game Review</b> </summary><blockquote>
+    <details><summary> <b>1.1.5.1 Reviews</b> </summary><blockquote>
         <ul>
-           <li> 1.1.6.1.1 Users shall be able to review the games</li>
-           <li> 1.1.6.1.2 Users shall give rating to the games while writing a review</li>
-           <li> 1.1.6.1.3 Users shall be able to delete their own reviews</li>
-           <li> 1.1.6.1.4 Users should be able to edit their own reviews</li>
-           <li> 1.1.6.1.5 Users shall be able to upvote or downvote the reviews</li>
-           <li> 1.1.6.1.6 Users shall be able to add tags to their reviews</li>
-           <li> 1.1.6.1.7 Users shall be able to remove tags from their reviews</li>
-           <li> 1.1.6.1.8 Users shall be able to annotate users in their reviews </li>
+           <li> 1.1.5.1.1 Users shall be able to review the games</li>
+           <li> 1.1.5.1.2 Users shall give rating to the games while writing a review</li>
+           <li> 1.1.5.1.3 Users shall be able to delete their own reviews</li>
+           <li> 1.1.5.1.4 Users should be able to edit their own reviews</li>
+           <li> 1.1.5.1.5 Users shall be able to upvote or downvote the reviews</li>
+           <li> 1.1.5.1.6 Users shall be able to annotate users in their reviews </li>
         </ul>
     </blockquote></details>
-    <details><summary> <b>1.1.6.2 Search</b> </summary><blockquote>
+    <details><summary> <b>1.1.5.2 Search</b> </summary><blockquote>
         <ul>
-           <li> 1.1.6.2.1 Users shall be able to search reviews by user that wrote the review</li>
-           <li> 1.1.6.2.2 Users shall be able to search reviews by the content</li>
+           <li> 1.1.5.2.1 Users shall be able to search reviews by user that wrote the review</li>
+           <li> 1.1.5.2.2 Users shall be able to search reviews by the content</li>
         </ul>
     </blockquote></details>
-    <details><summary> <b>1.1.6.3 Filter</b> </summary><blockquote>
+    <details><summary> <b>1.1.5.3 Filter</b> </summary><blockquote>
         <ul>
-           <li> 1.1.6.3.1 Users shall be able to filter reviews by their tags</li>
-           <li> 1.1.6.3.2 Users should be able to filter reviews by date</li>
-           <li> 1.1.6.3.3 Users should be able to filter reviews by upvote ratio</li>
+           <li> 1.1.5.3.1 Users should be able to filter reviews by upvote ratio</li>
         </ul>
     </blockquote></details>
-    <details><summary> <b>1.1.6.4 Sort</b> </summary><blockquote>
+    <details><summary> <b>1.1.5.4 Sort</b> </summary><blockquote>
         <ul>
-           <li> 1.1.6.4.1 Users should be able to sort reviews by date</li>
-           <li> 1.1.6.4.2 Users should be able to sort reviews by upvote ratio</li>
+           <li> 1.1.5.4.1 Users should be able to sort reviews by date</li>
+           <li> 1.1.5.4.2 Users should be able to sort reviews by upvote ratio</li>
         </ul>
     </blockquote></details>
            
@@ -292,23 +234,21 @@
 <details><summary><b>1.1.7 Promotion</b></summary><blockquote>
     <details><summary><b>1.1.7.1 Forum Promotion</b></summary>
         <ul>
-            <li> 1.1.7.1.1 Users should be able to request from admins for their forum entries to be promoted</li>
+            <li> 1.1.7.1.1 Admins shall be able to promote forum entry</li>
             <li> 1.1.7.1.2 Users should be able to comment on promoted forum entries and reply to the comments</li>
             <li> 1.1.7.1.3 Users should be able to upvote / downvote promoted forum entries</li>
             <li> 1.1.7.1.4 Users should be able to see if a forum entry is promoted or not</li>
+            <li> 1.1.7.1.5 Users shall be able to see promoted forum entries with higher priority on their homepages regardless of their rating / popularity </li>
+            <li> 1.1.7.1.6 Users shall be able to see promoted games with higher priority on their homepages regardless of their rating / popularity </li>
+            <li> 1.1.7.1.7 Users shall be able to see promoted forum entries pinned to top of the related forum page </li>
+
+            <li> 1.1.7.1.8 Users shall be able to see promoted games pinned to top of the games page </li>
         </ul>
     </details>
     <details><summary><b>1.1.7.2 Game Promotion</b></summary>
         <ul>
-            <li> 1.1.7.2.1 Game developers shall be able to request from admins for their game pages to be promoted</li>
-            <li> 1.1.7.2.2 Users should be able to see if a game is promoted or not</li>
+            <li> 1.1.7.2.1 Users should be able to see if a game is promoted or not</li>
         </ul>    
-    </details>
-    <details><summary><b>1.1.7.3 Event Promotion</b></summary>
-        <ul>
-            <li> 1.1.7.3.1 Event organizors shall be able to request from admins for their event pages to be promoted  </li>
-            <li> 1.1.7.3.2 Users should be able to see if an event is promoted or not</li>
-        </ul>
     </details>
 </blockquote></details>
 
@@ -316,9 +256,9 @@
         <ul>
             <li> 1.1.8.1 Users shall be able to filter games by their tags</li>
             <li> 1.1.8.2 Users shall be able to search games by their name</li>
-            <li> 1.1.8.3 Users shall request to create a game</li>
-            <li> 1.1.8.4 Users shall be able to report games</li>
-            <li> 1.1.8.5 Users should be able edit the games that they created</li>
+            <li> 1.1.8.3 Users shall be able to report games</li>
+            <li> 1.1.8.4 Users shall be able to achieve game specific info about the game (player type/genre/production..) </li>
+            <li> 1.1.8.5 Users shall be able to see related achievements about the game </li>
         </ul>
 </blockquote></details>
 
@@ -326,41 +266,22 @@
 <details><summary> <b>1.1.9 Admins</b> </summary><blockquote>
     <details><summary> <b>1.1.9.1 Forum</b></summary>
         <ul>
-            <li> 1.1.9.1.1 Admins shall add forum moderators to a forum</li>
-            <li> 1.1.9.1.2 Admins shall have all the authorities forum moderators have</li>
+            <li> 1.1.9.1.1 Admins shall be responsible of the moderation of forums</li>
         </ul>
     </details>
-    <details><summary> <b>1.1.9.2 Event</b></summary>
+    <details><summary> <b>1.1.9.2 Game Review</b></summary>
         <ul>
-            <li> 1.1.9.2.1 Admins shall notify post owners if their event is deleted due to reports and/or rule violations </li>
-            <li> 1.1.9.2.2 Admins shall notify comment owners if their comment is deleted due to reports and/or rule violations </li>
-            <li> 1.1.9.2.3 Admins shall get a notification after an event is reported </li>
-            <li> 1.1.9.2.4 Admins shall get a notification after a comment is reported </li>
-            <li> 1.1.9.2.5 Admins shall be able to delete any event (if required) </li>
-            <li> 1.1.9.2.6 Admins shall be able to delete any comment (if required) </li>
+            <li> 1.1.9.2.1 Admins shall be able to access reports about the reviews</li>
+            <li> 1.1.9.2.2 Admins shall be able to delete all reviews</li>
         </ul>
     </details>
-    <details><summary> <b>1.1.9.3 Game Review</b></summary>
+    <details><summary> <b>1.1.9.3 Games</b></summary>
         <ul>
-            <li> 1.1.9.3.1 Admins shall be able to access reports about the reviews</li>
-            <li> 1.1.9.3.2 Admins shall be able to delete all reviews</li>
-            <li> 1.1.9.3.3 Admins shall be able to change the tags of the reviews</li>
-        </ul>
-    </details>
-    <details><summary> <b>1.1.9.4 Games</b></summary>
-        <ul>
-            <li> 1.1.9.4.1 Admins shall be able to add games</li>
-            <li> 1.1.9.4.2 Admins shall be able to remove games</li>
-            <li> 1.1.9.4.3 Admins shall be able to add tags to a game</li>
-            <li> 1.1.9.4.4 Admins shall be able to access reports about the games</li>
-            <li> 1.1.9.4.5 Admins shall access the requests to create a game</li>
-            <li> 1.1.9.4.6 Admins should be able edit all the games</li>
-        </ul>
-    </details>
-    <details><summary> <b>1.1.9.5 Promotion</b></summary>
-        <ul>
-            <li> 1.1.9.5.1 Admins shall be able to see promotion requests</li>
-            <li> 1.1.9.5.2 Admins shall be able to accept or decline promotion requests</li>
+            <li> 1.1.9.3.1 Admins shall be able to add games</li>
+            <li> 1.1.9.3.2 Admins shall be able to remove games</li>
+            <li> 1.1.9.3.3 Admins shall be able to add tags to a game</li>
+            <li> 1.1.9.3.4 Admins shall be able to access reports about the games</li>
+            <li> 1.1.9.3.5 Admins should be able edit all the games</li>
         </ul>
     </details>
     
@@ -380,66 +301,20 @@
     </ul>
 </details>
 
-<details><summary><b>1.2.2 Forum</b></summary>
+<details><summary><b>1.2.2 Group</b></summary>
     <ul>
-       <li> 1.2.2.1 System shall provide a unique forum for each game </li>
-       <li> 1.2.2.2 System shall delete the post and its comments if a registered user deletes his/her post </li>
-       <li> 1.2.2.3 System shall ensure that when a thread is deleted, the comments made on that thread are still visible by users </li>
-       <li> 1.2.2.4 System shall include moderation tools to allow moderators to manage user-generated content</li>
-       <li> 1.2.2.5 System should include a reputation system that allows users to earn points or badges based on their contributions to the                    community </li>
-       <li> 1.2.2.6 System shall show the number of upvotes given to a post or a comment in that post or comment</li>
-       <li> 1.2.2.7 System should show the number of downvotes given to a post or a comment in that post or comment</li>
-    </ul>
-</details>
-    
-    
-<details><summary><b>1.2.3 Event</b></summary>
-    <ul>
-       <li> 1.2.3.1 System shall show the number of upvotes and downvotes given to a event </li>
-       <li> 1.2.3.2 System shall show the number of comments that has made to a event </li>
-       <li> 1.2.3.3 System shall show the number of upvotes and downvotes given to a comment </li>
-       <li> 1.2.3.4 System shall sort comments according to their upvote/downvote ratio </li>
-       <li> 1.2.3.5 System shall delete all the comments if the corresponding event is deleted </li>
+       <li> 1.2.2.1 System shall keep track of users’ interactions with groups to gather data for the recommendation </li>
+       <li> 1.2.2.2 System shall be able to recommend groups based on users interests </li>
+       <li> 1.2.2.4 System shall make sure that there is no group without a moderator </li>
     </ul>
 </details>
 
-<details><summary><b>1.2.4 Group</b></summary>
+<details><summary><b>1.2.3 Recommendations</b></summary>
     <ul>
-       <li> 1.2.4.1 System shall keep track of users’ interactions with groups to gather data for the recommendation </li>
-       <li> 1.2.4.2 System shall be able to recommend groups based on users interests </li>
-       <li> 1.2.4.3 System shall be able to sort groups by their relevance to an user </li>
-       <li> 1.2.4.4 System shall make sure that there is no group without a moderator </li>
-    </ul>
-</details>
-
-<details><summary><b>1.2.5 Promotion</b></summary>
-    <ul>
-       <li> 1.2.5.1 System shall ensure that promoted forum entries and events will have higher priority in users' homepages regardless of their rating / popularity </li>
-       <li> 1.2.5.2 System shall ensure that promoted forum entries will be pinned to top of the related forum page </li>
-       <li> 1.2.5.3 System shall ensure that promoted events will be pinned to top of the events page </li> 
-       <li> 1.2.5.4 System shall ensure that promoted games will be pinned to top of the games page </li> 
-       <li> 1.2.5.5 System shall ensure that after a predefined time, the priority effect will be expired </li>
-       <li> 1.2.5.6 System shall send a notification to the user that requested promotion stating whether their request is accepted or not </li>
-    </ul>
-</details>
-
-<details><summary><b>1.2.6 Recommendations</b></summary>
-    <ul>
-       <li> 1.2.6.1 System shall track users' activities for recommendation </li>
-       <li> 1.2.6.2 System shall recommend an event to the user if there exist a match between categories/topics that user is interested in and tags that event have </li>
-       <li> 1.2.6.3 System shall recommend an forum to the user if there exist a match between categories/topics that user is interested in and tags that forum have</li>
-       <li> 1.2.6.4 System shall recommend an group to the user if there exist a match between categories/topics that user is interested in and tags that group have</li>
-    </ul>
-</details>
-<details><summary><b>1.2.7 Review </b></summary>
-    <ul>
-       <li> 1.2.7.1 System shall show a summary about a game </li>
-       <li> 1.2.7.2 System shall show the number of upvotes and downvotes given to a game </li>
-       <li> 1.2.7.3 System shall delete all the reviews if the corresponding game is deleted. </li>
-       <li> 1.2.7.4 System shall show the number of reviews that has made to a game. </li>
-       <li> 1.2.7.5 System should direct the user to the owner of the review when the user click on the username of the reviewer </li>
-       <li> 1.2.7.6 System should send a notification to the user when s/he is tagged </li>
-       <li> 1.2.7.7 System shall not allow guest users to create any reviews </li>
+       <li> 1.2.3.1 System shall track users' activities for recommendation </li>
+       <li> 1.2.3.2 System shall recommend an forum to the user if there exist a match between categories/topics that user is interested in and tags that forum have</li>
+       <li> 1.2.3.3 System shall recommend an group to the user if there exist a match between categories/topics that user is interested in and tags that group have</li>
+       <li> 1.2.3.4 System shall recommend a game to the user if there exist a match between categories/topics that user is interested in and tags that game have</li>
     </ul>
 </details>
 </blockquote></details>
@@ -460,8 +335,6 @@
        <li> 2.2.2 Platform shall generate a <a href="https://jwt.io/">JWT</a> token for every user   </li>
        <li> 2.2.3 Api endpoints shall check <a href="https://jwt.io/">JWT</a> token to authenticate valid users requests     </li> 
        <li> 2.2.4 Platform shall prevent well known attacks like <a href="https://en.wikipedia.org/wiki/Cross-site_scripting">Cross-site scripting</a> or <a href="https://en.wikipedia.org/wiki/SQL_injection">Sql injection</a>      </li> 
-       <li> 2.2.5 Platform shall have a SSL certificate </li>
-       <li> 2.2.6 Platform shall support HTTPS protocol </li>
     </ul>
 </blockquote></details>
 
@@ -492,6 +365,5 @@
 <details><summary><h3>2.6 Standards</h3></summary><blockquote>
     <ul>
       <li> 2.6.1 Annotations shall comply with the <a href="https://www.w3.org/TR/annotation-model/"> W3C Web Annotation Data Model </a> and follow <a href="https://www.w3.org/standards/"> W3C standards </a> </li>
-      <li> 2.6.2 Implementation of geolocation shall be compliant with the guidelines of <a href="https://www.w3.org/wiki/GeoInfo"> W3C GeoInfo  </a></li>
     </ul>
 </blockquote></details>
