@@ -59,7 +59,7 @@
 </details>
 <details><summary><b>1.1.1.5 Forgot Password</b></summary>
     <ul>
-       <li> 1.1.1.4.1 Users shall enter their emails to get a code to reset password. Providing this code, users shall be able to change their passwords. 
+       <li> 1.1.1.5.1 Users shall enter their emails to get a code to reset password. Providing this code, users shall be able to change their passwords. 
  </li>
     </ul>
 </details>
