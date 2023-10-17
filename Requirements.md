@@ -57,13 +57,13 @@
  </li>
     </ul>
 </details>
-<details><summary><b>1.1.1.4 Forgot Password</b></summary>
+<details><summary><b>1.1.1.5 Forgot Password</b></summary>
     <ul>
        <li> 1.1.1.4.1 Users shall enter their emails to get a code to reset password. Providing this code, users shall be able to change their passwords. 
  </li>
     </ul>
 </details>
-<details><summary><b>1.1.1.5 Delete Account</b></summary>
+<details><summary><b>1.1.1.6 Delete Account</b></summary>
     <ul>
        <li> 1.1.1.5.1 Users should be able to delete their accounts
  </li>
