@@ -1,6 +1,7 @@
 ### [🏠Home](https://github.com/bounswe/bounswe2023group5/wiki) 
 ***
 ### [📜 Conventions](https://github.com/bounswe/bounswe2023group5/wiki/Conventions)
+***
 ### 💻 Meeting Notes 
 <details close>
 <summary>Cmpe 352</summary>
