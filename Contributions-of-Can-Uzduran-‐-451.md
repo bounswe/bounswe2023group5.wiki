@@ -3,18 +3,21 @@ Name: [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Can-Uzdura
 <br>
 Group: 5
 ### Responsibilities
-<p>As a member of the project team, I have contributed to various tasks related to the design and documentation of the project. My specific responsibilities include:
+<p>As a member of the project team, I have contributed to various tasks related to the backend design, implementation and database setup of the project. My specific responsibilities include:
    <ul>
-       <li>Creating requirements</bold>: I was responsible for creating the requirements related to events, including both the user and system parts. I've also take part on creating the non-functional requirements that ensure the project's performance, scalability, and security.</li>
+       <li>Creating the basis for the backend</bold>: I was responsible for creating the boilerplate for backend project. I've created a base Spring project and discuss with my teammates on the file structure of the boilerplate </li>
 
-<li>Designing diagrams: I was responsible for creating the use case, class, and sequence diagrams for the event and reporting features. In addition, I've taken some parts on designing the class diagram for tags.</li>
+<li>Updating / Redesigning Class Diagrams: Since classes are directly related to entities being used and interacted throughout backend operations, I've taken part in refactoring of class diagrams with my teammates</li>
 
-<li>Creating Meeting Note template: I was responsible for creating the meeting note template that helps the team to standardize the content and appearance of weekly meeting notes.</li>
+<li>Setting up and configuring database: I was responsible for creating the database of the backend project</li>
 
-<li>Creating the README page: I was responsible for designing the initial descriptive README page of our repository, which allows for rapid access to team members' personal information page. Additionally, one can view the project description and team members easily through our README page.</li>
+<li>Creating the README page: I was responsible for creting a document where both users and my teammates understand what's going on in every layer in backend project. I also think that this documentation process also helped to organize among ourselves</li>
+
+<li>Implementing various endpoints: I've also taken part in implementation processes of few endpoints such as register and delete user and related endpoints for "tag" functionality</li>
+
 </ul>
 
-To sum up, I have contributed equally to the team's efforts, working on various design and documentation tasks to ensure the project's success and organization of the team.</p>
+To sum up, I have contributed equally to the team's efforts, working on various implementation and documentation tasks to ensure the backend project's success and organization of the team.</p>
 
 <details><summary>Week 1</summary>
 <ul>
@@ -65,7 +68,4 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 ### Management Related Significant Issues:
 
-Mainly, I have three issues related to management and organization of the repository
-* [Creating the initial descriptive README page of the repository](https://github.com/bounswe/bounswe2023group5/issues/9) for rapid access to each member's personal information page and giving initial informations about our team such as team members and project description
-* [Creating meeting note template](https://github.com/bounswe/bounswe2023group5/issues/13) in order to standardize contents and appearance of meeting notes.
-* [Writing evaluation of tools and processes that we have used to manage our team project section for our milestone report](https://github.com/bounswe/bounswe2023group5/issues/108) which includes the tools and application we have been using, in addition to processes that have taken a part of organization and progression throughout our development period.
+I've actively participated in both general team meetings and backend team meetings. Additionally, took a in various tasks with my teammates to ensure an organized structure throughout development processes of the team.
