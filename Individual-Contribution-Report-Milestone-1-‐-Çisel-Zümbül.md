@@ -41,8 +41,8 @@
 <details><summary>Week 3 (17.10.2023-24.10.2023) </summary>
 <ul>
 
-| Description | Type of Work | Issue | Time Spent |
-| --- | --- | --- | --- |
+| Description | Type of Work | Issue | Output | Time Spent |
+| --- | --- | --- | --- | --- |
 | Implementing change password web page | Feature | [#457](https://github.com/bounswe/bounswe2023group5/issues/457) | [#488](https://github.com/bounswe/bounswe2023group5/pull/488)| 1hr |
 | Implementing forgot password web page | Feature | [#462](https://github.com/bounswe/bounswe2023group5/issues/462) | [#489](https://github.com/bounswe/bounswe2023group5/pull/489) | 3hrs |
 
