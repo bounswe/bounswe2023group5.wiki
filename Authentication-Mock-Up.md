@@ -3,7 +3,7 @@
 <details><summary><b>Web</b></summary>
 
 <br>
-<img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/7c0a6aac-639a-49e5-aa42-95e11291ab7e" alt="Sign Up Web">
+<img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/7c0a6aac-639a-49e5-aa42-95e11291ab7e" width="500" height="500" alt="Sign Up Web">
 <ul>
 <li> <p>Users should enter their usernames, emails and passwords to sign up.</p> </li>
 </ul>
@@ -22,7 +22,7 @@
 <details><summary><b>Web</b></summary>
 
 <br>
-  <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/625c4f91-3b24-4062-b3ef-56639d809a9b" alt="Login Web">
+  <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/625c4f91-3b24-4062-b3ef-56639d809a9b" width="500" height="500"  alt="Login Web">
 <ul>
 <li> <p>Users should enter their usernames(or emails) and passwords to login.</p> </li>
 </ul>
@@ -39,7 +39,7 @@
 <details><summary><h3>Forgot Password</h3></summary><blockquote>
 <details><summary><b>Web</b></summary>
   <br>
-  <img src="https://user-images.githubusercontent.com/68641237/227934585-daa43435-d092-4a1b-a481-af01eb98ce90.jpg" alt="Forgot Password Web">
+  <img src="https://user-images.githubusercontent.com/68641237/227934585-daa43435-d092-4a1b-a481-af01eb98ce90.jpg" width="500" height="500"  alt="Forgot Password Web">
 <ul>
 <li> <p>Users should enter their email addresses which they used for signing up.</p> </li>
 <li> <p>After users enter their email, our system will send a link via email.  </p> </li>
