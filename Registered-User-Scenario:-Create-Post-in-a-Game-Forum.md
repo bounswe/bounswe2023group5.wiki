@@ -65,13 +65,26 @@ Louis is a college student in the University of California. He grew up in a subu
 ## Mockup
 
 1. Firstly, he clicks to the "Games" button to go to the Games page.
-<img width="800" alt="6" src="https://user-images.githubusercontent.com/83141387/230911581-1e44d6bd-3e62-43be-91e3-cf35015cd525.png">
+<br>
+
+![Home Page Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6398e55f-8da2-4b79-a2fc-c2f9e918043a)
+
+
+</details>
 
 2. He searches for his favorite game.
-<img width="800" alt="6" src="https://user-images.githubusercontent.com/83141387/230929940-5c7d2999-b3f2-4aab-841a-b9de541e7e8f.png">
+<br>
+
+![Games Overview Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6a10125f-d14d-4263-985b-62fa0ebb55ab)
+
+</details>
 
 3. He clicks his favorite game and redirects to "Game Details" page of that game.
-<img width="800" alt="6" src="https://user-images.githubusercontent.com/83141387/230929990-0493d51d-5ccb-4d30-801f-6ee78d1d11e7.png">
+<br>
+
+![Games Overview Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6a10125f-d14d-4263-985b-62fa0ebb55ab)
+
+</details>
 
 4. He clicks the "Forum" button and opens the Game Forum.
 <img width="800" alt="6" src="https://user-images.githubusercontent.com/83141387/230911158-47df27dd-9d24-4452-94dc-5f3b0e80d48e.png">
