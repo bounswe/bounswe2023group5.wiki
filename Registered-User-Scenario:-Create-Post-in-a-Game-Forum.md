@@ -48,18 +48,13 @@ Louis is a college student in the University of California. He grew up in a subu
         <li> 1.1.4.1.3 Users shall be able to provide a title for the post</li>
         <li> 1.1.4.1.4 Users shall be able to provide a description for the post</li>
         <li> 1.1.4.1.5 Users shall be able to add tags to their posts</li>
+        <li> 1.1.4.1.8 Users shall be able to vote on posts </li>
         <li> 1.1.4.1.9 Users shall be able to embed images or videos to their posts</li>
      </ul>
 <b>User Requirements - 1.1.4.3 Forum Search</b>
      <ul>
         <li> 1.1.4.3.1 Users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
 </ul>
-<b>System Requirements - 1.2.2 Forum</b>
-    <ul>
-       <li> 1.2.2.1 System shall provide a unique forum for each game </li>
-       <li> 1.2.2.6 System shall show the number of upvotes given to a post or a comment in that post or comment</li>
-       <li> 1.2.2.7 System should show the number of downvotes given to a post or a comment in that post or comment</li>
-    </ul>
 
 ## Mockup
 
