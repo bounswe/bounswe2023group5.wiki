@@ -3,7 +3,7 @@
 <details><summary><b>Web</b></summary>
 
 <br>
-<img src="https://user-images.githubusercontent.com/68641237/227928672-8e746d34-5990-442e-9f0f-24b379f288ac.jpg" alt="Sign Up Web">
+<img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/7c0a6aac-639a-49e5-aa42-95e11291ab7e" alt="Sign Up Web">
 <ul>
 <li> <p>Users should enter their usernames, emails and passwords to sign up.</p> </li>
 </ul>
