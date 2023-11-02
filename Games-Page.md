@@ -2,11 +2,9 @@
 <details><summary><b>Web</b></summary>
 
 
-![Games Overview Web](https://user-images.githubusercontent.com/75089029/230933465-27d5e01f-c245-459b-8772-9f4b7d471387.png)
+![Games Overview Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6a10125f-d14d-4263-985b-62fa0ebb55ab)
 
 <br>
-
-
 
 <ul>
     <li> Users shall be able to filter games by their tags</li>
@@ -19,7 +17,7 @@
 <details><summary><b>Mobile</b></summary>
   <br>
 
-![Games Overview Mobile](https://user-images.githubusercontent.com/75089029/229553466-67d48973-2a4d-4b89-b2c1-63f4073e2456.png)
+![Games Overview Mobile](https://github.com/bounswe/bounswe2023group5/assets/102464921/2289e46d-30ab-4960-b1a3-bb853e615f9c)
 <ul>
     <li> Users shall be able to filter games by their tags</li>
     <li> Users shall be able to search games by their name</li>
