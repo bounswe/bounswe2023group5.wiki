@@ -47,9 +47,9 @@ One day while he was surfing the gaming platforms he saw a comment about our pla
 1. Initially, he opens the website.
 2. In the homepage he saw popular games, events and forum posts.
 3. He sees the Games Section on the navigation bar
-4. He clicks the games button on the navigation bar
-5. 5. He sees the popular games 
-6  He clikcks the search bar and searches his favorite game
+4. He clicks the Games button on the navigation bar
+5. He sees the popular games 
+6.  He clicks the search bar and searches his favorite game
 7. He sees the results of his search
 8. He clicks to his favorite game
 9. He reads the summary about his favorite game
