@@ -1,4 +1,4 @@
-# CMPE 352 Milestone Report 1 (Group 5)
+# CMPE 451 Milestone Report 1 (Group 5)
 ### Contributors
 
 - [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
