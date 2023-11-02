@@ -50,6 +50,14 @@ Until this milestone, I've taken various responsibilities both in writing the co
 </details>
 </blockquote>
 
+## Pull Requests
+In a pull request that I've opened, when/if there is a conflict, I resolve them. This milestone was the same. Interestingly, most of the conflicts stem from HelloWorld page, which is a page that was never shown in ui.To resolve conflicts related to the "HelloWorld" page, I always accepted the version from the "main" branch. Resolving conflicts in the "HelloWorld" page has been relatively straightforward using GitHub's conflict resolution UI. However, for more complex conflicts, I opened my IDE, merge with the "main" branch, and utilize the built-in tools in my IDE that shows colorful world of conflicts to address the issues. When reviewing pull requests, since I'm in the frontend team and any PR asked me to review interests frontend, I review the code too, but first thing I check if the ui works as intended and looks good.
+
+PRs opened: [#488](https://github.com/bounswe/bounswe2023group5/pull/488) , [#489](https://github.com/bounswe/bounswe2023group5/pull/489) , [#575](https://github.com/bounswe/bounswe2023group5/pull/575) , [#578](https://github.com/bounswe/bounswe2023group5/pull/578) , [#580](https://github.com/bounswe/bounswe2023group5/pull/580) , [#584](https://github.com/bounswe/bounswe2023group5/pull/584)
+
+PRs reviewed: [#478](https://github.com/bounswe/bounswe2023group5/pull/478) , [#563](https://github.com/bounswe/bounswe2023group5/pull/563) , [#576](https://github.com/bounswe/bounswe2023group5/pull/576) , [#581](https://github.com/bounswe/bounswe2023group5/pull/581)
+
+
 
 
  
