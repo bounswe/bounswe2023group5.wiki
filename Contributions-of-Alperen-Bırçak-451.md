@@ -24,7 +24,7 @@ Overall, I feel I was an active member of the projects development.
 | Meeting with product owner on domain specific elements | meeting | - | 1 hours |
 | Review repository and remember what we've done in CmpE 352 | research | #381 | 1 hours |
 | Creating An Initial 'Hello World' App For the Front-end Project | feature | #418 | 2 hours |
-| https://github.com/bounswe/bounswe2023group5/issues/419 | discussion | #419 | 1 hours |
+| Decide on Front-End Technologies | discussion | #419 | 1 hours |
 | Update/Redesign Class Diagrams | design | #424 | 2 hours |
 | Decide on a component library for styling the front-end project | discussion | #425 | 1 hours |
 | Decide on which platform to use for our milestones |  discussion | #426 | 1 hours |
