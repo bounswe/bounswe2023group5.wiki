@@ -11,7 +11,7 @@
 </details>
 <details><summary><b>Mobile</b></summary>
   <br>
-<img src="https://user-images.githubusercontent.com/68641237/227933270-9237337f-31be-4dcd-b430-1018a24fb0c5.jpg" alt="Sign Up Mobile">
+<img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/f334c0e2-b10a-4baa-a424-2f67e162ec02" alt="Sign Up Mobile">
 <ul>
 <li> <p>Users should enter their usernames, emails and passwords to sign up.</p> </li>
 </ul>
@@ -20,15 +20,16 @@
 </details>
 <details><summary><h3>Login</h3></summary><blockquote>
 <details><summary><b>Web</b></summary>
+
 <br>
-  <img src="https://user-images.githubusercontent.com/68641237/227934053-9773c575-dd78-4c00-a063-282d40828c84.jpg" alt="Login Web">
+  <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/625c4f91-3b24-4062-b3ef-56639d809a9b" alt="Login Web">
 <ul>
 <li> <p>Users should enter their usernames(or emails) and passwords to login.</p> </li>
 </ul>
 </details>
 <details><summary><b>Mobile</b></summary>
 <br>
-    <img src="https://user-images.githubusercontent.com/68641237/227934202-44269a66-4bbf-44f5-bae7-4a4eeb2e6c44.jpg" alt="Login Mobile">
+    <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/e3760b7c-1ef0-40e4-8846-e5bba1af6b15" alt="Login Mobile">
 <ul>
 <li> <p>Users should enter their usernames(or emails) and passwords to login.</p> </li>
 </ul>
