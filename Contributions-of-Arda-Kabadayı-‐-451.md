@@ -26,6 +26,9 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 <details><summary>Week 1</summary>
 <ul>
 
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Researching Resources and Tools for Frontend | Research | [#403](https://github.com/bounswe/bounswe2023group5/issues/403) |
 
 </ul>
 </details>
@@ -35,7 +38,12 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
 | Creating a Basis for the Frontend Project | Feature | [#418](https://github.com/bounswe/bounswe2023group5/issues/418) |
+| Deciding on Technologies for Frontend | Research | [#419](https://github.com/bounswe/bounswe2023group5/issues/419) |
 | Creating Dockerfile for Frontend | Feature | [#423](https://github.com/bounswe/bounswe2023group5/issues/423) |
+| Deciding on Component Library for Frontend | Research | [#425](https://github.com/bounswe/bounswe2023group5/issues/425) |
+| Deciding on Color Palette for Frontend | Research | [#468](https://github.com/bounswe/bounswe2023group5/issues/468) |
+
+
 </ul>
 </details>
 
@@ -72,7 +80,7 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 | Reviewing the Existing Repository | Documentation | [#376](https://github.com/bounswe/bounswe2023group5/issues/376) |
 | Meeting on Redesigning of the Requirements | Discussion | [#377](https://github.com/bounswe/bounswe2023group5/issues/377) |
 | Filling the First Lab Report | Documentation | [#394](https://github.com/bounswe/bounswe2023group5/issues/394) |
-| Researching Resources and Tools for Frontend | Research | [#403](https://github.com/bounswe/bounswe2023group5/issues/403) |
+
 
 
 
@@ -83,10 +91,8 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Deciding on Technologies for Frontend | Research | [#419](https://github.com/bounswe/bounswe2023group5/issues/419) |
-| Deciding on Component Library for Frontend | Research | [#425](https://github.com/bounswe/bounswe2023group5/issues/425) |
 | Updating and Redesign Requirement | Discussion | [#428](https://github.com/bounswe/bounswe2023group5/issues/428) |
-| Deciding on Color Palette for Frontend | Research | [#468](https://github.com/bounswe/bounswe2023group5/issues/468) |
+
 
 
 </ul>
