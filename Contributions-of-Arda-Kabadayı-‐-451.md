@@ -57,7 +57,7 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 | --- | --- | --- |
 | Reviewing Games Page Mockups | Documentation | [#460](https://github.com/bounswe/bounswe2023group5/issues/460) |
 | Implementing Games Page | Feature | [#493](https://github.com/bounswe/bounswe2023group5/issues/493) |
-| Adding Filter Functionality to Get Games endpoint | Feature | [#524](https://github.com/bounswe/bounswe2023group5/issues/524) |
+| Adding Filter Functionality to Get Games Endpoint | Feature | [#524](https://github.com/bounswe/bounswe2023group5/issues/524) |
 | Finding React Spinner Library| Feature | [#554](https://github.com/bounswe/bounswe2023group5/issues/554) |
 </ul>
 </details>
