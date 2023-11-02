@@ -3,7 +3,7 @@
 
 <br>
 
-<img src="https://user-images.githubusercontent.com/112198215/228374959-70cca94e-d931-4d3b-b211-08eaa5c282a4.png">
+<img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/7b322ce2-9d5d-46c6-9123-d0cd1b7ab6db">
 <ul>
        <li>  Users shall have a profile page </li>
        <li>  Users should be able to edit their profile photos, names, usernames </li>
@@ -18,7 +18,7 @@
 </details>
 <details><summary><b>Mobile</b></summary>
   <br>
-<img src="https://user-images.githubusercontent.com/112198215/228375405-d3ec7526-3262-4d9d-98a3-a1de9dd4730e.png">
+<img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/8acd9e9f-60a7-4620-bff7-411fe39b4787">
 <ul>
        <li>  Users shall have a profile page </li>
        <li>  Users should be able to edit their profile photos, names, usernames </li>
