@@ -5,7 +5,7 @@
 
 - [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Alperen-B%C4%B1r%C3%A7ak)
 
-- [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Arda-Kabaday%C4%B1)
+- [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1-%E2%80%90-451)
 
 - [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Bilal-At%C4%B1m)
 
@@ -30,9 +30,8 @@
 
 - [Table Of Contents](#table-of-contents)
 - [1. Executive Summary](#1-executive-summary)
-  - [1.1 Introduction](#1-executive-summary)
-  - [1.2 Summary of the Project Status](#1-executive-summary)
-  - [1.3 Future Plan](#1-executive-summary)
+  - [1.1 Summary of the Project Status](#1-executive-summary)
+  - [1.2 Changes That are Planned for Moving Forward](#1-executive-summary)
 - [2. Customer Feedback and Reflections](#63-project-plan-ram-and-communication-plan)
 - [3. List and Status of Deliverables](#2-list-and-status-of-deliverables)
 - [4. Evaluation of Deliverables](#3-evaluation-of-deliverables)
@@ -49,5 +48,13 @@
   - [8.2 Software design documents in UML](#62-software-design-documents-in-uml)
   - [8.3 Project plan, RAM and Communication Plan](#63-project-plan-ram-and-communication-plan)
   - [8.4 Weekly Reports and Additional Meeting Notes](#63-project-plan-ram-and-communication-plan)
+
+## 1. Executive Summary
+### 1.1 Summary of the Project Status
+Up to the first milestone, we successfully implemented some of the required features for our game review platform. This includes all authentication features, game listing, filtering, and searching on the games page, as well as the game description page (except reviews and forums). We were also able to deploy our applications. In this way, we were able to complete the demo without any mock data. Additionally, we made significant improvements to the backend, particularly in the area of continuous integration and continuous deployment (CI/CD), although it's not fully functional at the moment. So, in general, we have reached the intended stage of development.
+### 1.2 Changes That are Planned for Moving Forward
+For the future, we have identified two changes in our plan. Firstly, we noticed that there were discrepancies in the appearance of our platform on the two different platforms (mobile and frontend) due to limited collaboration between the mobile and frontend teams for design. To solve this problem, we plan to increase the frequency of meetings between these teams to guarantee a consistent user interface between both platforms.
+
+Secondly, based on feedback received during the demo, we believe that it is necessary to re-evaluate the planned avatar feature. We will conduct further discussions with our customers to meet their expectations and needs.
 
 
