@@ -41,13 +41,13 @@
 <h3>Mock Up</h3>
 
 <p>1. He has already launched the website and has navigated to the sign up page.</p></li></p>
-<img src="https://user-images.githubusercontent.com/68641237/227928672-8e746d34-5990-442e-9f0f-24b379f288ac.jpg" style="display:block">
+<img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/7c0a6aac-639a-49e5-aa42-95e11291ab7e" width="500" height="500" alt="Sign Up Web">
 <br>
 <br>
 
 <p>2. He enters his username, email and password.</p>
 <p>3. He clicks the create account button.</p>
-<img src="https://user-images.githubusercontent.com/68641237/230744714-7fa9455b-e932-4e61-975f-56e20b1314d7.jpg" style="display:block">
+<img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/7c0a6aac-639a-49e5-aa42-95e11291ab7e" width="500" height="500" alt="Sign Up Web">
 <br>
 <br>
 
@@ -58,7 +58,13 @@
 
 
 <p>5. After he clicks on the link, application launches interest page.  </p></li>
-<img src="https://user-images.githubusercontent.com/9443815/230482537-4a45ea97-3898-42d3-818b-dfb366c9512c.png" style="display:block"  width="500" height="400">
+
+<br>
+
+![Home Page Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6398e55f-8da2-4b79-a2fc-c2f9e918043a)
+
+
+</details>
 <br>
 <br>
 
