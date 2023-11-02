@@ -96,7 +96,6 @@
 
 ### 📕 Mock Up
 * [Authentication Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
-* [Events Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Events-Page-Mock-Up)
 * [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
 * [Game Reviews Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Game-Reviews-Mockup)
 * [Games Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Games-Page)
