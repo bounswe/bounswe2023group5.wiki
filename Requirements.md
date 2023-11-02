@@ -241,7 +241,6 @@
             <li> 1.1.7.1.5 Users shall be able to see promoted forum entries with higher priority on their homepages regardless of their rating / popularity </li>
             <li> 1.1.7.1.6 Users shall be able to see promoted games with higher priority on their homepages regardless of their rating / popularity </li>
             <li> 1.1.7.1.7 Users shall be able to see promoted forum entries pinned to top of the related forum page </li>
-
             <li> 1.1.7.1.8 Users shall be able to see promoted games pinned to top of the games page </li>
         </ul>
     </details>
