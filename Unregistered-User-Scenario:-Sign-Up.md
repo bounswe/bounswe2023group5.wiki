@@ -27,9 +27,7 @@
 <li><p>He enters his username, email and password.</p></li>
 <li><p>He clicks the create account button.</p></li>
 <li><p>If all the credentials are correct, application launches a dialog that inform about a link which is sent via email.  </p></li>
-<li><p>After he clicks on the link, application launches interest page.</p></li>
-<li><p>He clicks on strategy, adventure and role play options.  </p></li>
-<li><p>He clicks continue button.  </p></li>
+<li><p>After he clicks on the link, application launches and home page is displayed.</p></li>
 </ul>
 
 <h3>Acceptance Criteria</h3>
@@ -60,14 +58,7 @@
 
 
 <p>5. After he clicks on the link, application launches interest page.  </p></li>
-<img src="https://user-images.githubusercontent.com/68641237/230744918-a55bc448-181a-4e80-a434-7195d9027549.jpg" style="display:block">
+<img src="https://user-images.githubusercontent.com/9443815/230482537-4a45ea97-3898-42d3-818b-dfb366c9512c.png" style="display:block"  width="500" height="400">
 <br>
 <br>
 
-
-
-<p>6. He clicks on strategy, adventure and role play options.</p>
-<p>7. He clicks continue button. </p>
-<img src="https://user-images.githubusercontent.com/68641237/230745008-1fcc2ebd-79b5-4294-90af-62a9c06622a4.jpg" style="display:block">
-<br>
-<br>
