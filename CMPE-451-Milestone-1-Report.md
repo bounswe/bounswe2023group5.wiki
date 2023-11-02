@@ -5,7 +5,7 @@
 
 - [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Alperen-B%C4%B1r%C3%A7ak)
 
-- [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1-%E2%80%90-451)
+- [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Arda-Kabaday%C4%B1)
 
 - [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Bilal-At%C4%B1m)
 
@@ -39,7 +39,7 @@
   - [5.1 Evaluation of Tools](#41-evaluation-of-tools)
   - [5.2 Evaluation of Processes](#42-evaluation-of-processes)
 - [6. Requirements Adressed In This Milestone](#5-table-of-work-done-by-each-team-member)
-- [7. Individual Contributions](#5-table-of-work-done-by-each-team-member)
+- [7. Individual Contributions](#7-individual-contributions)
 - [8. Deliverables](#6-deliverables)
   - [8.1 Requirements](#61-requirements)
     - [8.1.1 Software Requirement Specification](#611-software-requirement-specification)
@@ -56,5 +56,31 @@ Up to the first milestone, we successfully implemented some of the required feat
 For the future, we have identified two changes in our plan. Firstly, we noticed that there were discrepancies in the appearance of our platform on the two different platforms (mobile and frontend) due to limited collaboration between the mobile and frontend teams for design. To solve this problem, we plan to increase the frequency of meetings between these teams to guarantee a consistent user interface between both platforms.
 
 Secondly, based on feedback received during the demo, we believe that it is necessary to re-evaluate the planned avatar feature. We will conduct further discussions with our customers to meet their expectations and needs.
+
+## 7. Individual Contributions
+
+- [Ali Başaran]()
+
+- [Alperen Bırçak]()
+
+- [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1-%E2%80%90-451)
+
+- [Bilal Atım]()
+
+- [Can Uzduran]()
+
+- [Çisel Zümbül]()
+
+- [Deniz Ünal]()
+
+- [Ege Ekşi]()
+
+- [Halis Bal]()
+
+- [Harun Sami Çelik]()
+
+- [Mehmet Said Yolcu]()
+
+- [Zeynep Baydemir]()
 
 
