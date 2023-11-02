@@ -3,8 +3,7 @@
 
 <br>
 
-![Home Page Web](https://user-images.githubusercontent.com/9443815/230482537-4a45ea97-3898-42d3-818b-dfb366c9512c.png)
-
+![Home Page Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6398e55f-8da2-4b79-a2fc-c2f9e918043a)
 
 
 </details>
@@ -12,7 +11,7 @@
 <details><summary><b>Mobile</b></summary>
   <br>
 
-![Home Page Mobile](https://user-images.githubusercontent.com/9443815/230482563-f5a40b7a-f33a-4f9f-b70e-1b0cb39f72e6.png)
+![Home Page Mobile](https://github.com/bounswe/bounswe2023group5/assets/102464921/8db658f2-20f7-49f1-9a1e-710ae82a0c33)
 
 
 
