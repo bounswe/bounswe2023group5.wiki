@@ -64,11 +64,21 @@ One day while he was surfing the gaming platforms he saw a comment about our pla
 1. He goes to the website.
 2. In the homepage, he encounters popular games, events and groups.
 
-<img width="800" alt="1" src="https://user-images.githubusercontent.com/75089029/230936181-632d9b4d-47b8-463b-8bb2-ad1d53ecc6b1.png">
+<br>
+
+![Home Page Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6398e55f-8da2-4b79-a2fc-c2f9e918043a)
+
+
+</details>
 
 3. He sees the Games Section on the navigation bar.
 4. He clicks the games button on the navigation bar
-<img width="800" alt="2" src="https://user-images.githubusercontent.com/75089029/230936546-2a691a81-c59c-4ec9-9549-567d46fc61cf.png">
+<br>
+
+![Home Page Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6398e55f-8da2-4b79-a2fc-c2f9e918043a)
+
+
+</details>
 
 5. He sees the popular games 
 <img width="800" alt="3" src="https://user-images.githubusercontent.com/75089029/230933997-d83b3a93-72b5-4acd-99d3-9b7934ba5a82.png">
