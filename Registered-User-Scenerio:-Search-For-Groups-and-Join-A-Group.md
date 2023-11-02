@@ -37,7 +37,12 @@ Today, Gökhan is a highly respected engineer with an impressive portfolio of co
 * He has already launched the website and has been navigated to the homepage.
 * He clicks the "Groups" button to check groups.
 
-<img width="553" alt="homepage" src="https://user-images.githubusercontent.com/68049174/230934756-5308c4f3-9405-4a04-bcb8-daac5193933f.png">
+<br>
+
+![Home Page Web](https://github.com/bounswe/bounswe2023group5/assets/102464921/6398e55f-8da2-4b79-a2fc-c2f9e918043a)
+
+
+</details>
 
 * The groups are listed. 
 * He reads the descriptions of the groups and clicks one of them to get some detailed information about the group.
