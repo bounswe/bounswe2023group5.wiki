@@ -1,7 +1,4 @@
-### Member
-Name: [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
-<br>
-Group: 5
+### Member: [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
 
 ### Responsibilities
 <p>As a member of the project team, I have contributed to various tasks related to the development of the project. My specific responsibilities for this year include:
@@ -16,7 +13,46 @@ Group: 5
 Overall, I have contributed equally to the team's efforts, working on various tasks to ensure the project's success.</p>
 
 ### Main Contributions
+#### Code-related significant issues
+<details><summary>Week 1</summary>
+<ul>
 
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+
+</ul>
+</details>
+
+<details><summary>Week 2</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+</ul>
+</details>
+
+<details><summary>Week 3</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Change Password Endpoints | Feature | [#448](https://github.com/bounswe/bounswe2023group5/issues/448)
+</ul>
+</details>
+
+<details><summary>Week 4</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Implementing Authorization Middleware for Backend | Feature | [#513](https://github.com/bounswe/bounswe2023group5/issues/513)
+| Implementing CI/CD for Backend | Feature | [#512](https://github.com/bounswe/bounswe2023group5/issues/512)
+| Utilizing the Error Handling Mechanism | Enhancement | [#544](https://github.com/bounswe/bounswe2023group5/issues/544)
+
+</ul>
+</details>
+
+#### Management-related significant issues
 <details><summary>Week 1</summary>
 <ul>
 
@@ -47,7 +83,6 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Change Password Endpoints | Feature | [#448](https://github.com/bounswe/bounswe2023group5/issues/448)
 </ul>
 </details>
 
@@ -56,20 +91,12 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Implementing Authorization Middleware for Backend | Feature | [#513](https://github.com/bounswe/bounswe2023group5/issues/513)
-| Implementing CI/CD for Backend | Feature | [#512](https://github.com/bounswe/bounswe2023group5/issues/512)
-| Utilizing the Error Handling Mechanism | Enhancement | [#544](https://github.com/bounswe/bounswe2023group5/issues/544)
 | Preparing evaluation of the status of deliverables and its impact on your project plan | Documentation | [#546](https://github.com/bounswe/bounswe2023group5/issues/546)
 | Updating the RAM | Documentation | [#548](https://github.com/bounswe/bounswe2023group5/issues/548)
 | Adding My Individual Contributions to First Milestone Deliverables | Documentation | [#549](https://github.com/bounswe/bounswe2023group5/issues/549)
 
 </ul>
 </details>
-
-#### Management Related Significant Issues:
-I have following issues related to management
-* [Additional Labels That Describes Which Team Works On That Corresponding Issue](https://github.com/bounswe/bounswe2023group5/issues/429) to make it easier to manage our issues on GitHub.
-* [Decide on the List of Weekly Note Takers and Moderators of Meetings](https://github.com/bounswe/bounswe2023group5/issues/384) to strictly decide on moderators and note takers of our meetings.
 
 ### Pull Requests
 <details><summary>Opened</summary>
