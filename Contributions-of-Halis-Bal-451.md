@@ -116,7 +116,17 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 </ul>
 </details>
 
+<details><summary>Merged</summary>
+<ul>
 
+| Title | PR |
+| --- | --- |
+| Forgot Password Implementation - BE | [#486](https://github.com/bounswe/bounswe2023group5/pull/486)
+| added me endpoint| [#552](https://github.com/bounswe/bounswe2023group5/pull/552)
+| tag service JUnit tests are added | [#598](https://github.com/bounswe/bounswe2023group5/pull/598)
+| added initial dockerfile for containerization | [#445](https://github.com/bounswe/bounswe2023group5/pull/445)
+</ul>
+</details>
 <details><summary>Reviewed</summary>
 <ul>
 
@@ -128,3 +138,6 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | added initial dockerfile for containerization | [#445](https://github.com/bounswe/bounswe2023group5/pull/445)
 </ul>
 </details>
+
+### Additional Information
+
