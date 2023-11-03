@@ -4,7 +4,7 @@
 
 ## Responsibilities
 
-Until this milestone, I've taken various responsibilities both in writing the code and in management related areas. I've played big role in the platform name and platform icons. I've also created a presentation. I've written some pages like forgot password, change password also added some layout elements to the page. I've implemented the navigation bar on the top of the web-page. Also implemented the side bar.  
+Until this milestone, I've taken various responsibilities both in code and management related tasks. I've played significant role in determining the platform name and platform icons. I've attended meetings on redesigning requirements on domain specific elements and contributed to specification of our platform. Made couple of research on frontend technologies. On the coding side, I implemented various pages, such as the "Forgot Password" and "Change Password" pages. Additionally, implemented and incorporated essential layout elements like the top navigation bar, the sidebar and the footer on the web page. I've helped development of individual game pages.
 
 
 ## Main Contributions
