@@ -197,6 +197,9 @@ In addition to these functional requirements, we have also addressed security-re
 
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram) 
 
+### 8.3 Project plan, RAM and Communication Plan
+- [RAM](https://github.com/bounswe/bounswe2023group5/wiki/RAM)
+
 ### 8.4 Weekly Reports and Additional Meeting Notes
 - [Weekly Reports](https://github.com/bounswe/bounswe2023group5/tree/main/reports)
 - [Meeting 1](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%231-Notes-08.10.2023)
