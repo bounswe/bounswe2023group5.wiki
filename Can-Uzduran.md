@@ -10,7 +10,7 @@ Hi everyone! I'm Can, a junior computer engineering student in Bogazici Universi
  ***
 <!-- add your profile links to the () at the and of each line -->
 &nbsp;&nbsp;
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/can-uzduran-618803189/)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/canuzdrn/)
 &nbsp;&nbsp;
 [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/canuzdrn)
 &nbsp;&nbsp;
