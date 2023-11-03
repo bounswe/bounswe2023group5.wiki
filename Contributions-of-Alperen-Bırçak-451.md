@@ -1,3 +1,4 @@
+
 # Responsibilities
 
 As a member of this group, I had various responsibilities. Those were:
@@ -13,8 +14,8 @@ Overall, I feel I was an active member of the projects development.
 
 # Contributions
 
-<details><summary><h2> Contributions for Cmpe 451</h2></summary><blockquote>
-<details><summary>Week 1</summary>
+<details><summary><h2> Main Contributions</summary><blockquote>
+<details><summary>Code</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
@@ -37,4 +38,44 @@ Overall, I feel I was an active member of the projects development.
 | Automatic routing on no path visits | feature | #577 | 1 hours |
 </ul>
 </details>
+
+<details><summary>Code</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Meeting with product owner on domain specific elements | meeting | - | 1 hours |
+| Deciding on Color Palette of the Application | discussion | #468 | 1 hours |
+| Determining the Primary, Secondary, Background, Text and Dark Text Colors | discussion | #498 | 2 hours |
+| Adding conventions to the wiki page | documentation | #517 | 30 min |
+
+
+
+</ul>
+</details>
 </blockquote></details>
+
+<details><summary>Pull Requests</summary>
+<ul>
+
+| Description                                      | Type of Work | PR | Time Spent |
+| ------------------------------------------------ | ------------ | ----- | ---------- |
+| Implementation of main layout for the front-end  | feature      | #476  | 2 hours    |
+| Addition of _colors.scss for styling             | feature      | #478  | 1 hour     |
+| Creation of Frontend/auth wrapper                | feature      | #567  | 4 hours    |
+| Adding favicon and titles to the frontend        | feature      | #576  | 2 hours    |
+| Automatic redirection for no path visits         | feature      | #581  | 1 hour     |
+| Frontend development for game details page       | feature      | #583  | 4 hours    |
+| Implementing global error handling in frontend   | feature      | #594  | 1 hour     |
+
+</ul>
+</details>
+
+<details><summary>Additional Information</summary>
+<ul>
+
+* I attended all the labs and contributed to lab reports
+* I helpoed organize the frontend / backend communication plan
+
+</ul>
+</details>
