@@ -4,7 +4,7 @@
 
 <br/>
 
- &nbsp;&nbsp;&nbsp; Hello everyone! My name is Deniz Ünal and I am a 3rd year Computer Engineering Student in Bogazici University. I am currently interested in Linux System Administration but I also try all sorts of things to see which one suits me best. I like playing video games and reading comics in my free time.
+ &nbsp;&nbsp;&nbsp; Hello everyone! My name is Deniz Ünal, and I am a 4th year Computer Engineering Student in Bogazici University. I am interested in Computer Vision and did both of my internship in Computer Vision Departments, but I also try all sorts of things to see which one suits me best. I like playing video games and reading comics in my free time.
 
 <!-- add <br/> as needed -->
 <br/>
@@ -22,9 +22,11 @@
 ***
 ### Skills
 
-* ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+* ![C](https://img.shields.io/badge/c\/c++-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
+* ![OpenCV](https://img.shields.io/badge/OpenCV-%2300599C.svg?style=for-the-badge&logo=OpenCV)
 * ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-* ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+* ![Spring](https://img.shields.io/badge/spring-white?style=for-the-badge&logo=spring&logoColor=6db33f)
+* ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white)
 
 
 
