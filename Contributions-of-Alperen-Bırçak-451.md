@@ -39,7 +39,7 @@ Overall, I feel I was an active member of the projects development.
 </ul>
 </details>
 
-<details><summary>Code</summary>
+<details><summary>Management</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
