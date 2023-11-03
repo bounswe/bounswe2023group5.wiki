@@ -106,6 +106,6 @@ In addition to these functional requirements, we have also addressed security-re
 
 - [Mehmet Said Yolcu]()
 
-- [Zeynep Baydemir]()
+- [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir-%E2%80%90-451)
 
 
