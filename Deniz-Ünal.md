@@ -23,10 +23,10 @@
 ### Skills
 
 * ![C](https://img.shields.io/badge/c\/c++-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-* ![OpenCV](https://img.shields.io/badge/OpenCV-%2300599C.svg?style=for-the-badge&logo=OpenCV)
+* ![OpenCV](https://img.shields.io/badge/OpenCV-black?style=for-the-badge&logo=OpenCV)
 * ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 * ![Spring](https://img.shields.io/badge/spring-white?style=for-the-badge&logo=spring&logoColor=6db33f)
-* ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=white)
+* ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
 
 
