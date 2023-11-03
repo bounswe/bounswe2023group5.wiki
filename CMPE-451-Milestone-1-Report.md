@@ -33,7 +33,7 @@
   - [1.1 Summary of the Project Status](#1-executive-summary)
   - [1.2 Changes That are Planned for Moving Forward](#1-executive-summary)
 - [2. Customer Feedback and Reflections](#2-a-summary-of-the-customer-feedback-and-reflections)
-- [3. List and Status of Deliverables](#2-list-and-status-of-deliverables)
+- [3. List and Status of Deliverables](#3-list-and-status-of-deliverables)
 - [4. Evaluation of the Status of Deliverables and its Impact on Our Project Plan (Reflection)](#4-evaluation-of-the-status-of-deliverables-and-its-impact-on-our-project-plan-reflection)
 - [5. Evaluation of Tools and Processes](#5-evaluation-of-tools-and-processes-used-to-manage-the-project)
   - [5.1 Evaluation of Tools](#51-evaluation-of-tools)
@@ -62,6 +62,27 @@ Secondly, based on feedback received during the demo, we believe that it is nece
 
 Initially, we had negative customer feedback on our requirements. We learned that there has been some miscommunication on the importance of “Domain Specific” features. The meaning of that term, and how it applies to our project has been hard to grasp, so we had a long discussion with the product owners. After that discussion, we decided to research and brainstorm some ideas for domain specific features. We came up with a handful of ideas for features and compiled them in a wiki page. Following the research, we did a meeting with stakeholders to discuss those ideas. The meeting went great, and we decided on focusing on these new features while leaving some less important ones behind. 
 Another important source of feedback was our milestone presentation. During the presentation, some issues with our initial release were discussed. One feedback was the inconsistent style and colors between the web ui and the mobile app. Moving forward, we will have better communication between the front-end teams so that this issue can be resolved. Another discussion topic was the “Avatars” function. While not implemented yet, this functionality seems important to the stakeholders and we will need to have a discussion on it.
+
+
+## 3. List and Status of Deliverables
+| Deliverable Name | Delivery Status | Due Date | Delivery Date |
+| --- | --- | --- | --- |
+| Software Requirements Specification | Delivered | 03.11.2023 | 03.11.2023 |
+| Class Diagram |  Delivered | 03.11.2023 | 03.11.2023 |
+| Sequence Diagram | Delivered | 03.11.2023 | 03.11.2023 |
+| Use Case Diagram | Delivered | 03.11.2023 | 03.11.2023 |
+| Scenarios | Delivered  | 03.11.2023 | 03.11.2023 |
+| Mockups | Delivered  | 03.11.2023 | 03.11.2023 |
+| Project Plan | Delivered  | 03.11.2023 | 03.11.2023 |
+| Communication Plan | Delivered | 03.11.2023 | 03.11.2023 |
+| Responsibility Assignment Matrix| Delivered | 03.11.2023 | 03.11.2023 |
+| Weekly Reports | Delivered | 03.11.2023 | 03.11.2023 |
+| Additional Meeting Notes | Delivered | 03.11.2023 | 03.11.2023 |
+| Milestone Review | Delivered | 03.11.2023 | 03.11.2023 |
+| Individual Contributions | Delivered | 03.11.2023 | 03.11.2023 |
+| A Pre-Release Version of Software | Delivered | 31.10.2023 | 31.10.2023 |
+| Communication Plan | Delivered | 03.11.2023 | 03.11.2023 |
+
 
 ## 4. Evaluation of the Status of Deliverables and its Impact on Our Project Plan (Reflection)
 ### [4.1 Software Requirements Specification](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
