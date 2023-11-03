@@ -94,7 +94,7 @@ In addition to these functional requirements, we have also addressed security-re
 
 - [Can Uzduran]()
 
-- [Çisel Zümbül]()
+- [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-%C3%87isel-Z%C3%BCmb%C3%BCl-%E2%80%90-451-Milestone-1)
 
 - [Deniz Ünal]()
 
