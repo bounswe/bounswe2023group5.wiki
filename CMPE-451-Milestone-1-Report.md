@@ -32,7 +32,7 @@
 - [1. Executive Summary](#1-executive-summary)
   - [1.1 Summary of the Project Status](#1-executive-summary)
   - [1.2 Changes That are Planned for Moving Forward](#1-executive-summary)
-- [2. Customer Feedback and Reflections](#63-project-plan-ram-and-communication-plan)
+- [2. Customer Feedback and Reflections](#2-a-summary-of-the-customer-feedback-and-reflections)
 - [3. List and Status of Deliverables](#2-list-and-status-of-deliverables)
 - [4. Evaluation of Deliverables](#3-evaluation-of-deliverables)
 - [5. Evaluation of Tools and Processes](#5-evaluation-of-tools-and-processes-used-to-manage-the-project)
@@ -58,7 +58,7 @@ For the future, we have identified two changes in our plan. Firstly, we noticed 
 
 Secondly, based on feedback received during the demo, we believe that it is necessary to re-evaluate the planned avatar feature. We will conduct further discussions with our customers to meet their expectations and needs.
 
-## 1.3 A summary of the customer feedback and reflections
+## 2. A summary of the customer feedback and reflections
 
 Initially, we had negative customer feedback on our requirements. We learned that there has been some miscommunication on the importance of “Domain Specific” features. The meaning of that term, and how it applies to our project has been hard to grasp, so we had a long discussion with the product owners. After that discussion, we decided to research and brainstorm some ideas for domain specific features. We came up with a handful of ideas for features and compiled them in a wiki page. Following the research, we did a meeting with stakeholders to discuss those ideas. The meeting went great, and we decided on focusing on these new features while leaving some less important ones behind. 
 Another important source of feedback was our milestone presentation. During the presentation, some issues with our initial release were discussed. One feedback was the inconsistent style and colors between the web ui and the mobile app. Moving forward, we will have better communication between the front-end teams so that this issue can be resolved. Another discussion topic was the “Avatars” function. While not implemented yet, this functionality seems important to the stakeholders and we will need to have a discussion on it.
