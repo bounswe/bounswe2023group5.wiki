@@ -3,17 +3,17 @@
 ### Responsibilities
 I had various responsibilities until the first milestone. Some of those were:
 
-- Brainstorming and discussing domain specfic ideas: I came up with some domain specific ideas for our project and discussed them with the product owners. 
-- Updating the class diagram: I updated the class diagram after domain specific changes to our requirements, and reviewed & updated once more for the milestone according to the changes we have made in the project development process. 
-- Implementing the forgot-password and verify-reset-code endpoints for the users to be able to reset their passwords in case they forgot.
-- Creating the game entity for the backend.
-- Implementing the get-game-list endpoint.
-- Adding an image controller to the backend.
+- Brainstorming and discussing domain specific ideas.
+- Participating in lab and other weekly meetings: I've participated in all meetings and contributed largely.
+- Updating the class diagrams.
+- Implementing of backend endpoints.
 - Dockerization and deployment of the backend.
-- Doing the last minute checks for the lab reports. 
-- Assigning deliverable tasks to the team members.
+- Reminding group members their duties: Checked if there were any late or uncompleted work done regularly and reminded the responsible team members.
+- Being unofficial spokesperson of backend: Helped other teams understanding the endpoints and get feedback from them to redesign our endpoints.
+- Doing regular checks for the lab reports: Checked if there are anything missing in lab reports, and sometimes added myself if the responsible team members were uncontactable. 
     
 Overall, I feel I contributed greatly to the project's development.
+
 ### Main Contributions
 #### Code-related significant issues
 | Description | Type of Work | Issue | Time Spent |
