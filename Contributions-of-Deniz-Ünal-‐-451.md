@@ -89,5 +89,6 @@ Overall, I feel I contributed greatly to the project's development.
 
 </ul>
 </details>
+
 ### Additional Information
 I've participated in all the meetings, and regularly communicated with mobile and frontend groups to make sure all groups are on the same page with backend. 
