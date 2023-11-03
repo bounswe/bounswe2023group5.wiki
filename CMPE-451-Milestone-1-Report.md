@@ -215,6 +215,21 @@ In addition to these functional requirements, we have also addressed security-re
 #### 8.1.1 Software Requirement Specification
 - [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
 
+#### 8.1.2 Mockups
+- [Authentication Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
+- [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
+- [Game Reviews Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Game-Reviews-Mockup)
+- [Games Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Games-Page)
+- [Group Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Group-Pages)
+- [Home Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Home-Page)
+- [Profile Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Profile-Page-Mockup)
+
+#### 8.1.3 Scenarios
+- [Sign Up Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Sign-Up)
+- [Browsing Game Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Search-for-a-Game-and-Browse-the-Game-Forum)
+- [Create Post Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Registered-User-Scenario:-Create-Post-in-a-Game-Forum)
+- [Searching and Joining Group Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Registered-User-Scenerio:-Search-For-Groups-and-Join-A-Group)
+
 ### 8.2 Software design documents in UML
 
 - [Use Case Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Use-Case-Diagram)
