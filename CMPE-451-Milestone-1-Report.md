@@ -212,6 +212,7 @@ In addition to these functional requirements, we have also addressed security-re
 
 ## 8. Deliverables
 ### 8.1 Requirements
+- [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
 
 ### 8.2 Software design documents in UML
 
