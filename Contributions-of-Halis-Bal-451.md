@@ -140,4 +140,4 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 </details>
 
 ### Additional Information
-
+I actively participated in backend/frontend synchronization meetings and explained the latest developments and future endpoint definitions on the backend side.
