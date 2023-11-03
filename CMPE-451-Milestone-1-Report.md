@@ -216,11 +216,14 @@ In addition to these functional requirements, we have also addressed security-re
 
 ### 8.2 Software design documents in UML
 
+- [Use Case Diagram](https://github.com/bounswe/bounswe2023group5/wiki/Use-Case-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram) 
 - [Class Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Class-Diagram)
 
 ### 8.3 Project plan, RAM and Communication Plan
+- [Project Plan](https://github.com/orgs/bounswe/projects/21)
 - [RAM](https://github.com/bounswe/bounswe2023group5/wiki/RAM)
+- [Communication Plan](https://github.com/bounswe/bounswe2023group5/wiki/Communication-Plan)
 
 ### 8.4 Weekly Reports and Additional Meeting Notes
 - [Weekly Reports](https://github.com/bounswe/bounswe2023group5/tree/main/reports)
