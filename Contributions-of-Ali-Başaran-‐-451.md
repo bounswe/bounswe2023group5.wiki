@@ -86,6 +86,8 @@ To sum up, I believe that I was an active member and I have contributed equally 
 | Adding My Individual Contributions to First Milestone Deliverables | Documentation| [#531](https://github.com/bounswe/bounswe2023group5/issues/531) | 2 hours |
 | Updating the RAM | Documentation| [#535](https://github.com/bounswe/bounswe2023group5/issues/535) | 1 hour |
 | Preparing list and status of deliverables | Documentation | [#545](https://github.com/bounswe/bounswe2023group5/issues/545) | 2 hours |
+| Updating Communication Plan | Documentation | [#619](https://github.com/bounswe/bounswe2023group5/issues/619) | 15 mins |
+
 
 </ul>
 
