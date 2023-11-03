@@ -156,5 +156,6 @@ In addition to these functional requirements, we have also addressed security-re
 
 ### 8.4 Weekly Reports and Additional Meeting Notes
 - [Weekly Reports](https://github.com/bounswe/bounswe2023group5/tree/main/reports)
+- [Meeting 1](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%231-Notes-08.10.2023)
 
 
