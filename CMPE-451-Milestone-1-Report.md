@@ -143,7 +143,7 @@ In addition to these functional requirements, we have also addressed security-re
 
 - [Harun Sami Çelik]()
 
-- [Mehmet Said Yolcu]()
+- [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu-%E2%80%90-451)
 
 - [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir-%E2%80%90-451)
 
