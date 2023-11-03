@@ -100,7 +100,9 @@ The project plan is vital for managing the project's duration, much like schedul
 <br>
 In this context, we utilized GitHub's project functionality to formulate our project plan. Thanks to its integration with GitHub issues, it simplified the process of monitoring our work and enabled effortless tracking of milestone progress.
 #### 4.4.2 Communication Plan
-Because there were no communication issues on our side, we decided to stick with the same communication plan we had used in the previous semester without making any alterations.
+Because there were initially no communication issues on our side, we initially decided to stick with the same communication plan we had used in the previous semester without making any alterations.
+<br>
+However, we have since made a slight adjustment to the communication plan. We now conduct all of our meetings online, with the exception of a face-to-face meeting on Tuesday during the lab hour.
 #### 4.4.3 Responsibility Assignment Matrix (RAM)
 We've updated our Responsibility Assignment Matrix (RAM) from the previous semester to include all the tasks completed by each group member since the start of this semester. We've organized the tasks for this milestone into seven categories within the RAM: Frontend Web, Updating Requirements/Diagrams, Mobile, Backend, Management & Planning, Milestone 1, and lastly, Meeting Notes and Weekly Reports.
 
