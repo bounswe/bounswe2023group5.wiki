@@ -1,4 +1,4 @@
-### Member : Arda Kabadayı
+### Member : Bilal Atım
 
 ### Responsibilities
 <p>As a member of the project team, I have contributed to various tasks related to the mobile in the project. My specific responsibilities include:
