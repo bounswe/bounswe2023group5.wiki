@@ -91,7 +91,7 @@ In addition to these functional requirements, we have also addressed security-re
 
 - [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1-%E2%80%90-451)
 
-- [Bilal Atım]()
+- [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Bilal-At%C4%B1m-%E2%80%90-451)
 
 - [Can Uzduran]()
 
