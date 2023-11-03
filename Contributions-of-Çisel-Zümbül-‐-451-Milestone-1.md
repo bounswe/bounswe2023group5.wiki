@@ -11,7 +11,7 @@ Until this milestone, I've taken various responsibilities both in code and manag
 
 For the main contribution tables below,
 * Output is the work done as a result of the issue.
-* Same issues showing up in output represents that issue is resolved within the discussion under the issue.
+* Same issues showing up in output represent that that issue is resolved within the discussion under the issue.
 
 <blockquote>
 <details><summary><h3>Management Related Significant Issues</h3> </summary>
