@@ -46,6 +46,7 @@
     - [8.1.2 Mockups](#612-mockups)
     - [8.1.3 Scenarios](#613-scenarios)
   - [8.2 Software design documents in UML](#62-software-design-documents-in-uml)
+    - [8.2.1 Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram)
   - [8.3 Project plan, RAM and Communication Plan](#63-project-plan-ram-and-communication-plan)
   - [8.4 Weekly Reports and Additional Meeting Notes](#63-project-plan-ram-and-communication-plan)
 
