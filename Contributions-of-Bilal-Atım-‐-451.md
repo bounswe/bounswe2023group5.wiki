@@ -3,17 +3,19 @@
 ### Responsibilities
 <p>As a member of the project team, I have contributed to various tasks related to the mobile in the project. My specific responsibilities include:
    <ul>
-       <li><b> Updating / Redesigning Requirements Diagrams</b>: As requirements are directly associated with the functionalities and features that the end-users interact with, I have actively participated in the process of refining and updating our requirements documentation in collaboration with my teammates. </li>
+       <li><b> Create Initial Mobile App With Unity </b>: In order to develop a game using Unity as a mobile development team, the initial Unity project had to be created in our github repo. I created the initial 2D mobile project template under our group repo. </li>
 
-<li><b>Create Dockerfile for Frontend Project</b>: As part of our project, we need to containerize our frontend application using Docker. This allows us to create a portable and reproducible environment, making it easier to deploy and manage across various environments.</li>
+<li><b>Initial Home Page Implementation</b>: As we previously determined in our requirements, there would be a home page in our app. I created the first draft page of this home page and added the functions of opening and closing this page.</li>
 
-<li><b>Design and Implement Login Web Page</b>: I made the design of login web page and implement it using React.</li>
+<li><b>Register Page Implementation</b>: As we have previously stated in our requirements, users must first register to use our app. We needed a registration page. I created the first draft page of this register page and added the functions of opening and closing this page. I wrote the information of the users who registered in json with dummy data on a local file.</li>
 
-<li><b>Design and Implement Register Web Page</b>: I made the design of register web page and implement it using React.</li>
+<li><b>Connecting Home Page to Backend</b>: I connected our home page to the end points coming from the backend.</li>
 
-<li><b>Design and Implement Games Web Page</b>: I made the design of games web page and implement it using React including listing, filtering adn searching.</li>
+<li><b>Connecting Signup to Backend</b>: I sent the registration information of the user, which I had previously written to the locale, to the register end point in the backend and wrote functions that would take action according to the response returned.</li>
 
-<li><b>Add Filtering And Searching Functionality for Games</b>: Even though I am the a member of frontend team I also also implement searching and filtering to get-games endpoint.</li>
+<li><b>Build Apk For the Mobile App</b>: Since our application has reached the testable stage, I bought the Android build and uploaded it to the releases section.</li>
+
+<li><b>Connect game details page to game page</b>: Since the game details page sent a request to the backend using the information from the game page, I established the connection between the two.</li>
 
 </ul>
 
