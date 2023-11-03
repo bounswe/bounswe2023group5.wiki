@@ -135,9 +135,14 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 ### Important Commits
 
 | Title | SSH Key|
-| --- | --- | --- |
+| --- | --- |
 | Add logout button | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
 | Connect game details page to game page | 5b05e915c93104702bc4cb0ef1dfb299bae66bee |
+| Edit game screen page elements | d716bdc408e71d47453151944f87fab7802d9bf3| 
+| Add | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
+| Add | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
+| Add | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
+| Add | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
 | Add | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
 | Add | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
 
