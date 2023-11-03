@@ -249,6 +249,6 @@ In addition to these functional requirements, we have also addressed security-re
 - [Meeting 1](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%231-Notes-08.10.2023)
 
 ### 8.5 Pre-Release of Software 
-[Release](https://github.com/bounswe/bounswe2023group5/releases/tag/customer-milestone-1)
+- [Release](https://github.com/bounswe/bounswe2023group5/releases/tag/customer-milestone-1)
 
 
