@@ -1,4 +1,3 @@
-If you want to view it closely, you can access the diagram from [here](https://drive.google.com/file/d/1zq_scDUadhfBxr0nBOKbT2P_hKUUvWgV/view?usp=sharing)
+If you want to view it closely, you can access new version of the diagram from [here](https://drive.google.com/file/d/1B9RkoZ0AM0ug1YiA1LCTpVhnZYyMDA-W/view?usp=sharing)
 
-
-![Use Case Diagram drawio (1)](https://user-images.githubusercontent.com/68049174/230966396-b61e592c-2e43-4572-be8c-6f2d9863c7f5.png)
+![Use Case Diagram drawio](https://github.com/bounswe/bounswe2023group5/assets/82322653/c7820256-81ee-4c8d-b410-f1cd55d22022)
