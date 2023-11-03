@@ -46,9 +46,9 @@
     - [8.1.2 Mockups](#612-mockups)
     - [8.1.3 Scenarios](#613-scenarios)
   - [8.2 Software design documents in UML](#62-software-design-documents-in-uml)
-    - [8.2.1 Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram)
+    - [8.2.1 Sequence Diagrams](#621-sequence-diagrams)
   - [8.3 Project plan, RAM and Communication Plan](#63-project-plan-ram-and-communication-plan)
-  - [8.4 Weekly Reports and Additional Meeting Notes](https://github.com/bounswe/bounswe2023group5/tree/main/reports)
+  - [8.4 Weekly Reports and Additional Meeting Notes](#64-weekly-reports)
 
 ## 1. Executive Summary
 ### 1.1 Summary of the Project Status
@@ -146,5 +146,15 @@ In addition to these functional requirements, we have also addressed security-re
 - [Mehmet Said Yolcu]()
 
 - [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir-%E2%80%90-451)
+
+## 8. Deliverables
+### 8.1 Requirements
+
+### 8.2 Software design documents in UML
+
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram) 
+
+### 8.4 Weekly Reports and Additional Meeting Notes
+- [Weekly Reports](https://github.com/bounswe/bounswe2023group5/tree/main/reports)
 
 
