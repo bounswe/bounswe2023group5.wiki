@@ -1,13 +1,14 @@
 # Cmpe 352 Group 5 Wiki
 
-## 🖥️ Our Project
+## 🖥️ Game Guru
+
+![37111cbf-1754-4f8c-8888-30fce4e78eb9](https://github.com/bounswe/bounswe2023group5/assets/100769724/bcdc2ba4-7fd1-45d8-b760-2fafe1eb7340)
 
 &nbsp;&nbsp; With this project we aim to create a platform where gamers can feel at home. In this platform gamers can do:   
 - Discuss games with each other
 - Find party members 
 - Showcase their achievements
 - Review the games they have played
-- Organize gaming events
 
 <br>
 
