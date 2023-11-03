@@ -9,6 +9,10 @@ Until this milestone, I've taken various responsibilities both in code and manag
 
 ## Main Contributions
 
+For the main contribution tables below,
+* Output is the work done as a result of the issue.
+* Same issues showing up in output represents that issue is resolved within the discussion under the issue.
+
 <blockquote>
 <details><summary><h3>Management Related Significant Issues</h3> </summary>
 <ul>
@@ -20,7 +24,7 @@ Until this milestone, I've taken various responsibilities both in code and manag
 | Reevaluating platform requirements with the emphasis on domain specific features|  -- | [Meeting Notes](https://github.com/bounswe/bounswe2023group5iki/Meeting-%231-Notes-08.10.2023) | 3hrs |
 | Deciding the members on sub-groups of frontend, backend and mobile | [#372](https://github.com/bounswe/bounswe2023group5/issues/372)| [Meeting Notes](https://github.com/bounswe/bounswe2023group5iki/Meeting-%231-Notes-08.10.2023) |1hr|
 | Creating a poll to decide a common meeting time for synchronization |  [#385](https://github.com/bounswe/bounswe2023group5/issues/385) | [#385](https://github.com/bounswe/bounswe2023group5/issues/385)| 15mins |
-| Attending a meeting with Alper Hoca to discuss game specific refactors | **Management** | -- |[Domain Specific Ideas](https://github.com/bounswe/bounswe2023group5/wiki/Domain-Specific-Feature-Ideas) | 45mins|
+| Attending a meeting with Alper Hoca to discuss game specific refactors | -- |[Domain Specific Ideas](https://github.com/bounswe/bounswe2023group5/wiki/Domain-Specific-Feature-Ideas) | 45mins|
 | Redesigning platform requirements| [#428](https://github.com/bounswe/bounswe2023group5/issues/428)| [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)| 2hrs|
 |Creating roadmap of the project| [#427](https://github.com/bounswe/bounswe2023group5/issues/427)| [Project Plan](https://github.com/orgs/bounswe/projects/21)| 2hrs|
 | Determining the logo of the platform | [#540](https://github.com/bounswe/bounswe2023group5/issues/540) | [#540](https://github.com/bounswe/bounswe2023group5/issues/540)| 1 hr|
@@ -44,7 +48,6 @@ Until this milestone, I've taken various responsibilities both in code and manag
 | Implementing Navigation Bar For Web Page| [#501](https://github.com/bounswe/bounswe2023group5/issues/501)| [#575](https://github.com/bounswe/bounswe2023group5/pull/575)| 3hrs |
 | Implementing Individual Game Details Web Page | [#494](https://github.com/bounswe/bounswe2023group5/issues/494) | [#583](https://github.com/bounswe/bounswe2023group5/pull/583)| 1 hr |
 | Reviewing Game Page Web Mockups | [#496](https://github.com/bounswe/bounswe2023group5/issues/496) | -- | 1 hr|
-
 
 </ul>
 </details>
