@@ -166,7 +166,7 @@ In addition to these functional requirements, we have also addressed security-re
 
 ## 7. Individual Contributions
 
-- [Ali Başaran]()
+- [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ali-Başaran-‐-451)
 
 - [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Alperen-B%C4%B1r%C3%A7ak-451)
 
