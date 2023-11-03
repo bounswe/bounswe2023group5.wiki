@@ -34,7 +34,7 @@
   - [1.2 Changes That are Planned for Moving Forward](#1-executive-summary)
 - [2. Customer Feedback and Reflections](#2-a-summary-of-the-customer-feedback-and-reflections)
 - [3. List and Status of Deliverables](#2-list-and-status-of-deliverables)
-- [4. Evaluation of Deliverables](#3-evaluation-of-deliverables)
+- [4. Evaluation of the Status of Deliverables and its Impact on Our Project Plan (Reflection)](#4-evaluation-of-the-status-of-deliverables-and-its-impact-on-our-project-plan-reflection)
 - [5. Evaluation of Tools and Processes](#5-evaluation-of-tools-and-processes-used-to-manage-the-project)
   - [5.1 Evaluation of Tools](#51-evaluation-of-tools)
   - [5.2 Evaluation of Processes](#52-evaluation-of-processes)
@@ -62,6 +62,49 @@ Secondly, based on feedback received during the demo, we believe that it is nece
 
 Initially, we had negative customer feedback on our requirements. We learned that there has been some miscommunication on the importance of “Domain Specific” features. The meaning of that term, and how it applies to our project has been hard to grasp, so we had a long discussion with the product owners. After that discussion, we decided to research and brainstorm some ideas for domain specific features. We came up with a handful of ideas for features and compiled them in a wiki page. Following the research, we did a meeting with stakeholders to discuss those ideas. The meeting went great, and we decided on focusing on these new features while leaving some less important ones behind. 
 Another important source of feedback was our milestone presentation. During the presentation, some issues with our initial release were discussed. One feedback was the inconsistent style and colors between the web ui and the mobile app. Moving forward, we will have better communication between the front-end teams so that this issue can be resolved. Another discussion topic was the “Avatars” function. While not implemented yet, this functionality seems important to the stakeholders and we will need to have a discussion on it.
+
+## 4. Evaluation of the Status of Deliverables and its Impact on Our Project Plan (Reflection)
+### [4.1 Software Requirements Specification](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
+In our previous course (352), we had already completed the software requirement specifications. Nevertheless, during the initial two weeks of this semester, we made revisions and adjustments based on valuable customer feedback. As a result, the software requirements specification is now finalized and includes specific features relevant to our project's domain. [Here](https://github.com/bounswe/bounswe2023group5/wiki/Domain-Specific-Feature-Ideas) you can reach the domain-specific elements that are added to our requirements. Notably, we have removed any requirements related to events since they are no longer necessary. These changes were thoroughly discussed in our meetings, and you can access the relevant discussions by referring to the following issue numbers: [#370](https://github.com/bounswe/bounswe2023group5/issues/370), [#371](https://github.com/bounswe/bounswe2023group5/issues/371), [#377](https://github.com/bounswe/bounswe2023group5/issues/377), [#428](https://github.com/bounswe/bounswe2023group5/issues/428).
+### 4.2 Software Design (UML Diagrams):Use-Case Diagram, Class Diagram, Sequence Diagram
+In the context of our prior course, 352, we had already developed Use-Case Diagrams, Class Diagrams, and Sequence Diagrams. However, in the current milestone of our project, we have continued to enhance these diagrams as the project evolves. This process has involved the incorporation of domain-specific elements into the diagrams, aligning them more closely with the project's specific requirements. Additionally, to streamline the diagrams and focus on the project's core objectives, we have eliminated any components related to events that are no longer needed. You can see the related issues for the UML diagrams: <br>
+Use-Case Diagram: [#614](https://github.com/bounswe/bounswe2023group5/issues/614) <br>
+Class Diagram: [#424](https://github.com/bounswe/bounswe2023group5/issues/424), [#603](https://github.com/bounswe/bounswe2023group5/issues/603) <br>
+Sequence Diagram: [#607](https://github.com/bounswe/bounswe2023group5/issues/607)
+### 4.3 Scenarios and Mockups
+While we had scenarios and mockups ready from the previous semester, the ongoing development of the project prompted necessary adjustments. These modifications were made to ensure that the scenarios and mockups aligned seamlessly with the evolving project dynamics. Our updates were primarily driven by changes in the requirements specification. In this process, we introduced domain-specific elements to enhance the accuracy of our representations, and we pruned functionalities that had become obsolete or were no longer deemed necessary. Notably, any features related to events were also removed to maintain focus on the project's current objectives.
+
+### 4.4 Project Plan, Communication Plan, Responsibility Assignment Matrix
+#### 4.4.1 Project Plan
+The project plan is vital for managing the project's duration, much like scheduling processes in an operating system. A well-structured plan helps distribute tasks efficiently, enabling us to handle multiple tasks simultaneously in a shorter time, reducing last-minute rush and preventing critical task omissions.
+<br>
+In this context, we utilized GitHub's project functionality to formulate our project plan. Thanks to its integration with GitHub issues, it simplified the process of monitoring our work and enabled effortless tracking of milestone progress.
+#### 4.4.2 Communication Plan
+Because there were no communication issues on our side, we decided to stick with the same communication plan we had used in the previous semester without making any alterations.
+#### 4.4.3 Responsibility Assignment Matrix (RAM)
+We've updated our Responsibility Assignment Matrix (RAM) from the previous semester to include all the tasks completed by each group member since the start of this semester. We've organized the tasks for this milestone into seven categories within the RAM: Frontend Web, Updating Requirements/Diagrams, Mobile, Backend, Management & Planning, Milestone 1, and lastly, Meeting Notes and Weekly Reports.
+
+### 4.5 Weekly reports and any additional meeting notes
+In each weekly meeting, we filled a weekly report that includes these sections:
+- Progress Summary
+- What was planned for the week? How did it go?
+- Completed tasks that were not planned for the week
+- Planned vs. Actual
+- Your plans for the next week
+- Risks
+- Participants
+
+<br> The meeting moderators generate report outlines, and each team completes the sections relevant to their tasks. This structured weekly report simplifies work tracking and aids in easy weekly planning for our team.
+
+### 4.6 Milestone Review
+We have successfully completed the milestone review deliverable, which also encompasses this evaluation that you are reading. To accomplish this deliverable, we held a meeting where we distributed the tasks outlined within it. Our team members completed these tasks, resulting in the creation of the milestone review file.
+
+### 4.7 Individual Contributions
+The Individual Contributions Reports encompass all the tasks completed by our team members since the start of this semester. These reports are structured like a tree, allowing easy access to the details of any mentioned issue or pull request contributed by team members on a weekly basis. They provide a comprehensive summary of the work accomplished during this semester. For this semester's individual contributions, we have categorized issues into code-related and management-related sections to distinguish between them. Additionally, we have included information about the pull requests we initiated, reviewed, and merged. In cases where conflicts arose in the pull requests, we have provided explanations. We have also included links to the issues and pull requests and any additional necessary information. Each team member individually documents their work, and the entire report is a collaborative effort by all team members.
+
+### 4.8 A Pre-Release Version of Our Software
+We have effectively developed the pre-release version of our software. Within the pre-release tag, we have provided a detailed description of the features we have implemented, along with the relevant links for accessing our application. Additionally, we have included essential assets such as the mobile application APK, a frontend startup guide, and the source code of our project.
+
 
 ## 5. Evaluation of Tools and Processes Used to Manage the Project
 
