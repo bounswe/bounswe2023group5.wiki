@@ -81,7 +81,6 @@ Another important source of feedback was our milestone presentation. During the 
 | Milestone Review | Delivered | 03.11.2023 | 03.11.2023 |
 | Individual Contributions | Delivered | 03.11.2023 | 03.11.2023 |
 | A Pre-Release Version of Software | Delivered | 31.10.2023 | 31.10.2023 |
-| Communication Plan | Delivered | 03.11.2023 | 03.11.2023 |
 
 
 ## 4. Evaluation of the Status of Deliverables and its Impact on Our Project Plan (Reflection)
