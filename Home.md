@@ -2,7 +2,11 @@
 
 ## 🖥️ Game Guru
 
-![37111cbf-1754-4f8c-8888-30fce4e78eb9](https://github.com/bounswe/bounswe2023group5/assets/100769724/bcdc2ba4-7fd1-45d8-b760-2fafe1eb7340)
+<p align="center">
+  <a href = "https://github-production-user-asset-6210df.s3.amazonaws.com/100769724/280239694-bcdc2ba4-7fd1-45d8-b760-2fafe1eb7340.jpeg">
+    <img src="https://github-production-user-asset-6210df.s3.amazonaws.com/100769724/280239694-bcdc2ba4-7fd1-45d8-b760-2fafe1eb7340.jpeg" width="512px" height="512px">
+  </a>
+</p>
 
 &nbsp;&nbsp; With this project we aim to create a platform where gamers can feel at home. In this platform gamers can do:   
 - Discuss games with each other
