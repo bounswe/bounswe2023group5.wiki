@@ -38,7 +38,7 @@
 - [5. Evaluation of Tools and Processes](#4-evaluation-of-tools-and-processes)
   - [5.1 Evaluation of Tools](#41-evaluation-of-tools)
   - [5.2 Evaluation of Processes](#42-evaluation-of-processes)
-- [6. Requirements Adressed In This Milestone](#5-table-of-work-done-by-each-team-member)
+- [6. Requirements Addressed In This Milestone](#5-table-of-work-done-by-each-team-member)
 - [7. Individual Contributions](#7-individual-contributions)
 - [8. Deliverables](#6-deliverables)
   - [8.1 Requirements](#61-requirements)
@@ -61,6 +61,25 @@ Secondly, based on feedback received during the demo, we believe that it is nece
 
 Initially, we had negative customer feedback on our requirements. We learned that there has been some miscommunication on the importance of “Domain Specific” features. The meaning of that term, and how it applies to our project has been hard to grasp, so we had a long discussion with the product owners. After that discussion, we decided to research and brainstorm some ideas for domain specific features. We came up with a handful of ideas for features and compiled them in a wiki page. Following the research, we did a meeting with stakeholders to discuss those ideas. The meeting went great, and we decided on focusing on these new features while leaving some less important ones behind. 
 Another important source of feedback was our milestone presentation. During the presentation, some issues with our initial release were discussed. One feedback was the inconsistent style and colors between the web ui and the mobile app. Moving forward, we will have better communication between the front-end teams so that this issue can be resolved. Another discussion topic was the “Avatars” function. While not implemented yet, this functionality seems important to the stakeholders and we will need to have a discussion on it.
+
+## 6. Requirements Addressed In This Milestone
+In Milestone 1, we have made significant progress in addressing several key requirements, primarily focusing on the authentication aspect outlined under sub-section 1.1.1 of the project requirements. 
+
+
+With the latest version of our platform that we’ve presented in the demo:
+* Users are able to register to the platform providing a unique username, email and a valid password. (req. 1.1.1.1.1)
+* Users are able to login to the platform providing their username and password. (1.1.1.2.1)
+* Users are able to logout. (1.1.1.3.1)
+* Users are able to change their passwords.  (1.1.1.4.1)
+* Users are able to use forgot password getting through a verification process via providing their emails. (1.1.1.5.1)
+Also we’ve focused on another fundamental requirements under the sub-section 1.1.8 of the project requirements which is game. After we’ve managed to complete main functionalities in game for registered users and the guest users,
+* Users are able to filter games by their tags (1.1.8.1)
+* Users are able to search games by their name (1.1.8.2)
+* Users are able to access game specific info about the game like player type, genre, minimum system requirements. (1.1.8.4)
+
+
+In addition to these functional requirements, we have also addressed security-related non-functional requirements:
+* The platform generates a JWT token for every user, and each endpoint verifies the authorization header of incoming requests to ensure authentication of valid users' requests. (2.2.2.2 &  2.2.2.3)
 
 
 ## 7. Individual Contributions
