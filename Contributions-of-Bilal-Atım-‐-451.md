@@ -17,7 +17,7 @@
 
 </ul>
 
-To sum up, I have contributed equally to the team's efforts, working on various implementation and documentation tasks to ensure the backend project's success and organization of the team.</p>
+To sum up, I have contributed equally to the team's efforts, working on various implementation and documentation tasks to ensure the mobile project's success and organization of the team.</p>
 
 
 
@@ -30,11 +30,8 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Reviewing Repository | Discussion | [#391](https://github.com/bounswe/bounswe2023group5/issues/391) |
-| Research sources and tools for front-end development  | Research | [#392](https://github.com/bounswe/bounswe2023group5/issues/392) |
-| --- | --- | --- |
-| --- | --- | --- |
-| --- | --- | --- |
+| Mobile Technology Research | Research | [#402](https://github.com/bounswe/bounswe2023group5/issues/402) |
+
 
 </ul>
 </details>
@@ -43,12 +40,10 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Creating a Basis for the Frontend Project | Feature | [#418](https://github.com/bounswe/bounswe2023group5/issues/418) |
-| Deciding on Technologies for Frontend | Research | [#419](https://github.com/bounswe/bounswe2023group5/issues/419) |
-| Creating Dockerfile for Frontend | Feature | [#423](https://github.com/bounswe/bounswe2023group5/issues/423) |
-| Deciding on Component Library for Frontend | Research | [#425](https://github.com/bounswe/bounswe2023group5/issues/425) |
-| Deciding on Color Palette for Frontend | Research | [#468](https://github.com/bounswe/bounswe2023group5/issues/468) |
-
+| Deciding on Color Palette | Research | [#468](https://github.com/bounswe/bounswe2023group5/issues/468) |
+| Researching And Learning C# for Unity  | Research | [#408](https://github.com/bounswe/bounswe2023group5/issues/408) |
+| Researching And Learning Unity | Research | [#409](https://github.com/bounswe/bounswe2023group5/issues/409) |
+| Making Necessary Setups For Mobile Development | Test | [#415](https://github.com/bounswe/bounswe2023group5/issues/415) |
 
 </ul>
 </details>
@@ -58,8 +53,10 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Implementing Login Web Page | Feature | [#461](https://github.com/bounswe/bounswe2023group5/issues/461) |
-| Implementing Register Web Page | Feature | [#464](https://github.com/bounswe/bounswe2023group5/issues/464) |
+| Create Initial Mobile App With Unity | Feature | [#431](https://github.com/bounswe/bounswe2023group5/issues/431) |
+| Register Page Implementation | Feature | [#452](https://github.com/bounswe/bounswe2023group5/issues/452) |
+| Initial Home Page Implementation | Feature | [#453](https://github.com/bounswe/bounswe2023group5/issues/453) |
+
 
 </ul>
 </details>
@@ -69,10 +66,10 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Reviewing Games Page Mockups | Documentation | [#460](https://github.com/bounswe/bounswe2023group5/issues/460) |
-| Implementing Games Page | Feature | [#493](https://github.com/bounswe/bounswe2023group5/issues/493) |
-| Adding Filter Functionality to Get Games Endpoint | Feature | [#524](https://github.com/bounswe/bounswe2023group5/issues/524) |
-| Finding React Spinner Library| Feature | [#554](https://github.com/bounswe/bounswe2023group5/issues/554) |
+| Connecting Home Page to Backend | Feature | [#519](https://github.com/bounswe/bounswe2023group5/issues/519) |
+| Connecting Signup to Backend | Feature | [#520](https://github.com/bounswe/bounswe2023group5/issues/520) |
+| Build Apk For the Mobile App | Feature | [#522](https://github.com/bounswe/bounswe2023group5/issues/522) |
+
 </ul>
 </details>
 
@@ -83,10 +80,8 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Reviewing the Existing Repository | Documentation | [#376](https://github.com/bounswe/bounswe2023group5/issues/376) |
 | Meeting on Redesigning of the Requirements | Discussion | [#377](https://github.com/bounswe/bounswe2023group5/issues/377) |
-| Filling the First Lab Report | Documentation | [#394](https://github.com/bounswe/bounswe2023group5/issues/394) |
-
+| Reviewing Repository | Discussion | [#391](https://github.com/bounswe/bounswe2023group5/issues/391) |
 
 
 
@@ -98,6 +93,7 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
 | Updating and Redesign Requirement | Discussion | [#428](https://github.com/bounswe/bounswe2023group5/issues/428) |
+| Fill the Lab Report | Documentation | [#393](https://github.com/bounswe/bounswe2023group5/issues/393) |
 
 
 
@@ -107,6 +103,11 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 <details><summary>Week 3</summary>
 <ul>
 
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Game Page Mockup Review | Design | [#454](https://github.com/bounswe/bounswe2023group5/issues/454) |
+| Initializing README document for Mobile | Documentation | [#455](https://github.com/bounswe/bounswe2023group5/issues/455) |
+
 </ul>
 </details>
 
@@ -115,9 +116,8 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Adding My Individual Contributions to First Milestone Deliverables | Documentation | [#525](https://github.com/bounswe/bounswe2023group5/issues/525) |
-| Updating the RAM | Documentation | [#526](https://github.com/bounswe/bounswe2023group5/issues/526) |
-| Preparing a Summary of the Project Status | Documentation | [#542](https://github.com/bounswe/bounswe2023group5/issues/542) |
+| Adding my Individual Contributions to First Milestone Deliverables | Documentation | [#611](https://github.com/bounswe/bounswe2023group5/issues/611) |
+| Updating the RAM | Documentation | [#612](https://github.com/bounswe/bounswe2023group5/issues/612) |
 
 </ul>
 </details>
@@ -127,42 +127,19 @@ To sum up, I have contributed equally to the team's efforts, working on various 
 #### Created
 | Title | PR | Conflict |
 | --- | --- | --- |
-| Lab report #3 - 17.10.2023 is Added | [#473](https://github.com/bounswe/bounswe2023group5/pull/473) | |
-| Frontend auth design | [#485](https://github.com/bounswe/bounswe2023group5/pull/485) | |
-| Backend game filter  | [#562](https://github.com/bounswe/bounswe2023group5/pull/562) | |
-| Frontend games page | [#563](https://github.com/bounswe/bounswe2023group5/pull/563) | I had to refactor the request mechanism to ensure the standart|
+| Update sign up page | [#505](https://github.com/bounswe/bounswe2023group5/pull/505) | |
+| Connect register page and home page to backend | [#570](https://github.com/bounswe/bounswe2023group5/pull/570) | |
+| Fix mobile app merge request bug | [#595](https://github.com/bounswe/bounswe2023group5/pull/595) | |
 
 
+### Important Commits
 
-#### Merged
-
-| Title | PR |
-| --- | --- |
-| Lab report #2 - 10.10.2023 is Added | [#430](https://github.com/bounswe/bounswe2023group5/pull/430) |
-| Register endpoint, database config, mapping config, services | [#442](https://github.com/bounswe/bounswe2023group5/pull/442) |
-| Refactorings on register endpoint  | [#479](https://github.com/bounswe/bounswe2023group5/pull/479) |
-| Register user refactorings | [#483](https://github.com/bounswe/bounswe2023group5/pull/483) |
-| Frontend/forgot password | [#489](https://github.com/bounswe/bounswe2023group5/pull/489) |
-| Frontend/auth wrapper | [#567](https://github.com/bounswe/bounswe2023group5/pull/567) |
-| Added id to the get-game-list response body | [#573](https://github.com/bounswe/bounswe2023group5/pull/573) |
-| Sidebar and Footer implementation | [#575](https://github.com/bounswe/bounswe2023group5/pull/575) |
-| Navbar Implementation | [#578](https://github.com/bounswe/bounswe2023group5/pull/578) |
-| Frontend/global error handling | [#594](https://github.com/bounswe/bounswe2023group5/pull/594) |
-
-
-#### Reviewed
-| Title | PR | Conflict |
+| Title | SSH Key|
 | --- | --- | --- |
-| Lab report #2 - 10.10.2023 is Added | [#430](https://github.com/bounswe/bounswe2023group5/pull/430) | |
-| Register endpoint, database config, mapping config, services | [#442](https://github.com/bounswe/bounswe2023group5/pull/442) | |
-| Refactorings on register endpoint  | [#479](https://github.com/bounswe/bounswe2023group5/pull/479) | |
-| Register user refactorings | [#483](https://github.com/bounswe/bounswe2023group5/pull/483) | |
-| Frontend/forgot password | [#489](https://github.com/bounswe/bounswe2023group5/pull/489) | |
-| Frontend/auth wrapper | [#567](https://github.com/bounswe/bounswe2023group5/pull/567) | |
-| Added id to the get-game-list response body | [#573](https://github.com/bounswe/bounswe2023group5/pull/573) | |
-| Sidebar and Footer implementation | [#575](https://github.com/bounswe/bounswe2023group5/pull/575) | Merge conflict was occurred and solved by resolving it |
-| Navbar Implementation | [#578](https://github.com/bounswe/bounswe2023group5/pull/578) | |
-| Frontend/global error handling | [#594](https://github.com/bounswe/bounswe2023group5/pull/594) | |## 
+| Add logout button | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
+| Connect game details page to game page | 5b05e915c93104702bc4cb0ef1dfb299bae66bee |
+| Add | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
+| Add | db04eaae6ae3c14d458657d5f4b2412ae17d29fa | 
 
   
 
