@@ -102,16 +102,16 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 <details><summary>Opened</summary>
 <ul>
 
-| Title | PR |
-| --- | --- |
-| Backend change password endpoint implementation | [#480](https://github.com/bounswe/bounswe2023group5/pull/480)
-| added java formatter| [#481](https://github.com/bounswe/bounswe2023group5/pull/481)
-| implemented password change endpoint for forgot case | [#487](https://github.com/bounswe/bounswe2023group5/pull/487)
-| authorization logic implemented | [#555](https://github.com/bounswe/bounswe2023group5/pull/555)
-| implemented authorization logic for me endpoint | [#558](https://github.com/bounswe/bounswe2023group5/pull/558)
-| updated cors config with frontend url | [#579](https://github.com/bounswe/bounswe2023group5/pull/579)
-| Backend ci cd | [#582](https://github.com/bounswe/bounswe2023group5/pull/582)
-| added user service tests | [#597](https://github.com/bounswe/bounswe2023group5/pull/597)
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Backend change password endpoint implementation | [#480](https://github.com/bounswe/bounswe2023group5/pull/480)|
+| added java formatter| [#481](https://github.com/bounswe/bounswe2023group5/pull/481)|
+| implemented password change endpoint for forgot case | [#487](https://github.com/bounswe/bounswe2023group5/pull/487)| A conflict occurred since someone else pushed a commit into the same file, I merged the main branch into my current branch and resolved the conflicts.
+| authorization logic implemented | [#555](https://github.com/bounswe/bounswe2023group5/pull/555)|
+| implemented authorization logic for me endpoint | [#558](https://github.com/bounswe/bounswe2023group5/pull/558)|
+| updated cors config with frontend url | [#579](https://github.com/bounswe/bounswe2023group5/pull/579)|
+| Backend ci cd | [#582](https://github.com/bounswe/bounswe2023group5/pull/582)|
+| added user service tests | [#597](https://github.com/bounswe/bounswe2023group5/pull/597)|
 
 </ul>
 </details>
