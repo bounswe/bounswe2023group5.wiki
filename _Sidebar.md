@@ -87,7 +87,7 @@
 * [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Halis-Bal-451)
 * [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Harun-Sami-%C3%87elik)
 * [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu)
-* [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir-451)
+* [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir-‐-451)
 
 </details>
 
