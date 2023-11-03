@@ -202,7 +202,7 @@ In addition to these functional requirements, we have also addressed security-re
 
 - [Ege Ekşi]()
 
-- [Halis Bal]()
+- [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Halis-Bal-451)
 
 - [Harun Sami Çelik]()
 
