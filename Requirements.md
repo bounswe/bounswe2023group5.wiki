@@ -283,6 +283,13 @@
             <li> 1.1.9.3.5 Admins should be able edit all the games</li>
         </ul>
     </details>
+   <details><summary> <b>1.1.9.4 Tags</b></summary>
+        <ul>
+            <li> 1.1.9.4.1 Admins shall be able to add tags</li>
+            <li> 1.1.9.4.2 Admins shall be able to update tags</li>
+            <li> 1.1.9.4.3 Admins shall be able to delete tags</li>
+        </ul>
+    </details>
     
 </blockquote></details>
 
