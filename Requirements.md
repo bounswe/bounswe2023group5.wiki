@@ -208,6 +208,7 @@
            <li> 1.1.5.1.4 Users should be able to edit their own reviews</li>
            <li> 1.1.5.1.5 Users shall be able to upvote or downvote the reviews</li>
            <li> 1.1.5.1.6 Users shall be able to annotate users in their reviews </li>
+           <li> 1.1.5.1.7 Users shall be able to report reviews </li>
         </ul>
     </blockquote></details>
     <details><summary> <b>1.1.5.2 Search</b> </summary><blockquote>
