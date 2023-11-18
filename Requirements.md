@@ -216,16 +216,10 @@
            <li> 1.1.5.2.1 Users shall be able to search reviews by user that wrote the review</li>
            <li> 1.1.5.2.2 Users shall be able to search reviews by the content</li>
         </ul>
-    </blockquote></details>
-    <details><summary> <b>1.1.5.3 Filter</b> </summary><blockquote>
+    <details><summary> <b>1.1.5.3 Sort</b> </summary><blockquote>
         <ul>
-           <li> 1.1.5.3.1 Users should be able to filter reviews by upvote ratio</li>
-        </ul>
-    </blockquote></details>
-    <details><summary> <b>1.1.5.4 Sort</b> </summary><blockquote>
-        <ul>
-           <li> 1.1.5.4.1 Users should be able to sort reviews by date</li>
-           <li> 1.1.5.4.2 Users should be able to sort reviews by upvote ratio</li>
+           <li> 1.1.5.3.1 Users should be able to sort reviews by date</li>
+           <li> 1.1.5.3.2 Users should be able to sort reviews by upvote ratio</li>
         </ul>
     </blockquote></details>
            
