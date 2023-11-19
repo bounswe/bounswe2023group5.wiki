@@ -32,7 +32,7 @@
 ## Functional Requirements
 
 <details><summary><h3>1.1 User Requirements</h3></summary><blockquote>
-<details><summary> <b>1.1.1 Authentication</b></summary><blockquote>
+<details><summary><b>1.1.1 Authentication</b></summary><blockquote>
 <details><summary><b>1.1.1.1 Sign up </b></summary>
     <ul>
        <li> 1.1.1.1.1 Users shall provide a unique username, email, and a valid password to sign up.</li>
@@ -70,7 +70,7 @@
     </ul>
 </details>
 </blockquote></details>
-<details><summary> <b>1.1.2 Profile </b></summary>
+<details><summary><b>1.1.2 Profile </b></summary>
   <ul>
        <li> 1.1.2.1 Users shall have a profile page </li>
        <li> 1.1.2.2 Users should be able to edit their profile photos, names, usernames </li>
@@ -139,8 +139,8 @@
  </ul>
 </details>
 
-<details><summary> <b>1.1.4 Forum </b> </summary> <blockquote>
-<details><summary> <b>1.1.4.1 Forum Posting</b> </summary>
+<details><summary><b>1.1.4 Forum </b> </summary> <blockquote>
+<details><summary><b>1.1.4.1 Forum Posting</b> </summary>
       <ul>
         <li> 1.1.4.1.1 Users shall be able to create new posts within the forum</li>
         <li> 1.1.4.1.2 Users shall be able to select a category for the post</li>
@@ -156,7 +156,7 @@
         <li> 1.1.4.1.12 Users shall be able to see downvote and upvote of the posts </li>
      </ul>
 </details>
-<details><summary> <b>1.1.4.2 Forum Commenting</b> </summary>
+<details><summary><b>1.1.4.2 Forum Commenting</b> </summary>
      <ul>
         <li> 1.1.4.2.1 Users shall be able to create a comment in a post</li>
         <li> 1.1.4.2.2 Users shall be able to update their comments</li>
@@ -166,7 +166,7 @@
         <li> 1.1.4.2.6 Users shall be able to reply to comments made by others on a post</li>
 </ul>
 </details>
-<details><summary> <b>1.1.4.3 Forum Search</b> </summary>
+<details><summary><b>1.1.4.3 Forum Search</b> </summary>
      <ul>
         <li> 1.1.4.3.1 Users shall be able to search for specific posts or comments within the forum using keywords or tags</li>
         <li> 1.1.4.3.2 Users shall be able to sort the posts within the forum by their popularity/creation date</li>
@@ -175,20 +175,20 @@
         <li> 1.1.4.3.5 Users shall be able to filter posts based on their achievement</li>
 </ul>
 </details>
-<details><summary> <b>1.1.4.4 Forum Reporting</b> </summary>
+<details><summary><b>1.1.4.4 Forum Reporting</b> </summary>
      <ul>
         <li> 1.1.4.4.1 Users shall be able to report posts to admins</li>
         <li> 1.1.4.4.2 Users shall be able to report comments to admins</li>
 </ul>
 </details>
-<details><summary> <b>1.1.4.5 Forum Subscription</b> </summary>
+<details><summary><b>1.1.4.5 Forum Subscription</b> </summary>
      <ul>
         <li> 1.1.4.5.1 Users shall be able to subscribe to a game forum</li>
         <li> 1.1.4.5.2 Users shall be able to see their notifications in their inbox</li>
         <li> 1.1.4.5.3 Users shall receive a notification when there is a new reply in their posts/comments</li>
 </ul>
 </details>
-<details><summary> <b>1.1.4.6 Forum Moderation</b> </summary>
+<details><summary><b>1.1.4.6 Forum Moderation</b> </summary>
      <ul>
         <li> 1.1.4.6.1 Forum moderators shall be able to delete posts</li>
         <li> 1.1.4.6.2 Forum moderators shall be able to delete comments</li>
@@ -199,8 +199,8 @@
 </blockquote>
  </details>
 
-<details><summary> <b>1.1.5 Game Review</b> </summary><blockquote>
-    <details><summary> <b>1.1.5.1 Reviews</b> </summary><blockquote>
+<details><summary><b>1.1.5 Game Review</b> </summary><blockquote>
+    <details><summary><b>1.1.5.1 Reviews</b> </summary><blockquote>
         <ul>
            <li> 1.1.5.1.1 Users shall be able to review the games</li>
            <li> 1.1.5.1.2 Users shall give rating to the games while writing a review</li>
@@ -211,12 +211,13 @@
            <li> 1.1.5.1.7 Users shall be able to report reviews </li>
         </ul>
     </blockquote></details>
-    <details><summary> <b>1.1.5.2 Search</b> </summary><blockquote>
+    <details><summary><b>1.1.5.2 Search</b> </summary><blockquote>
         <ul>
            <li> 1.1.5.2.1 Users shall be able to search reviews by user that wrote the review</li>
            <li> 1.1.5.2.2 Users shall be able to search reviews by the content</li>
         </ul>
-    <details><summary> <b>1.1.5.3 Sort</b> </summary><blockquote>
+    </blockquote></details>
+    <details><summary><b>1.1.5.3 Sort</b> </summary><blockquote>
         <ul>
            <li> 1.1.5.3.1 Users should be able to sort reviews by date</li>
            <li> 1.1.5.3.2 Users should be able to sort reviews by upvote ratio</li>
@@ -226,63 +227,63 @@
 
 </blockquote></details>
 
-<details><summary><b>1.1.7 Promotion</b></summary><blockquote>
-    <details><summary><b>1.1.7.1 Forum Promotion</b></summary>
+<details><summary><b>1.1.6 Promotion</b></summary><blockquote>
+    <details><summary><b>1.1.6.1 Forum Promotion</b></summary>
         <ul>
-            <li> 1.1.7.1.1 Admins shall be able to promote forum entry</li>
-            <li> 1.1.7.1.2 Users should be able to comment on promoted forum entries and reply to the comments</li>
-            <li> 1.1.7.1.3 Users should be able to upvote / downvote promoted forum entries</li>
-            <li> 1.1.7.1.4 Users should be able to see if a forum entry is promoted or not</li>
-            <li> 1.1.7.1.5 Users shall be able to see promoted forum entries with higher priority on their homepages regardless of their rating / popularity </li>
-            <li> 1.1.7.1.6 Users shall be able to see promoted games with higher priority on their homepages regardless of their rating / popularity </li>
-            <li> 1.1.7.1.7 Users shall be able to see promoted forum entries pinned to top of the related forum page </li>
-            <li> 1.1.7.1.8 Users shall be able to see promoted games pinned to top of the games page </li>
+            <li> 1.1.6.1.1 Admins shall be able to promote forum entry</li>
+            <li> 1.1.6.1.2 Users should be able to comment on promoted forum entries and reply to the comments</li>
+            <li> 1.1.6.1.3 Users should be able to upvote / downvote promoted forum entries</li>
+            <li> 1.1.6.1.4 Users should be able to see if a forum entry is promoted or not</li>
+            <li> 1.1.6.1.5 Users shall be able to see promoted forum entries with higher priority on their homepages regardless of their rating / popularity </li>
+            <li> 1.1.6.1.6 Users shall be able to see promoted games with higher priority on their homepages regardless of their rating / popularity </li>
+            <li> 1.1.6.1.7 Users shall be able to see promoted forum entries pinned to top of the related forum page </li>
+            <li> 1.1.6.1.8 Users shall be able to see promoted games pinned to top of the games page </li>
         </ul>
     </details>
-    <details><summary><b>1.1.7.2 Game Promotion</b></summary>
+    <details><summary><b>1.1.6.2 Game Promotion</b></summary>
         <ul>
-            <li> 1.1.7.2.1 Users should be able to see if a game is promoted or not</li>
+            <li> 1.1.6.2.1 Users should be able to see if a game is promoted or not</li>
         </ul>    
     </details>
 </blockquote></details>
 
-<details><summary> <b>1.1.8 Games</b></summary><blockquote>
+<details><summary><b>1.1.7 Games</b></summary><blockquote>
         <ul>
-            <li> 1.1.8.1 Users shall be able to filter games by their tags</li>
-            <li> 1.1.8.2 Users shall be able to search games by their name</li>
-            <li> 1.1.8.3 Users shall be able to report games</li>
-            <li> 1.1.8.4 Users shall be able to achieve game specific info about the game (player type/genre/production..) </li>
-            <li> 1.1.8.5 Users shall be able to see related achievements about the game </li>
+            <li> 1.1.7.1 Users shall be able to filter games by their tags</li>
+            <li> 1.1.7.2 Users shall be able to search games by their name</li>
+            <li> 1.1.7.3 Users shall be able to report games</li>
+            <li> 1.1.7.4 Users shall be able to achieve game specific info about the game (player type/genre/production..) </li>
+            <li> 1.1.7.5 Users shall be able to see related achievements about the game </li>
         </ul>
 </blockquote></details>
 
 
-<details><summary> <b>1.1.9 Admins</b> </summary><blockquote>
-    <details><summary> <b>1.1.9.1 Forum</b></summary>
+<details><summary><b>1.1.8 Admins</b> </summary><blockquote>
+    <details><summary><b>1.1.8.1 Forum</b></summary>
         <ul>
-            <li> 1.1.9.1.1 Admins shall be responsible of the moderation of forums</li>
+            <li> 1.1.8.1.1 Admins shall be responsible of the moderation of forums</li>
         </ul>
     </details>
-    <details><summary> <b>1.1.9.2 Game Review</b></summary>
+    <details><summary><b>1.1.8.2 Game Review</b></summary>
         <ul>
-            <li> 1.1.9.2.1 Admins shall be able to access reports about the reviews</li>
-            <li> 1.1.9.2.2 Admins shall be able to delete all reviews</li>
+            <li> 1.1.8.2.1 Admins shall be able to access reports about the reviews</li>
+            <li> 1.1.8.2.2 Admins shall be able to delete all reviews</li>
         </ul>
     </details>
-    <details><summary> <b>1.1.9.3 Games</b></summary>
+    <details><summary><b>1.1.8.3 Games</b></summary>
         <ul>
-            <li> 1.1.9.3.1 Admins shall be able to add games</li>
-            <li> 1.1.9.3.2 Admins shall be able to remove games</li>
-            <li> 1.1.9.3.3 Admins shall be able to add tags to a game</li>
-            <li> 1.1.9.3.4 Admins shall be able to access reports about the games</li>
-            <li> 1.1.9.3.5 Admins should be able edit all the games</li>
+            <li> 1.1.8.3.1 Admins shall be able to add games</li>
+            <li> 1.1.8.3.2 Admins shall be able to remove games</li>
+            <li> 1.1.8.3.3 Admins shall be able to add tags to a game</li>
+            <li> 1.1.8.3.4 Admins shall be able to access reports about the games</li>
+            <li> 1.1.8.3.5 Admins should be able edit all the games</li>
         </ul>
     </details>
-   <details><summary> <b>1.1.9.4 Tags</b></summary>
+   <details><summary><b>1.1.8.4 Tags</b></summary>
         <ul>
-            <li> 1.1.9.4.1 Admins shall be able to add tags</li>
-            <li> 1.1.9.4.2 Admins shall be able to update tags</li>
-            <li> 1.1.9.4.3 Admins shall be able to delete tags</li>
+            <li> 1.1.8.4.1 Admins shall be able to add tags</li>
+            <li> 1.1.8.4.2 Admins shall be able to update tags</li>
+            <li> 1.1.8.4.3 Admins shall be able to delete tags</li>
         </ul>
     </details>
     
