@@ -6,8 +6,7 @@
 
 ## Responsibilities
 
-Until this milestone, I've taken various responsibilities both in code and management related tasks. I've played significant role in determining the platform name and platform icons. I've attended meetings on redesigning requirements on domain specific elements and contributed to specification of our platform. Made couple of research on frontend technologies. On the coding side, I implemented various pages, such as the "Forgot Password" and "Change Password" pages. Additionally, implemented and incorporated essential layout elements like the top navigation bar, the sidebar and the footer on the web page. I've helped development of individual game pages.
-
+Between Milestone 1 and 2, I've got various responsibilities. Firstly, I implemented the review component, integrating essential functionalities such as edit, delete, and vote. Additionally, I implemented the posting of reviews and further enriched the user experience by incorporating sorting and filtering features in align with the specified requirements. After that, I moved on to the groups page. I added the groups along with the option to join and/or leave a group. I also added filters for game names, tags, membership policy to help users find what they're looking for. My other responsibility was to implement the edit profile section in the profile page which also had been completed in time. Upon implementation of the profile I also linked users' games and groups to the sidebar making it functional now. I also spent some time making the website look better, I played around with colors and fixed a few bugs before we hit the milestone.
 
 ## Main Contributions
 
@@ -51,7 +50,8 @@ PRs opened: [#897](https://github.com/bounswe/bounswe2023group5/pull/897), [#892
 
 PRs reviewed: [#478](https://github.com/bounswe/bounswe2023group5/pull/478) , [#563](https://github.com/bounswe/bounswe2023group5/pull/563) , [#576](https://github.com/bounswe/bounswe2023group5/pull/576) , [#581](https://github.com/bounswe/bounswe2023group5/pull/581)
 
-
+## Additional Information
+Reaching this milestone required a significant effort from both me and my team. I believe we've achieved remarkable progress in a relatively short period. I hope that this will be appreciated.
 
 
  
