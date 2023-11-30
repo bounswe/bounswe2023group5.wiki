@@ -86,24 +86,6 @@ Overall, I feel I was an active member of the projects development.
 <details><summary><h1>Milestone 2</h1></summary>
 <ul>
 
-# Responsibilities
-
-As a member of this group, I had various responsibilities. Those were:
-
-* Brainstorming and discussing domain specfic ideas: I had to focus on finding domain specific ideas for our project and discussing them with the product owner.
-* Updating the class diagram: I updated the class diagram to the latest revision of requirements,
-* Creating the initial setup for frontend: I created the initial "hello world" application with react, pnpm and vite.
-* Creating the AuthWrapper component: I created the Authwrapper component and a useAuth hook that streamlines the persistent token process.
-* Creating the colors.scss file: I made a color palette and turned it into a constants file to make it easier to use theme colors.
-* Creating the Game Details page: I participated in creating the individual game page
-
-Overall, I feel I was an active member of the projects development.
-
-# Contributions
-
-<details><summary><h2> Main Contributions</summary><blockquote>
-<details><summary>Code</summary>
-<ul>
 
 
 # Responsibilities
@@ -185,6 +167,7 @@ Overall, I believe my contributions were significant and impactful in the develo
 * I attended all the labs and contributed to lab reports
 </ul>
 </details>
+
 
 
 </ul>
