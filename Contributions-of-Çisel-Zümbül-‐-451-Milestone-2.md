@@ -22,6 +22,7 @@ For the main contribution tables below,
 | Description |  Issue | Output | Time Spent |
 | --- | --- | --- | --- |
 | Preparing The Presentation Slides For MS2  | [#908](https://github.com/bounswe/bounswe2023group5/issues/908) | [#908](https://github.com/bounswe/bounswe2023group5/issues/908) | 1hr|
+| Preparing The Report For Lab 6 | - | [#723](https://github.com/bounswe/bounswe2023group5/issues/723) | 2hrs|
 </ul>
 </details>
 
