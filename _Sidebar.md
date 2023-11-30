@@ -56,7 +56,7 @@
 <summary>Cmpe 451</summary>
 
 * [Milestone 1 report](https://github.com/bounswe/bounswe2023group5/wiki/CMPE-451-Milestone-1-Report) 
-
+* [Milestone 2 report](https://github.com/bounswe/bounswe2023group5/wiki/CMPE-451-Milestone-2-Report) 
 </details>
 
 ***
