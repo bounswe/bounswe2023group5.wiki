@@ -1,5 +1,8 @@
 ### Member: [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
 
+<details><summary><h1>Milestone 1</h1></summary>
+<ul>
+
 ### Responsibilities
 <p>As a member of the project team, I have contributed to various tasks related to the development of the project. My specific responsibilities for this year include:
 <ul>
@@ -141,3 +144,24 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 ### Additional Information
 I actively participated in backend/frontend synchronization meetings and explained the latest developments and future endpoint definitions on the backend side.
+
+</ul>
+</details>
+
+<details><summary><h1>Milestone 2</h1></summary>
+<ul>
+
+### Responsibilities
+<p>As a member of the project team, I have contributed to various tasks related to the development of the project. My specific responsibilities for this year include:
+<ul>
+<li>Participating in Weekly Discussions: I actively engaged in weekly discussions to gather information and insights on project-related topics, such as researching sources and tools for back-end development, deciding on the list of weekly note takers, and reviewing the project repository.</li>
+<li>Contributing to Documentation: I played a key role in documenting our project's progress by filling out lab reports and preparing evaluations of the status of deliverables and their impact on our project plan.</li>
+<li>Enhancing GitHub Issue Management: I improved our issue management process on GitHub by creating additional labels that describe which team works on corresponding issues, making it easier for our team to track and prioritize tasks.</li>
+<li>Implementing Back-end Features: I actively worked on implementing key back-end features, such as change password endpoints, authorization middleware, and CI/CD integration for the back end of our project.</li>
+<li>Contributing to Pull Requests: I opened several pull requests related to back-end development, including implementing password change endpoints for the forgot case, adding authorization logic, and updating the CORS configuration with the frontend URL. I also added unit tests for the user service to ensure the quality of our codebase.</li>
+</ul>
+
+Overall, I have contributed equally to the team's efforts, working on various tasks to ensure the project's success.</p>
+
+</ul>
+</details>
