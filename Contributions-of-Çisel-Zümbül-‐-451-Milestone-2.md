@@ -41,7 +41,7 @@ For the main contribution tables below,
 | Description |  Issue | Output | Time Spent |
 | --- | --- | --- | --- | 
 |Creating Review Component  | [#644](https://github.com/bounswe/bounswe2023group5/issues/644) | [#677](https://github.com/bounswe/bounswe2023group5/pull/677) |5hrs|
-| Adding Reviews to Individual Game Page| [#621](https://github.com/bounswe/bounswe2023group5/issues/621) | #677](https://github.com/bounswe/bounswe2023group5/pull/677) |1hr30mins|
+| Adding Reviews to Individual Game Page| [#621](https://github.com/bounswe/bounswe2023group5/issues/621) | [#677](https://github.com/bounswe/bounswe2023group5/pull/677) |1hr30mins|
 | Implementing Review Posting | [#632](https://github.com/bounswe/bounswe2023group5/issues/632)| [#677](https://github.com/bounswe/bounswe2023group5/issues/677) | 4hrs|
 | Implementing Filters And Sort of Reviews | [#692](https://github.com/bounswe/bounswe2023group5/issues/692) | [#736](https://github.com/bounswe/bounswe2023group5/pull/736)| 3hrs |
 | Implementing Review Reporting |  [#713](https://github.com/bounswe/bounswe2023group5/issues/713) | [#736](https://github.com/bounswe/bounswe2023group5/pull/736) | 30mins |
