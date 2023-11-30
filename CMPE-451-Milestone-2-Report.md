@@ -157,10 +157,13 @@
 #### 5.2.4 Version Control
 
 
-## 6. Requirements Addressed In This Milestone
+### 9. The status of the features in your software making use of the annotation technology.
+As of now, unfortunately we don’t have any feature that is making use of the annotations. Despite assigning research tasks on annotations to a couple of teammates for last two weeks, we couldn’t find time to delve deeper on the subject. This was mainly due to our focus on developing the core functionalities of the platform.
 
+### 10. Your plans for implementing functionalities associated with annotations 
+Regarding our plans for implementing functionalities associated with annotations, our first step involves dedicating time to understand annotations. We’re going to achieve this by studying the Web Annotation Data Model and reviewing relevant examples. Once we are comfortable with the annotations and we can agree upon a common approach we’re going to proceed with their implementation and integration into both our games and posts. Later we can utilize these annotations to strengthen links between different games, calculating similarities.
 
-## 7. Individual Contributions
+## 11. Individual Contributions
 
 - [Ali Başaran]()
 
@@ -172,7 +175,7 @@
 
 - [Can Uzduran]()
 
-- [Çisel Zümbül]()
+- [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-%C3%87isel-Z%C3%BCmb%C3%BCl-%E2%80%90-451-Milestone-2)
 
 - [Deniz Ünal]()
 
