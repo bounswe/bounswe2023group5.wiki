@@ -189,7 +189,7 @@ Regarding our plans for implementing functionalities associated with annotations
 
 ## 11. Individual Contributions
 
-- [Ali Başaran]()
+- [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ali-Başaran-‐-451-Milestone-2)
 
 - [Alperen Bırçak]()
 
