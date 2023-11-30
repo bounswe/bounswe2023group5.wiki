@@ -50,6 +50,53 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 </ul>
 </details>
+<details><summary>Week 5</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Forum Comment Functionality Implementation - MOBILE | Feature| [#648](https://github.com/bounswe/bounswe2023group5/issues/648) | 3 hours |
+| Adding Review to Individual Game Page - MOBILE | Feature| [#649](https://github.com/bounswe/bounswe2023group5/issues/649) | 3 hours |
+
+</ul>
+</details>
+<details><summary>Week 6</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Restructuring Project Folder Layout - MOBILE | Enhancement | [#699](https://github.com/bounswe/bounswe2023group5/issues/699) | 1 hour |
+| Finalizing Endpoint Connections for Comment Functionality - MOBILE | Enhancement | [#700](https://github.com/bounswe/bounswe2023group5/issues/700) | 2 hours |
+| Verifying and Implementing Remaining Endpoint Connections for User Controller - MOBILE | Enhancement | [#701](https://github.com/bounswe/bounswe2023group5/issues/701) | 2 hours |
+| Annotation Research - MOBILE | Research | [#702](https://github.com/bounswe/bounswe2023group5/issues/702) | 2 hours |
+
+</ul>
+</details>
+<details><summary>Week 7</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent
+| --- | --- | --- | --- |
+| Create Post Page - MOBILE | Feature | [#796](https://github.com/bounswe/bounswe2023group5/issues/796) | 4 hours |
+| Modifying Review Page with Agreed UI Design Decisions - MOBILE | Feature | [#797](https://github.com/bounswe/bounswe2023group5/issues/797) | 2 hours |
+
+
+</ul>
+</details>
+
+## Pull Requests
+
+<details><summary><h3> Created </h3> </summary>
+
+| Title | PR |
+| --- | --- |
+| Mobile forget password & main layout | [#490](https://github.com/bounswe/bounswe2023group5/pull/490) |
+| Mobile games page | [#587](https://github.com/bounswe/bounswe2023group5/pull/587) |
+| Created comment controllers | [#687](https://github.com/bounswe/bounswe2023group5/pull/687) |
+| Created Review Controllers | [#688](https://github.com/bounswe/bounswe2023group5/pull/688) |
+| Created UserActions & Modified UserController & DeleteAccount | [#773](https://github.com/bounswe/bounswe2023group5/pull/773) |
+| Modified CommentController & ForumPostComments | [#774](https://github.com/bounswe/bounswe2023group5/pull/774) |
+</details>
 
 ### Management Related Significant Issues:
 I have following issues related to management
