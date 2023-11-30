@@ -87,7 +87,6 @@ Overall, I feel I was an active member of the projects development.
 <ul>
 
 
-
 # Responsibilities
 
 
@@ -167,7 +166,6 @@ Overall, I believe my contributions were significant and impactful in the develo
 * I attended all the labs and contributed to lab reports
 </ul>
 </details>
-
 
 
 </ul>
