@@ -1,3 +1,5 @@
+<details><summary><h1>Milestone 1</h1></summary>
+<ul>
 
 # Responsibilities
 
@@ -76,6 +78,114 @@ Overall, I feel I was an active member of the projects development.
 
 * I attended all the labs and contributed to lab reports
 * I helpoed organize the frontend / backend communication plan
+
+</ul>
+</details>
+</ul>
+</details>
+<details><summary><h1>Milestone 2</h1></summary>
+<ul>
+
+# Responsibilities
+
+As a member of this group, I had various responsibilities. Those were:
+
+* Brainstorming and discussing domain specfic ideas: I had to focus on finding domain specific ideas for our project and discussing them with the product owner.
+* Updating the class diagram: I updated the class diagram to the latest revision of requirements,
+* Creating the initial setup for frontend: I created the initial "hello world" application with react, pnpm and vite.
+* Creating the AuthWrapper component: I created the Authwrapper component and a useAuth hook that streamlines the persistent token process.
+* Creating the colors.scss file: I made a color palette and turned it into a constants file to make it easier to use theme colors.
+* Creating the Game Details page: I participated in creating the individual game page
+
+Overall, I feel I was an active member of the projects development.
+
+# Contributions
+
+<details><summary><h2> Main Contributions</summary><blockquote>
+<details><summary>Code</summary>
+<ul>
+
+
+# Responsibilities
+
+
+As a member of this team, I had various responsibilities, which included:
+
+- **Forum Feature Development:** Implementing key components like the forum post component, web page, and post creation page, focusing on functionality and user experience.
+- **Group Detail Web Page Creation:** Developing the Group Detail Web Page with attention to layout, design, and interactive elements.
+- **Advanced Forum Functionalities:** Implementing filters, search, and sort functionalities for forum posts to enhance user experience.
+- **Reporting and Enhancement:** Creating the post reporting feature and enhancing the forum post page for a safe and user-friendly environment.
+- **Integration of Achievement Components:** Integrating achievement components into forum posts and user profiles for an interactive and rewarding experience.
+- **Profile Page Development:** Playing a key role in the development of the Profile Page, focusing on user interface and functionality.
+- **Milestone Presentations:** I took an active role in planning and participating in the milestone presentations.
+
+Overall, I believe my contributions were significant and impactful in the development of the project.
+
+
+# Contributions
+
+<details><summary><h2> Main Contributions</summary><blockquote>
+<details><summary>Code</summary>
+<ul>
+
+| Description                                   | Type of Work | Issue | Time Spent |
+| --------------------------------------------- | ------------ | ----- | ---------- |
+| Forum Post Component Implementation           | feature      | #626  | 4hrs          |
+| Forum Web Page Development                    | feature      | #629  | 4hrs          |
+| Forum Post Creation Web Page Creation         | feature      | #636  | 3hrs          |
+| Group Detail Web Page Implementation          | feature      | #693  | 2hrs          |
+| Implementing Filters, Search and Sort of Forum Posts | feature      | #695  | 2hrs          |
+| Implementing Post Reporting Feature           | feature      | #721  | 1hrs          |
+| Forum Post Page Enhancement                   | feature      | #738  | 3hrs          |
+| Integrate Achievement Component to Posts      | feature      | #776  | 1hrs          |
+| Integrate Achievement Component to Profile    | feature      | #779  | 1hrs          |
+| Profile Page Implementation                   | feature      | #780  | 4hrs          |
+| Resolving Pnpm Build Error                    | bugfix       | #808  | 30min          |
+
+</ul>
+</details>
+
+<details><summary>Management</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Meeting for Milestone 2 planning | meeting | - | 1 hours |
+| Writing the testingn plan for frontend | documentation | #795 | 1 hours |
+
+
+
+</ul>
+</details>
+</blockquote></details>
+
+<details><summary>Pull Requests</summary>
+<ul>
+
+| Description                              | Type of Work | PR    | Time Spent |
+| ---------------------------------------- | ------------ | ----- | ---------- |
+| Frontend Development for Forum           | feature      | #676  | 4hrs         |
+| Frontend Forum Improvements              | feature      | #757  | 2hrs          |
+| Frontend Development for Group Detail    | feature      | #760  | 3hrs         |
+| Frontend Implementation of Forum Report  | feature      | #761  | 1hrs         |
+| Frontend Cleanup: Remove Unused Imports  | maintenance  | #809  | 30min         |
+| Adjustments to ESLint Rules              | maintenance  | #819  | 30min         |
+| Frontend Post Image Implementation       | feature      | #862  | 2hrs         |
+| Frontend Profile Page Development        | feature      | #865  | 3hrs         |
+| Frontend Integration of Achievement to Post | feature      | #876  | 1hrs         |
+| Frontend Profile Achievements Integration | feature      | #880  | 1hrs         |
+
+
+</ul>
+</details>
+
+<details><summary>Additional Information</summary>
+<ul>
+
+* I attended all the labs and contributed to lab reports
+</ul>
+</details>
+
 
 </ul>
 </details>
