@@ -37,7 +37,7 @@
    - [3.2 Frontend](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
    - [3.3 Backend](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
    - [3.4 Mobile](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
-- [4. List and status of deliverables.](#4-evaluation-of-the-status-of-deliverables-and-its-impact-on-our-project-plan-reflection)
+- [4. List and status of deliverables.](#4-List-and-Status-of-Deliverables)
 - [5. Progress according to requirements](#5-evaluation-of-tools-and-processes-used-to-manage-the-project)
 - [6. API endpoints ](#6-requirements-addressed-in-this-milestone)
 - [7. Generated unit test reports](#7-individual-contributions)
