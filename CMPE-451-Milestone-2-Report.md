@@ -1,4 +1,4 @@
-# CMPE 451 Milestone 1 Report (Group 5)
+# CMPE 451 Milestone 2 Report (Group 5)
 ### Contributors
 
 - [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Ali-Başaran)
@@ -31,24 +31,20 @@
 - [Table Of Contents](#table-of-contents)
 - [1. Executive Summary](#1-executive-summary)
   - [1.1 Summary of the Project Status](#1-executive-summary)
-  - [1.2 Changes That are Planned for Moving Forward](#1-executive-summary)
 - [2. Customer Feedback and Reflections](#2-a-summary-of-the-customer-feedback-and-reflections)
-- [3. List and Status of Deliverables](#3-list-and-status-of-deliverables)
-- [4. Evaluation of the Status of Deliverables and its Impact on Our Project Plan (Reflection)](#4-evaluation-of-the-status-of-deliverables-and-its-impact-on-our-project-plan-reflection)
-- [5. Evaluation of Tools and Processes](#5-evaluation-of-tools-and-processes-used-to-manage-the-project)
-  - [5.1 Evaluation of Tools](#51-evaluation-of-tools)
-  - [5.2 Evaluation of Processes](#52-evaluation-of-processes)
-- [6. Requirements Addressed In This Milestone](#6-requirements-addressed-in-this-milestone)
-- [7. Individual Contributions](#7-individual-contributions)
-- [8. Deliverables](#8-deliverables)
-  - [8.1 Requirements](#81-requirements)
-    - [8.1.1 Software Requirement Specification](#811-software-requirement-specification)
-    - [8.1.2 Mockups](#812-mockups)
-    - [8.1.3 Scenarios](#813-scenarios)
-  - [8.2 Software design documents in UML](#82-software-design-documents-in-uml)
-  - [8.3 Project plan, RAM and Communication Plan](#83-project-plan-ram-and-communication-plan)
-  - [8.4 Weekly Reports and Additional Meeting Notes](#84-weekly-reports)
-  - [8.5 Pre-Release Version of Software](#85-pre-release-of-software)
+- [3. Changes has made since Milestone 1 or planned for the future to improve the development.](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
+   - [3.1 General](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
+   - [3.2 Frontend](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
+   - [3.3 Backend](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
+   - [3.4 Mobile](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
+- [4. List and status of deliverables.](#4-evaluation-of-the-status-of-deliverables-and-its-impact-on-our-project-plan-reflection)
+- [5. Progress according to requirements](#5-evaluation-of-tools-and-processes-used-to-manage-the-project)
+- [6. API endpoints ](#6-requirements-addressed-in-this-milestone)
+- [7. Generated unit test reports](#7-individual-contributions)
+- [8. The general test plan for the project](#8-deliverables)
+- [9. The status of the features in your software making use of the annotation technology.](#9-deliverables)
+- [10. The general test plan for the project](#10-deliverables)
+- [11. Plans for implementing functionalities associated with annotations.](#11-deliverables)
 
 ## 1. Executive Summary
 ### 1.1 Summary of the Project Status
@@ -63,16 +59,44 @@
 
    In summary, we've successfully achieved the envisioned stage of development for our platform.
 
-### 1.2 Changes That are Planned for Moving Forward
+
+
+## 2. Customer Feedback and Reflections
+
+
+## 3. Changes has made since Milestone 1 or planned for the future to improve the development.
+
+### 3.1 General
+- **Avatar Feature:**
+We have realized that there is a difference in interpretation between our own understanding and Suzan Hoca's, regarding the avatar feature. Therefore, in the upcoming days, through discussions with Professor Suzan, we may change the avatar feature.
+
+- **Admins capabilities:**
+As we discussed in the second milestone presentation there may be some changes regarding to the capabilities of admin. For example 
+in the future, game creation may not be limited just to admins; regular users could also have a capability to create games or do some other stuffs.
+
+### 3.2 Frontend
+- **Snapshot Test:**
+In the future we want to add snapshot tests to ensure the consistency and robustness of our code. Basically snapshot tests are used for deciding whether the components are affected in the expected way or not from the changes in the code. With these addition we are expecting to find the UI error more easily.
+- **UI Similarity with Mobile:**
+After the first milestone we got a feedback from Suzan Hoca about the non-similarities between frontend and mobile UI. So according to that feedback, now before implementing a feature, we come together with mobile team and talk about the UI to be a consistency. Now our designs look more similar and coherent.
+- **Considering the Reviews:**
+After the first milestone we got a lot of reviews about the frontend part. Because we had a chance to see those reviews a little bit late(closer to milestone 2), we could not find a time to make some changes according to that. However, after the second milestone we are planning to make some changes especially for the register and login page. Also there may be some changes in the color of the UI.
+
+### 3.3 Backend
+
+### 3.4 Mobile
+
+- **Branch Naming Consistency:**
+Aligned with the broader development team strategy, the mobile team has revised its branch naming conventions to foster synchronization across all teams. Now utilizing a format like "mobile/group-controller," this modification enhances clarity and coherence in collaborative development efforts.
+- **Folder Structure Optimization:**
+To streamline organization and enhance project maintainability, the mobile team has reconfigured the folder structure. Controllers are now consolidated within a dedicated folder. Furthermore, related files have been grouped together within specific folders, promoting a cohesive and accessible codebase. The placement of the utilities folder within another utilities folder ensures a more organized and hierarchical structure.
+- **UI Harmony with Frontend:**
+Recognizing the importance of a unified user experience, the mobile team has prioritized aligning the mobile UI with the frontend UI. This involves maintaining consistency in color schemes, button styles, font choices, and other visual elements.
 
 
 
-## 2. A summary of the customer feedback and reflections
 
-
-
-
-## 3. List and Status of Deliverables
+## 4. List and Status of Deliverables
 | Deliverable Name | Delivery Status | Due Date | Delivery Date |
 | --- | --- | --- | --- |
 
