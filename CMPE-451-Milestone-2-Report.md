@@ -53,7 +53,15 @@
 ## 1. Executive Summary
 ### 1.1 Summary of the Project Status
 
+   By our second milestone, we successfully implemented several essential features on our game review platform. Initially, we segregated our user base into two categories: basic users and administrators. Administrators possess the capability to create, update, and delete games. We introduced group forums and commenting functionalities, fostering a dynamic social environment where users engage in discussions about games.
 
+   One of our pivotal features is the group creation tool, empowering users to form their own groups. Within these groups, members can communicate via dedicated group forums. Additionally, we implemented a voting mechanism for written comments, allowing users to sort comments based on their popularity through votes.
+
+   Furthermore, administrators can boost user engagement by introducing tags and achievements for games, groups, and comments. Tags serve as an organizational tool, categorizing content and enabling users to efficiently filter their searches.
+
+   The Achievement feature was designed to instill a sense of progress among users and enhance their interaction with the platform. To showcase these achievements, we developed individual profile pages for each user. Within these profiles, users can access information about their achievements, recent activities, and customize their usernames and profile photos.
+
+   In summary, we've successfully achieved the envisioned stage of development for our platform.
 
 ### 1.2 Changes That are Planned for Moving Forward
 
