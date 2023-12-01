@@ -106,6 +106,12 @@ After the first milestone we got a feedback from Suzan Hoca about the non-simila
 After the first milestone we got a lot of reviews about the frontend part. Because we had a chance to see those reviews a little bit late(closer to milestone 2), we could not find a time to make some changes according to that. However, after the second milestone we are planning to make some changes especially for the register and login page. Also there may be some changes in the color of the UI.
 
 ### 3.3 Backend
+- **Added CI/CD:**
+Even though the implementation has started before the first milestone and the code was already written, the CI/CD only started functioning after first milestone. This made out deployment much more effective. As we didn't need as much time deploying changes manually to our AWS server, we had more time to write code. Also since it runs the unit tests while deploying we were able to be aware of the problems earlier and didn't require to run our unit tests by hand which also consumes time. In addition to that, CI/CD for backend also helped other teams. As we could deploy our changes to server earlier, they had more time to implement the front/mobile side of the functionalities we have implemented.
+- **Convention of Populating Fields:**
+We have started to populate the objects in our backends. This made it easier for front and mobile teams to access the fields of entities and accelerated their progress. It also helped us because before the milestone 1 we had to go back and change the api if some new feature needed a populated field which we didn't populate before. These changes consumed our time and sometimes broke the connections between backend and front/mobile, which resulted in a lot of bugs. By populating them initially, we no longer require to go back to API and make these changes that causes a lot of problems.
+- **Increased Communication:**
+We have started to communicate with other teams more actively before implementing our APIs to make sure everybody is on the same page. Previously we had some misunderstandings between some of our members which resulted in more work to do and features running late. Now we are more careful about details and we are making sure there will be no misunderstandings.
 
 ### 3.4 Mobile
 
