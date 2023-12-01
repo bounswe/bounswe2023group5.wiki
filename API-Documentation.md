@@ -149,11 +149,29 @@ true
 true
 ```
 * Add moderator (api/group/add-moderator)
+```json
+true
+```
 * Review application (api/group/review-application)
+```json
+true
+```
 * Leave group (api/group/leave)
+```json
+true
+```
 * Join group (api/group/join)
+```json
+true
+```
 * Create group (api/group/create)
+```json
+true
+```
 * Apply to group (api/group/apply)
+```json
+true
+```
 * Add tag (api/group/add-tag)
 * List aplications (api/group/list-applications)
 * Get group (api/group/get)
