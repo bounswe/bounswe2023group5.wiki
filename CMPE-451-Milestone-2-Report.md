@@ -32,7 +32,7 @@
 - [1. Executive Summary](#1-executive-summary)
   - [1.1 Summary of the Project Status](#11-summary-of-the-project-status)
 - [2. Customer Feedback and Reflections](#2-customer-feedback-and-reflections)
-- [3. Changes has made since Milestone 1 or planned for the future to improve the development.](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
+- [3. Development-Related Changes Made Since Milestone 1 Or Planned For The Future](#3-development-related-changes-made-since-milestone-1-or-planned-for-the-future)
    - [3.1 General](#31-general)
    - [3.2 Frontend](#32-frontend)
    - [3.3 Backend](#33-backend)
@@ -45,8 +45,8 @@
    - [8.1 Backend](#81-backend)
    - [8.2 Frontend](#82-front-end)
    - [8.3 Mobile](#83-mobile)
-- [9. The status of the features in your software making use of the annotation technology.](#9-The-status-of-the-features-in-your-software-making-use-of-the-annotation-technology)
-- [10. Plans for implementing functionalities associated with annotations.](#10-Your-plans-for-implementing-functionalities-associated-with-annotations)
+- [9. Status Of The Features Making Use Of The Annotation Technology](#9-status-of-the-features-making-use-of-the-annotation-technology)
+- [10. Plans For Implementing Annotation-Related Functionalities](#10-plans-for-implementing-annotation-related-functionalities)
 - [11. Individiual Contibutions](#11-Individual-Contributions)
 
 ## 1. Executive Summary
@@ -90,7 +90,7 @@ In Milestone 2, we continued to make progress on addressing customer feedback an
 
 In conclusion, Milestone 2 has been instrumental in addressing some of the feedback from our previous milestone and identifying new areas for improvement. We remain committed to refining our project based on customer feedback and continuously working towards a more robust and user-centric application. Customer feedback is very valuable to us, and we appreciate customer's ongoing support and collaboration as we strive to deliver an exceptional product.
 
-## 3. Changes has made since Milestone 1 or planned for the future to improve the development.
+## 3. Development-Related Changes Made Since Milestone 1 Or Planned For The Future
 
 ### 3.1 General
 - **Avatar Feature:**
@@ -1106,10 +1106,12 @@ In the days leading to the milestone, the functionalities of the mobile part of 
 
 
 
-## 9. The status of the features in your software making use of the annotation technology.
+## 9. Status Of The Features Making Use Of The Annotation Technology
+
 As of now, unfortunately we don’t have any feature that is making use of the annotations. Despite assigning research tasks on annotations to a couple of teammates for last two weeks, we couldn’t find time to delve deeper on the subject. This was mainly due to our focus on developing the core functionalities of the platform.
 
-## 10. Your plans for implementing functionalities associated with annotations 
+## 10. Plans For Implementing Annotation-Related Functionalities
+
 Regarding our plans for implementing functionalities associated with annotations, our first step involves dedicating time to understand annotations. We’re going to achieve this by studying the Web Annotation Data Model and reviewing relevant examples. Once we are comfortable with the annotations and we can agree upon a common approach we’re going to proceed with their implementation and integration into both our games and posts. Later we can utilize these annotations to strengthen links between different games, calculating similarities.
 
 ## 11. Individual Contributions
