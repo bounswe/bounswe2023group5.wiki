@@ -43,8 +43,8 @@
 - [7. Generated unit test reports](#7-Generated-Unit-Test-Reports)
 - [8. The general test plan for the project](#8-general-test-plan-for-the-project)
 - [9. The status of the features in your software making use of the annotation technology.](#9-The-status-of-the-features-in-your-software-making-use-of-the-annotation-technology.)
-- [10. The general test plan for the project](#10-Your-plans-for-implementing-functionalities-associated-with-annotations)
-- [11. Plans for implementing functionalities associated with annotations.](#11-deliverables)
+- [10. Plans for implementing functionalities associated with annotations.](#10-Your-plans-for-implementing-functionalities-associated-with-annotations)
+- [11. Individiual Contibutions](#11-Individual-Contributions)
 
 ## 1. Executive Summary
 ### 1.1 Summary of the Project Status
