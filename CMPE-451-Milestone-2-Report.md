@@ -217,7 +217,395 @@ Abbreviations:
 | 2.5 | Accessibility | C | C | C ||
 | 2.6 | Standards | NS | NS | NS ||
 
+### 7. Generated Unit Test Reports
 
+<blockquote>
+<details><summary><h4>Forum Service</h4></summary>
+
+<details><summary><h4> 1. banUser Method Tests:</h4></summary>
+
+**Test Case 1: banUser_SuccessfullyBanned**
+<blockquote>
+<ul>
+<li>Functionality Tested: Banning a user in a forum successfully.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Forum exists, user exists in the forum, and banning is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The user should be successfully banned in the specified forum.</li>
+</ul>
+</blockquote>
+
+**Test Case 2: banUser_ForumNotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the specified forum doesn't exist.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Forum does not exist.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+<details>
+  <summary><h4> 2. unbanUser Method Tests:</h4></summary>
+
+**Test Case 3: unbanUser_SuccessfullyUnbanned**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Unbanning a user in a forum.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Forum exists, user is banned in the forum, and unbanning is successful.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: The user should be successfully unbanned in the specified forum.</li>
+  </ul>
+</blockquote>
+
+**Test Case 4: unbanUser_ForumNotFound**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the specified forum doesn't exist.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Forum does not exist.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+  </ul>
+</blockquote>
+</details>
+</details>
+
+<details><summary><h4>Group Service</h4></summary>
+
+<details><summary><h4> 1. createGroup Method Tests:</h4></summary>
+
+**Test Case 1: createGroup_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Creating a group.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Group title is unique.</li>
+    <li>Tags exist and are associated with the group.</li>
+    <li>Game exists and is associated with the group.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The group should be successfully created with the specified details.</li>
+</ul>
+</blockquote>
+
+**Test Case 2: createGroup_GroupWithTitleExists_ThrowsBadRequestException**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the group title already exists.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Group with the same title already exists.</li>
+  </ul>
+</li>
+<li>Expected Outcome: BadRequestException should be thrown.</li>
+</ul>
+</blockquote>
+
+**Test Case 3: createGroup_TagNotFound_ThrowsResourceNotFoundException**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when a specified tag is not found.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Tag specified in the request is not found.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 2. getAllGroups Method Tests:</h4></summary>
+
+**Test Case 4: testGetAllGroups**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Retrieving all groups based on filter criteria.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Filter by title, sort by creation date, descending order, excluding deleted groups.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: List of groups should be retrieved based on the specified filter.</li>
+  </ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 3. getGroupById Method Tests:</h4></summary>
+
+**Test Case 5: testGetGroupById**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Retrieving detailed information about a group by its ID.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group ID exists, user is a member, and user has a profile.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: Detailed information about the group should be retrieved.</li>
+  </ul>
+</blockquote>
+
+**Test Case 6: testGetGroupByIdNotFound**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the specified group ID is not found.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID does not exist.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+  </ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 4. deleteGroup Method Tests:</h4></summary>
+
+
+
+**Test Case 7: testDeleteGroupByTitle**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Deleting a group by its title.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified title exists.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: The group should be successfully deleted.</li>
+  </ul>
+</blockquote>
+
+**Test Case 8: testDeleteGroupNotFound**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the specified group is not found.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified title does not exist.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+  </ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 5. updateGroup Method Tests:</h4></summary>
+
+**Test Case 9: testUpdateGroup**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Updating details of a group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID exists.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: The group details should be successfully updated.</li>
+  </ul>
+</blockquote>
+
+**Test Case 10: testUpdateGroupNotFound**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the specified group is not found.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID does not exist.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+  </ul>
+</blockquote>
+
+**Test Case 11: testUpdateGroupInvalidQuota**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the new quota is invalid.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Quota is less than the current number of members.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: BadRequestException should be thrown.</li>
+  </ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 6. joinGroup Method Tests:</h4></summary>
+
+**Test Case 12: testJoinGroup_Success**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Joining a public group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID is public.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: User should successfully join the group.</li>
+  </ul>
+</blockquote>
+
+**Test Case 13: testJoinPrivateGroup**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when attempting to join a private group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID is private.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: BadRequestException should be thrown.</li>
+  </ul>
+</blockquote>
+
+**Test Case 14: testJoinFullGroup**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when attempting to join a full group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID has reached its quota.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: BadRequestException should be thrown.</li>
+  </ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 7. leaveGroup Method Tests:</h4></summary>
+
+**Test Case 15: testLeaveGroup_Success**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Leaving a group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>User is a member of the group.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: User should successfully leave the group.</li>
+  </ul>
+</blockquote>
+
+**Test Case 16: testLeaveGroupNotFound**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the specified group ID is not found.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID does not exist.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+  </ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 8. applyGroup Method Tests:</h4></summary>
+<blockquote>
+
+**Test Case 17: testApplyGroup**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Applying to join a group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID is private.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: User should successfully apply to join the group.</li>
+  </ul>
+</blockquote>
+
+**Test Case 18: testApplyGroupNotFound**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the specified group ID is not found.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID does not exist.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+  </ul>
+</blockquote>
+
+**Test Case 19: testApplyGroupPublicGroup**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when attempting to apply to join a public group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Group with the specified ID is public.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: BadRequestException should be thrown.</li>
+  </ul>
+</blockquote>
+
+**Test Case 20: testApplyGroupAlreadyMember**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the user is already a member of the group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>User is already a member of the group.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: BadRequestException should be thrown.</li>
+  </ul>
+</blockquote>
+
+**Test Case 21: testApplyGroupBannedMember**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the user is banned from the group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>User is banned from the group.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: BadRequestException should be thrown.</li>
+  </ul>
+</blockquote>
+
+**Test Case 22: testApplyGroupPendingRequest**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the user already has a pending application for the group.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>User already has a pending application for the group.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: BadRequestException should be thrown.</li>
+  </ul>
+</blockquote>
+</details>
+</details>
+</blockquote>
 
 
 
