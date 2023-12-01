@@ -221,10 +221,22 @@ Abbreviations:
 
 
 
-### 8. General Test Plan For The Project
+## 8. General Test Plan For The Project
 
-#### 8.1 Backend
+### 8.1 Backend
 The testing plan for the backend part of the project involves different tests to make sure functionality and reliability of the project. JUnit is used for checking individual parts, which means each piece of the project is tested by itself to ensure it performs the way it's supposed to. These tests cover a wide range of scenarios and ensure that each service method behaves as expected under the various inputs provided. Additionally, we use mock data to create pretend information, allowing us to simulate various situations and conditions in unit tests. This helps us see how our project handles different scenarios, ensuring it responds appropriately even before real data is involved. Using mock data also prevents changes to normal data for testing. Postman and Swagger are used to test how different parts of our project communicate with each other. It helps us make sure that data flows smoothly between components, and our API functions correctly. Also, our testing practices extend to database interactions. This involves the execution of tests to confirm that any changes made through the application are accurately reflected in the database, thus preserving data integrity. To further enhance our development process, we actively seek and incorporate feedback from the front-end and mobile teams. This iterative feedback loop allows us to adapt and refine our implementation of endpoints and service methods, ensuring that our backend code remains responsive to the evolving needs and expectations of our collaborative development environment.
+
+### 8.2 Front-End
+
+The front-end testing plan consists of two types of manual testing to ensure code functionality. Each of these testing phases plays an important role. Pre-Merge Testing focuses on individual features, while Pre-Presentation Testing ensures the collective functioning of all features in a realistic scenario, similar to a final quality assurance before showcasing the product.
+
+#### 8.2.1 Pre-Merge Testing
+  
+When reviewing a pull request (PR), the reviewer downloads the code to their own computer to run it. The main purpose of this is to check if the PR fixes the problems or adds the new features it's supposed to. If the reviewer finds any bugs or problems, they stop the process of adding the code to the main branch. These issues need to be sorted out first before the code can be merged.
+
+#### 8.2.2 Pre-Presentation Testing
+
+This testing is planned one or two days before important milestone presentations. It includes a thorough check of all the features that will be shown during the presentation. If bugs are found, they are treated as urgent. The developer who knows the most about the affected feature is quickly told about the problem. The goal is to fix these issues quickly so that the presentation goes smoothly.
 
 
 
