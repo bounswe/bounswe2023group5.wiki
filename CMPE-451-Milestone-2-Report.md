@@ -39,7 +39,7 @@
    - [3.4 Mobile](#34-mobile)
 - [4. List and status of deliverables.](#4-List-and-Status-of-Deliverables)
 - [5. Progress according to requirements](#5-progress-according-to-requirements)
-- [6. API endpoints ](#6-requirements-addressed-in-this-milestone)
+- [6. API endpoints ](#6-api-endpoints)
 - [7. Generated unit test reports](#7-Generated-Unit-Test-Reports)
 - [8. The general test plan for the project](#8-general-test-plan-for-the-project)
    - [8.1 Backend](#81-backend)
