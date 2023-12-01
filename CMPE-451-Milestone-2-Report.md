@@ -40,10 +40,10 @@
 - [4. List and status of deliverables.](#4-List-and-Status-of-Deliverables)
 - [5. Progress according to requirements](#5-progress-according-to-requirements)
 - [6. API endpoints ](#6-requirements-addressed-in-this-milestone)
-- [7. Generated unit test reports](#7-individual-contributions)
+- [7. Generated unit test reports](#7-Generated-Unit-Test-Reports)
 - [8. The general test plan for the project](#8-general-test-plan-for-the-project)
-- [9. The status of the features in your software making use of the annotation technology.](#9-deliverables)
-- [10. The general test plan for the project](#10-deliverables)
+- [9. The status of the features in your software making use of the annotation technology.](#9-The-status-of-the-features-in-your-software-making-use-of-the-annotation-technology.)
+- [10. The general test plan for the project](#10-Your-plans-for-implementing-functionalities-associated-with-annotations)
 - [11. Plans for implementing functionalities associated with annotations.](#11-deliverables)
 
 ## 1. Executive Summary
