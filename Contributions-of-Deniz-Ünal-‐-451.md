@@ -2,6 +2,7 @@
 
 <details><summary><h1>Milestone 1</h1></summary>
 <ul> 
+
 ### Responsibilities
 I had various responsibilities until the first milestone. Some of those were:
 
