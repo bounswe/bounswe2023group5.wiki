@@ -126,7 +126,17 @@ I have various management related contributions to the project but I believe tha
 
 | Title | PR |
 | --- | --- |
-
+|Create Game script implemented|[#722](https://github.com/bounswe/bounswe2023group5/pull/722)
+|Created Groups Page|[#824](https://github.com/bounswe/bounswe2023group5/pull/824)
+|Mobile group page|[#883](https://github.com/bounswe/bounswe2023group5/pull/883)
+|Mobile modify game page and groups page|[#902](https://github.com/bounswe/bounswe2023group5/pull/902)
+|Mobile forum page|[#691](https://github.com/bounswe/bounswe2023group5/pull/691)
+|Reviewed and edited controllers|[#726](https://github.com/bounswe/bounswe2023group5/pull/726)
+|Mobile/game controller endpoints|[#737](https://github.com/bounswe/bounswe2023group5/pull/737)
+|Mobile/game controller endpoints|[#737](https://github.com/bounswe/bounswe2023group5/pull/737)
+|Mobile/game controller endpoints|[#737](https://github.com/bounswe/bounswe2023group5/pull/737)
+|Mobile/game controller endpoints|[#737](https://github.com/bounswe/bounswe2023group5/pull/737)
+|Mobile/game controller endpoints|[#737](https://github.com/bounswe/bounswe2023group5/pull/737)
 
 </details>
 
