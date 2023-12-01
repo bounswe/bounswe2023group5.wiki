@@ -38,7 +38,7 @@
    - [3.3 Backend](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
    - [3.4 Mobile](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
 - [4. List and status of deliverables.](#4-List-and-Status-of-Deliverables)
-- [5. Progress according to requirements](#5-evaluation-of-tools-and-processes-used-to-manage-the-project)
+- [5. Progress according to requirements](#5-progress-according-to-requirements)
 - [6. API endpoints ](#6-requirements-addressed-in-this-milestone)
 - [7. Generated unit test reports](#7-individual-contributions)
 - [8. The general test plan for the project](#8-deliverables)
@@ -178,36 +178,79 @@ Recognizing the importance of a unified user experience, the mobile team has pri
 
 
 
-## 5. Evaluation of Tools and Processes Used to Manage the Project
+## 5. Progress According to Requirements
 
-### 5.1 Evaluation of Tools
-#### 5.1.1 Discord
-
-
-
-#### 5.1.2 GitHub
-
+Abbreviations:
++ NS: Not Started
++ IP: In Progress
++ C: Completed
++ IR: Irrelevant, meaning that this issue has no relevance with that part of the project (back-end, front-end, or mobile)
 
 
+| Requirement No | Requirement Name | Back-End | Front-End | Mobile | Explanation |
+| --- | --- | --- | --- | --- | --- |
+|| Functional Requirements ||||
+| 1.1 | User Requirements ||||
+| 1.1.1 | Authentication ||||
+| 1.1.1.1 | Sign up |C|C|C||
+| 1.1.1.2 | Login |C|C|C||
+| 1.1.1.3 | Sign Out | C | C | C ||
+| 1.1.1.4 | Change Password | C | IP | IP ||
+| 1.1.1.5 | Forgot Password | C | C | IP ||
+| 1.1.1.6 | Delete Account | C | NS | IP ||
+| 1.1.2 | Profile ||||
+| 1.1.2.1 | Profile Page | C|C|C||
+| 1.1.2.2 | Edit Photo, Name, Username | C | C | NS | Can edit photo and username |
+| 1.1.2.3 | List the Game They Played | NS|NS|NS||
+| 1.1.2.4 | Put a Link of Their Game Store Accounts | C | C| NS||
+| 1.1.2.5 | Last Activities | C|C| IP||
+| 1.1.2.6 | Achievements | C|C|IP||
+| 1.1.2.7 | Gain Achievements | C | IR | IR ||
+| 1.1.3 | Group |||||
+| 1.1.3.1 | Group Creation | C | C| IP||
+| 1.1.3.2 | Group Finding | C | C | IP ||
+| 1.1.3.3 | Group Membership | C | C | IP | In mobile, list of groups can be viewed, but filtering functionality is not functional |
+| 1.1.3.4 | Group Moderation | IP| C| IP| Moderator role is granted to the creator of group and moderators can ban users |
+| 1.1.4 | Forum | ||||
+| 1.1.4.1 | Forum Posting | C | C | IP | New posts can be create with necessary fields, posts can be voted in front-end and mobile , posts can be deleted and updated in front-end and for all actions back-end keep database updated accordingly |
+| 1.1.4.2 | Forum Commenting | C | C| IP | Comments can be created and edited and deleted in front-end, back-end |
+| 1.1.4.3 | Forum Search | C |C| IP | Posts can be filtered based on name, tags, and creation date in front-end using implemented endpoint in back-end |
+| 1.1.4.4 | Forum Reporting | NS| NS| NS| |
+| 1.1.4.5 | Forum Subscription | NS| NS| NS||
+| 1.1.4.6 | Forum Moderation | IP | IP | NS | (For back-end and front-end) posts and comments can be deleted, and uses can be banned |
+| 1.1.5 | Game Review ||||
+| 1.1.5.1 | Reviews | C | C| IP| (For back-end and front-end) reviews can be created, edited, deleted and voted |
+| 1.1.5.2 | Search | C | C | NS | |
+| 1.1.5.3 | Sort | C | C | NS ||
+| 1.1.6 | Promotion ||||
+| 1.1.6.1 | Forum Promotion | NS | NS | NS ||
+| 1.1.6.2 | Game Promotion | NS | NS | NS ||
+| 1.1.7 | Games ||||
+| 1.1.7.1 | Filtering Games by Tag | C | C | IP ||
+| 1.1.7.2 | Searching Game by Name | C | C | IP ||
+| 1.1.7.3 | Reporting Games | NS | IP | NS ||
+| 1.1.7.4 | Achieve Game Specific Info | NS | NS | NS | |
+| 1.1.7.5 | See Game-Related Achievements | C | C | IP | |
+| 1.1.8 | Admins ||||
+| 1.1.8.1 | Forum | C | C| IP ||
+| 1.1.8.2 | Game Review | C | C | NS | (For front-end and back-end) Admins can delete reviews |
+| 1.1.8.3 | Games | C | C | IP | Admins can create games and add tags to them |
+| 1.1.8.4 | Tags | C | C | IP | |
+| 1.2 | System Requirements  ||||
+| 1.2.1 | Annotations | NS | NS | NS ||
+| 1.2.2 | Group | C | C | IP | System keeps track of user's actions and makes sure that each group has a moderator |
+| 1.2.3 | Recommendations | NS | NS | NS ||
+|| Non-Functional Requirements ||||
+| 2.1 | Privacy | IR | C | IP | (For mobile) platform follows the necessary rules and considers ethical concerns |
+| 2.2 | Security | C | IR | IR ||
+| 2.3 | Performance & Reliability | IP | IR | IR | Platform has a response time less than 2 seconds and its uptime is above the provided limit |
+| 2.4 | Portability | C | C | C | |
+| 2.5 | Accessibility | C | C | C ||
+| 2.6 | Standards | NS | NS | NS ||
 
-#### 5.1.3 Trello
 
 
 
-
-### 5.2 Evaluation of Processes
-#### 5.2.1 Issues
-
-
-#### 5.2.2. Team Meetings
-
-
-
-#### 5.2.3 Teaching Assistant / Stakeholder Meetings
-
-
-
-#### 5.2.4 Version Control
 
 ### 8. General Test Plan For The Project
 
