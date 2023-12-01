@@ -114,51 +114,51 @@ I have various management related contributions to the project but I believe tha
 
 <details><summary><h3> Merged </h3> </summary>
 
-| Title | PR |
-| --- | --- |
-| Frontend admin page | [#675](https://github.com/bounswe/bounswe2023group5/pull/675) |
-| Frontend/forum | [#676](https://github.com/bounswe/bounswe2023group5/pull/676) |
-| Review implementation  | [#677](https://github.com/bounswe/bounswe2023group5/pull/677) |
-| Report/lab report 6| [#723](https://github.com/bounswe/bounswe2023group5/pull/723) |
-| Add Ban User and Give Admin Permission Functionality -FE   | [#766](https://github.com/bounswe/bounswe2023group5/pull/766) |
-| Frontend/remove imports| [#809](https://github.com/bounswe/bounswe2023group5/pull/809) |
-| Changed other eslint rules| [#819](https://github.com/bounswe/bounswe2023group5/pull/819) |
-| Frontend/profile page| [#865](https://github.com/bounswe/bounswe2023group5/pull/865) |
-| Frontend/groups improvements | [#871](https://github.com/bounswe/bounswe2023group5/pull/871) |
-| Frontend/achievement post| [#876](https://github.com/bounswe/bounswe2023group5/pull/876) |
-| Frontend/profile achievements| [#880](https://github.com/bounswe/bounswe2023group5/pull/880) |
-| Fixes undefined rating bug| [#882](https://github.com/bounswe/bounswe2023group5/pull/882) |
-| Frontend Replace Alerts With Toasters| [#888](https://github.com/bounswe/bounswe2023group5/pull/888) |
-| Group image refactor in Groups page| [#891](https://github.com/bounswe/bounswe2023group5/pull/891) |
-| Frontend last activities| [#899](https://github.com/bounswe/bounswe2023group5/pull/899) |
-| Replace remaining Alerts| [#900](https://github.com/bounswe/bounswe2023group5/pull/900) |
-| fix last activity bug| [#903](https://github.com/bounswe/bounswe2023group5/pull/903) |
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Frontend admin page | [#675](https://github.com/bounswe/bounswe2023group5/pull/675) ||
+| Frontend/forum | [#676](https://github.com/bounswe/bounswe2023group5/pull/676) ||
+| Review implementation  | [#677](https://github.com/bounswe/bounswe2023group5/pull/677) ||
+| Report/lab report 6| [#723](https://github.com/bounswe/bounswe2023group5/pull/723) ||
+| Add Ban User and Give Admin Permission Functionality -FE   | [#766](https://github.com/bounswe/bounswe2023group5/pull/766) ||
+| Frontend/remove imports| [#809](https://github.com/bounswe/bounswe2023group5/pull/809) ||
+| Changed other eslint rules| [#819](https://github.com/bounswe/bounswe2023group5/pull/819) ||
+| Frontend/profile page| [#865](https://github.com/bounswe/bounswe2023group5/pull/865) ||
+| Frontend/groups improvements | [#871](https://github.com/bounswe/bounswe2023group5/pull/871) ||
+| Frontend/achievement post| [#876](https://github.com/bounswe/bounswe2023group5/pull/876) ||
+| Frontend/profile achievements| [#880](https://github.com/bounswe/bounswe2023group5/pull/880) ||
+| Fixes undefined rating bug| [#882](https://github.com/bounswe/bounswe2023group5/pull/882) ||
+| Frontend Replace Alerts With Toasters| [#888](https://github.com/bounswe/bounswe2023group5/pull/888) ||
+| Group image refactor in Groups page| [#891](https://github.com/bounswe/bounswe2023group5/pull/891) ||
+| Frontend last activities| [#899](https://github.com/bounswe/bounswe2023group5/pull/899) ||
+| Replace remaining Alerts| [#900](https://github.com/bounswe/bounswe2023group5/pull/900) ||
+| fix last activity bug| [#903](https://github.com/bounswe/bounswe2023group5/pull/903) ||
 
 </details>
 
 
 <details><summary><h3> Reviewed </h3> </summary>
 
-| Title | PR |
-| --- | --- | 
-| Frontend admin page | [#675](https://github.com/bounswe/bounswe2023group5/pull/675) |
-| Frontend/forum | [#676](https://github.com/bounswe/bounswe2023group5/pull/676) |
-| Review implementation  | [#677](https://github.com/bounswe/bounswe2023group5/pull/677) |
-| Report/lab report 6| [#723](https://github.com/bounswe/bounswe2023group5/pull/723) |
-| Add Ban User and Give Admin Permission Functionality -FE   | [#766](https://github.com/bounswe/bounswe2023group5/pull/766) |
-| Frontend/remove imports| [#809](https://github.com/bounswe/bounswe2023group5/pull/809) |
-| Changed other eslint rules| [#819](https://github.com/bounswe/bounswe2023group5/pull/819) |
-| Frontend/profile page| [#865](https://github.com/bounswe/bounswe2023group5/pull/865) |
-| Frontend/groups improvements | [#871](https://github.com/bounswe/bounswe2023group5/pull/871) |
-| Frontend/achievement post| [#876](https://github.com/bounswe/bounswe2023group5/pull/876) |
-| Frontend/profile achievements| [#880](https://github.com/bounswe/bounswe2023group5/pull/880) |
-| Fixes undefined rating bug| [#882](https://github.com/bounswe/bounswe2023group5/pull/882) |
-| Frontend Replace Alerts With Toasters| [#888](https://github.com/bounswe/bounswe2023group5/pull/888) |
-| Group image refactor in Groups page| [#891](https://github.com/bounswe/bounswe2023group5/pull/891) |
-| Frontend/game page additions| [#897](https://github.com/bounswe/bounswe2023group5/pull/897) |
-| Frontend last activities| [#899](https://github.com/bounswe/bounswe2023group5/pull/899) |
-| Replace remaining Alerts| [#900](https://github.com/bounswe/bounswe2023group5/pull/900) |
-| fix last activity bug| [#903](https://github.com/bounswe/bounswe2023group5/pull/903) |
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Frontend admin page | [#675](https://github.com/bounswe/bounswe2023group5/pull/675) ||
+| Frontend/forum | [#676](https://github.com/bounswe/bounswe2023group5/pull/676) ||
+| Review implementation  | [#677](https://github.com/bounswe/bounswe2023group5/pull/677) ||
+| Report/lab report 6| [#723](https://github.com/bounswe/bounswe2023group5/pull/723) ||
+| Add Ban User and Give Admin Permission Functionality -FE   | [#766](https://github.com/bounswe/bounswe2023group5/pull/766) ||
+| Frontend/remove imports| [#809](https://github.com/bounswe/bounswe2023group5/pull/809) ||
+| Changed other eslint rules| [#819](https://github.com/bounswe/bounswe2023group5/pull/819) ||
+| Frontend/profile page| [#865](https://github.com/bounswe/bounswe2023group5/pull/865) ||
+| Frontend/groups improvements | [#871](https://github.com/bounswe/bounswe2023group5/pull/871) ||
+| Frontend/achievement post| [#876](https://github.com/bounswe/bounswe2023group5/pull/876) ||
+| Frontend/profile achievements| [#880](https://github.com/bounswe/bounswe2023group5/pull/880) ||
+| Fixes undefined rating bug| [#882](https://github.com/bounswe/bounswe2023group5/pull/882) ||
+| Frontend Replace Alerts With Toasters| [#888](https://github.com/bounswe/bounswe2023group5/pull/888) ||
+| Group image refactor in Groups page| [#891](https://github.com/bounswe/bounswe2023group5/pull/891) ||
+| Frontend/game page additions| [#897](https://github.com/bounswe/bounswe2023group5/pull/897) ||
+| Frontend last activities| [#899](https://github.com/bounswe/bounswe2023group5/pull/899) ||
+| Replace remaining Alerts| [#900](https://github.com/bounswe/bounswe2023group5/pull/900) ||
+| fix last activity bug| [#903](https://github.com/bounswe/bounswe2023group5/pull/903) ||
 
 </details>
 
