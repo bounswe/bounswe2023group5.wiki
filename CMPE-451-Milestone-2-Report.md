@@ -179,7 +179,7 @@ Abbreviations:
 | 1.1.3.1 | Group Creation | C | C| IP||
 | 1.1.3.2 | Group Finding | C | C | IP ||
 | 1.1.3.3 | Group Membership | C | C | IP | In mobile, list of groups can be viewed, but filtering functionality is not functional |
-| 1.1.3.4 | Group Moderation | IP| C| IP| Moderator role is granted to the creator of group and moderators can ban users |
+| 1.1.3.4 | Group Moderation | C| C| IP| Moderator role is granted to the creator of group and moderators can ban users |
 | 1.1.4 | Forum | ||||
 | 1.1.4.1 | Forum Posting | C | C | IP | New posts can be create with necessary fields, posts can be voted in front-end and mobile , posts can be deleted and updated in front-end and for all actions back-end keep database updated accordingly |
 | 1.1.4.2 | Forum Commenting | C | C| IP | Comments can be created and edited and deleted in front-end, back-end |
