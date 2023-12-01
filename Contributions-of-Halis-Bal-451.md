@@ -152,16 +152,98 @@ I actively participated in backend/frontend synchronization meetings and explain
 <ul>
 
 ### Responsibilities
-<p>As a member of the project team, I have contributed to various tasks related to the development of the project. My specific responsibilities for this year include:
+<p>As a member of the project team, I have contributed to various tasks related to the development of the project. My specific responsibilities for this milestone include:
 <ul>
-<li>Participating in Weekly Discussions: I actively engaged in weekly discussions to gather information and insights on project-related topics, such as researching sources and tools for back-end development, deciding on the list of weekly note takers, and reviewing the project repository.</li>
-<li>Contributing to Documentation: I played a key role in documenting our project's progress by filling out lab reports and preparing evaluations of the status of deliverables and their impact on our project plan.</li>
-<li>Enhancing GitHub Issue Management: I improved our issue management process on GitHub by creating additional labels that describe which team works on corresponding issues, making it easier for our team to track and prioritize tasks.</li>
-<li>Implementing Back-end Features: I actively worked on implementing key back-end features, such as change password endpoints, authorization middleware, and CI/CD integration for the back end of our project.</li>
-<li>Contributing to Pull Requests: I opened several pull requests related to back-end development, including implementing password change endpoints for the forgot case, adding authorization logic, and updating the CORS configuration with the frontend URL. I also added unit tests for the user service to ensure the quality of our codebase.</li>
+<li>Forum Comment Implementation: Lead the backend implementation of the forum comment feature, ensuring seamless interaction with forum threads.</li>
+<li>Implementing Application to a Private Group Feature: Develop the backend feature for user applications to join private groups securely.</li>
+<li>Profile Page Implementation: Take the lead in implementing backend functionality for user profile pages, collaborating with frontend developers for a user-friendly design.</li>
+<li>Writing Junit Tests for Comment and Profile Services: Create comprehensive JUnit tests for the comment and profile services, ensuring code reliability and robustness.</li>
+<li>Reviewing Pull Requests (Backend Development): Actively review and provide feedback on pull requests related to backend development, contributing to code quality and team collaboration.</li>
 </ul>
 
 Overall, I have contributed equally to the team's efforts, working on various tasks to ensure the project's success.</p>
+
+### Main Contributions
+#### Code-related significant issues
+<details><summary>All</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Forum Comment Implementation - Backend | Feature | [#639](https://github.com/bounswe/bounswe2023group5/issues/639)
+| Implementing Application to a Private Group Feature - Backend | Feature | [#717](https://github.com/bounswe/bounswe2023group5/issues/717)
+| Profile Page Implementation - Backend | Feature | [#822](https://github.com/bounswe/bounswe2023group5/issues/822)
+| Writing Junit Tests for Comment Service | Feature | [#914](https://github.com/bounswe/bounswe2023group5/issues/914)
+| Writing Junit Tests for Profile Service | Feature | [#915](https://github.com/bounswe/bounswe2023group5/issues/915)
+
+</ul>
+</details>
+
+
+#### Management-related significant issues
+<details><summary>All</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| A summary of the customer feedback and reflections | Documentation | [#783](https://github.com/bounswe/bounswe2023group5/issues/783)
+| API endpoints documentation and links | Documentation | [#791](https://github.com/bounswe/bounswe2023group5/issues/791)
+| Generated unit test reports | Documentation | [#793](https://github.com/bounswe/bounswe2023group5/issues/793)
+| Adding My Individual Contributions to Second Milestone Deliverables | Documentation | [#923](https://github.com/bounswe/bounswe2023group5/issues/923)
+
+</ul>
+</details>
+
+### Pull Requests
+<details><summary>Opened</summary>
+<ul>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Backend/forum Comment Feature is Implemented | [#673](https://github.com/bounswe/bounswe2023group5/pull/673)|
+| Backend/profile| [#854](https://github.com/bounswe/bounswe2023group5/pull/854)|
+| implemented apply to a private group feature | [#874](https://github.com/bounswe/bounswe2023group5/pull/874)|
+| implemented junit tests for comment service | [#917](https://github.com/bounswe/bounswe2023group5/pull/917)|
+| Implemented profile service tests | [#922](https://github.com/bounswe/bounswe2023group5/pull/922)|
+
+</ul>
+</details>
+
+<details><summary>Merged</summary>
+<ul>
+
+| Title | PR |
+| --- | --- |
+| implemented game review functionality| [#655](https://github.com/bounswe/bounswe2023group5/pull/655)
+| Backend password hashing | [#657](https://github.com/bounswe/bounswe2023group5/pull/657)
+| added permission to admin to delete comment or edit it | [#739](https://github.com/bounswe/bounswe2023group5/pull/739)
+| Backend/image upload | [#751](https://github.com/bounswe/bounswe2023group5/pull/751)
+| users can see post detail without authorization | [#847](https://github.com/bounswe/bounswe2023group5/pull/847)
+| added filtering by tags to get-post-list endpoint | [#857](https://github.com/bounswe/bounswe2023group5/pull/857)
+| JUnit tests for review service is implemented | [#911](https://github.com/bounswe/bounswe2023group5/pull/911)
+| added forum service unit tests. | [#916](https://github.com/bounswe/bounswe2023group5/pull/916)
+</ul>
+</details>
+<details><summary>Reviewed</summary>
+<ul>
+
+| Title | PR |
+| --- | --- |
+| Milestone 1 Report is Added | [#620](https://github.com/bounswe/bounswe2023group5/pull/620)
+| implemented game review functionality| [#655](https://github.com/bounswe/bounswe2023group5/pull/655)
+| Backend password hashing | [#657](https://github.com/bounswe/bounswe2023group5/pull/657)
+| added permission to admin to delete comment or edit it | [#739](https://github.com/bounswe/bounswe2023group5/pull/739)
+| Backend/image upload | [#751](https://github.com/bounswe/bounswe2023group5/pull/751)
+| users can see post detail without authorization | [#847](https://github.com/bounswe/bounswe2023group5/pull/847)
+| added filtering by tags to get-post-list endpoint | [#857](https://github.com/bounswe/bounswe2023group5/pull/857)
+| JUnit tests for review service is implemented | [#911](https://github.com/bounswe/bounswe2023group5/pull/911)
+| added forum service unit tests. | [#916](https://github.com/bounswe/bounswe2023group5/pull/916)
+
+</ul>
+</details>
+
+</ul>
+</details>
 
 </ul>
 </details>
