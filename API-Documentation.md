@@ -447,8 +447,7 @@ Get list of votes
 ### Profile
 Profile controller consist of different endpoints where user can update/edit his different features of his profile such as games on his profile, his username, etc. Needless to say, read endpoints are also implemented in order to retrieve profile information of a user (or users).
 
-* Remove game (api/profile/remove-game) (POST)
-This endpoint allows users to remove games from their profile. It offers flexibility and control to the users over their profile content, ensuring that their interests are accurately represented. Removing a game might be relevant for users who no longer play or associate with that game, helping them keep their profile aligned with their current gaming interests.
+* Remove game (api/profile/remove-game)
 ```json
 {
   "id": "string",
@@ -476,8 +475,7 @@ This endpoint allows users to remove games from their profile. It offers flexibi
   "xboxProfile": "string"
 }
 ```
-* Edit/update profile (api/profile/edit) (POST)
-Registered users can update their profile information using this endpoint. This feature enables users to maintain up-to-date information, such as their name, profile picture, game store profile links and additional preferences. The changes are immediately reflected on the user's profile, ensuring that their public persona on the platform is current and reflects their desired image.
+* Edit/update profile (api/profile/edit)
 ```json
 {
   "username": "string",
@@ -488,8 +486,7 @@ Registered users can update their profile information using this endpoint. This 
   "xboxProfile": "string"
 }
 ```
-* Add game (api/profile/add-game) (POST)
-Users can add games to their profile with this endpoint, showcasing their gaming interests and experiences. This function enhances the social aspect of the platform, allowing users to share their gaming preferences and find like-minded individuals or groups. It also assists in personalizing the user experience, as the platform can suggest content based on the games in a user's profile.
+* Add game (api/profile/add-game)
 ```json
 {
   "id": "string",
@@ -517,8 +514,7 @@ Users can add games to their profile with this endpoint, showcasing their gaming
   "xboxProfile": "string"
 }
 ```
-* Get profile (api/profile/get) (GET)
-This endpoint allows any user, including guests, to view a user's profile if it is set to public. The user's ID is required as a parameter. Only the owner of the profile and admins will have access to a private profile.
+* Get profile (api/profile/get)
 ```json
 {
   "id": "string",
@@ -689,8 +685,7 @@ This endpoint allows any user, including guests, to view a user's profile if it 
   "xboxProfile": "string"
 }
 ```
-* Get activities (api/profile/get-activities) (GET)
-Registered users can view their recent activities on the platform using this endpoint. After logging in, a user can access their activity history, such as game reviews, votes or comments they have made. This feature provides a personalized experience, allowing users to easily track and revisit their contributions on the platform.
+* Get activities (api/profile/get-activities)
 ```json
 [
   {
