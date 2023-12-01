@@ -128,6 +128,20 @@ Recognizing the importance of a unified user experience, the mobile team has pri
 ## 4. List and Status of Deliverables
 | Deliverable Name | Delivery Status | Due Date | Delivery Date |
 | --- | --- | --- | --- |
+| Project Plan | Delivered  | 01.12.2023 | 01.12.2023 |
+| Summary of the project status| Delivered | 01.12.2023 | 01.12.2023 |
+| Customer Feedback and Reflections| Delivered | 01.12.2023 | 01.12.2023 |
+| Weekly Reports | Delivered | 01.12.2023 | 01.12.2023 |
+| A Pre-Release Version of Software | Delivered | 27.11.2023 | 27.11.2023 |
+| Changes has made since Milestone 1 or planned for the future to improve the development | Delivered | 01.12.2023 | 01.12.2023 |
+| Progress According to Requirements |  Delivered | 01.12.2023 | 01.12.2023 |
+| API Endpoints | Delivered | 01.12.2023 | 01.12.2023 |
+| Generated Unit Test Reports | Delivered | 01.12.2023 | 01.12.2023 |
+| General Test Plan for the Project | Delivered  | 01.12.2023 | 01.12.2023 |
+| The status of the features in your software making use of the annotation technology | Delivered  | 01.12.2023 | 01.12.2023 |
+| Your plans for implementing functionalities associated with annotations | Delivered  | 01.12.2023 | 01.12.2023 |
+| Individual Contributions | Delivered | 01.12.2023 | 01.12.2023 |
+| Milestone Review | Delivered | 01.12.2023 | 01.12.2023 |
 
 
 
