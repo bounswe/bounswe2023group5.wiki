@@ -260,42 +260,5 @@ Regarding our plans for implementing functionalities associated with annotations
 
 - [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Zeynep-Baydemir-Individual-Contributions-%E2%80%90-451-Milestone-2)
 
-## 8. Deliverables
-### 8.1 Requirements
-#### 8.1.1 Software Requirement Specification
-- [Requirements](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
-
-#### 8.1.2 Mockups
-- [Authentication Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Authentication-Mock-Up)
-- [Forum Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Forum-Mockup)
-- [Game Reviews Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Game-Reviews-Mockup)
-- [Games Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Games-Page)
-- [Group Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Group-Pages)
-- [Home Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Home-Page)
-- [Profile Page Mockup](https://github.com/bounswe/bounswe2023group5/wiki/Profile-Page-Mockup)
-
-#### 8.1.3 Scenarios
-- [Sign Up Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Sign-Up)
-- [Browsing Game Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Unregistered-User-Scenario:-Search-for-a-Game-and-Browse-the-Game-Forum)
-- [Create Post Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Registered-User-Scenario:-Create-Post-in-a-Game-Forum)
-- [Searching and Joining Group Scenario](https://github.com/bounswe/bounswe2023group5/wiki/Registered-User-Scenerio:-Search-For-Groups-and-Join-A-Group)
-
-### 8.2 Software design documents in UML
-
-- [Use Case Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Use-Case-Diagram)
-- [Sequence Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Sequence-Diagram) 
-- [Class Diagrams](https://github.com/bounswe/bounswe2023group5/wiki/Class-Diagram)
-
-### 8.3 Project plan, RAM and Communication Plan
-- [Project Plan](https://github.com/orgs/bounswe/projects/21)
-- [RAM](https://github.com/bounswe/bounswe2023group5/wiki/RAM)
-- [Communication Plan](https://github.com/bounswe/bounswe2023group5/wiki/Communication-Plan)
-
-### 8.4 Weekly Reports and Additional Meeting Notes
-- [Weekly Reports](https://github.com/bounswe/bounswe2023group5/tree/main/reports)
-- [Meeting 1](https://github.com/bounswe/bounswe2023group5/wiki/Meeting-%231-Notes-08.10.2023)
-
-### 8.5 Pre-Release of Software 
-- [Release](https://github.com/bounswe/bounswe2023group5/releases/tag/customer-milestone-2)
 
 
