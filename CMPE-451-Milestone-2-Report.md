@@ -63,6 +63,29 @@
 
 ## 2. Customer Feedback and Reflections
 
+We listened to the feedback from Milestone 1 and improved our project. First, we added domain specific features to our app that were asked for. Now, our app has achievements that fits different games, making it more fun and personal for users. Also, we fixed the issue with colors not matching in our web and mobile apps. We've made the look more consistent and nice.
+
+In Milestone 2, we continued to make progress on addressing customer feedback and enhancing our project based on the valuable input we received. Here is a summary of the feedback we received during our Milestone 2 presentation and our reflections on each point:
+
+**Game Descriptions and User-Friendliness**
+
+*Feedback*: One of the concerns raised was that for users who are not familiar with the games, obtaining information about them can be challenging. The feedback highlighted the need for improved game descriptions and richer content.
+
+*Reflection*: We acknowledge this feedback and understand the importance of providing clear and informative game descriptions. In response, we will focus on enhancing our game descriptions to make them more comprehensive and user-friendly. This will help both new and experienced users to better understand the games available on our platform.
+
+**User Game Creation**
+
+*Feedback*: It was raised that currently, only admins have the capability to create games, and there was a question about why regular users are not allowed to create games.
+
+*Reflection*: We have taken note of this feedback and will engage in a discussion with our stakeholders regarding the possibility of allowing regular users to create games. We will carefully assess the implications of such a feature and work towards a decision that aligns with our project goals and user needs.
+
+**Avatar Implementation**
+
+*Feedback*: There was a difference of opinion regarding the implementation of avatars, and it was suggested that a dedicated meeting should be held to address this matter.
+
+*Reflection*: We understand that avatars are a topic of interest and contention among our stakeholders. To ensure a thorough discussion and consensus on this feature, we will schedule a dedicated meeting to explore the various perspectives and make an informed decision regarding the integration of avatars into our system.
+
+In conclusion, Milestone 2 has been instrumental in addressing some of the feedback from our previous milestone and identifying new areas for improvement. We remain committed to refining our project based on customer feedback and continuously working towards a more robust and user-centric application. Customer feedback is very valuable to us, and we appreciate customer's ongoing support and collaboration as we strive to deliver an exceptional product.
 
 ## 3. Changes has made since Milestone 1 or planned for the future to improve the development.
 
