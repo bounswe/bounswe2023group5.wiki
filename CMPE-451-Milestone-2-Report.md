@@ -648,7 +648,7 @@ Regarding our plans for implementing functionalities associated with annotations
 
 - [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-%C3%87isel-Z%C3%BCmb%C3%BCl-%E2%80%90-451-Milestone-2)
 
-- [Deniz Ünal]()
+- [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Deniz-%C3%9Cnal-%E2%80%90-451)
 
 - [Ege Ekşi]()
 
