@@ -133,66 +133,82 @@ true
 Review controller consist of basic CRUD (create, read, update, delete) endpoints enable user to observe existing reviews, create, update or delete one. Additionally, groups have different endpoints for group-specific functionalities such as (unban user, apply to group, etc.)
 
 * Update group (api/group/update)
+Updates information of a group
 ```json
 true
 ```
 * Unban user (api/group/unban-user)
+Unbans a user which is banned from the group
 ```json
 true
 ```
 * Remove moderator (api/group/remove-moderator)
+Remove the moderation rights of a user
 ```json
 true
 ```
 * Ban user (api/group/ban-user)
+Bans a user from the group
 ```json
 true
 ```
 * Add moderator (api/group/add-moderator)
+Add moderator to a group
 ```json
 true
 ```
 * Review application (api/group/review-application)
+Enable moderator to review an application of a user (specific to private groups)
 ```json
 true
 ```
 * Leave group (api/group/leave)
+Leave membership of a group
 ```json
 true
 ```
 * Join group (api/group/join)
+Join a group
 ```json
 true
 ```
 * Create group (api/group/create)
+Create a group
 ```json
 true
 ```
 * Apply to group (api/group/apply)
+Apply to a private group (specific to private groups)
 ```json
 true
 ```
 * Add tag (api/group/add-tag)
+Add tag to a group
 ```json
 true
 ```
 * List aplications (api/group/list-applications)
+List application made to a group (specific to moderators)
 ```json
 true
 ```
 * Get group (api/group/get)
+Get details of a group
 ```json
 true
 ```
 * Get all groups (api/group/get-all)
+Get list of groups (Optional : Filtering)
 ```json
 true
 ```
 * Remove tag (api/group/remove-tag)
+Remove tag of a group
 ```json
 true
 ```
 * Delete group (api/group/delete)
+Delete (softly) a group
 ```json
 true
 ```
@@ -201,10 +217,12 @@ true
 Forum controller consist of two endpoints which are basically implementation of forum specific functionalities. Since only groups and games have forums and these forums are created with the creation of groups and games concurrently, there aren't any create or get endpoints for forums since they can be accessed through games and groups referentially.
 
 * Unban user (api/forum/unban-user)
+Unbans user which is banned before from the forum
 ```json
 true
 ```
 * Ban user (api/forum/ban-user)
+Bans user from forum
 ```json
 true
 ```
@@ -213,14 +231,17 @@ true
 Vote controller has total of three endpoints which are get all votes, get vote and create vote.
 
 * Create vote (api/vote/create)
+Adds vote of a user to a given object (Review, Post, ...). This endpoint handles duplicate vote or other cases relevant to voting by itself
 ```json
 true
 ```
 * Get vote (api/vote/get)
+Get detail of a vote
 ```json
 true
 ```
 * Get vote (api/vote/get-all)
+Get list of votes
 ```json
 true
 ```
@@ -229,22 +250,27 @@ true
 Profile controller consist of different endpoints where user can update/edit his different features of his profile such as games on his profile, his username, etc. Needless to say, read endpoints are also implemented in order to retrieve profile information of a user (or users).
 
 * Remove game (api/profile/remove-game)
+Remove game from a profile
 ```json
 true
 ```
 * Edit/update profile (api/profile/edit)
+Edit profile information
 ```json
 true
 ```
 * Add game (api/profile/add-game)
+Add game to a profile
 ```json
 true
 ```
 * Get profile (api/profile/get)
+Get profile information detail
 ```json
 true
 ```
 * Get activities (api/profile/get-activities)
+Get latest activities of a profile
 ```json
 true
 ```
@@ -253,26 +279,32 @@ true
 Post controller consist of basic CRUD endpoints as well as post-specific endpoints (e.g. get post comments).
 
 * Edit/update post (api/post/edit)
+Edit information of a post
 ```json
 true
 ```
 * Add/create post (api/post/create)
+Create a post
 ```json
 true
 ```
 * Get list of posts (api/post/get-post-list)
+Retrieve list of posts
 ```json
 true
 ```
 * Get post detail (api/post/get-post-detail)
+Retrieve detail of a post
 ```json
 true
 ```
 * Get comments of a post (api/post/get-post-detail)
+Retrieve list of comments under a post
 ```json
 true
 ```
 * Delete a post (api/post/delete)
+Delete (softly) a post
 ```json
 true
 ```
@@ -281,30 +313,37 @@ true
 Game controller consist of basic CRUD endpoints as well as game-specific tag operations (e.g. add tag to a game).
 
 * Get list of games (api/game/get-game-list)
+Retrieve list of games (Optional : Filtering)
 ```json
 true
 ```
 * Add/create game (api/game/create)
+Create a game with the provided game information
 ```json
 true
 ```
 * Add tag to a game (api/game/add-tag)
+Add tag to the provided game
 ```json
 true
 ```
-* Get game detail (api/game/get-game)
+* Get game detail (api/game/ get-game)
+Retrieve details of a game
 ```json
 true
 ```
 * Get tags of a game (api/game/get-all-tags)
+Retrieve tags of a game
 ```json
 true
 ```
 * Get game by name (api/game/get-by-name)
+Retrieve game detail by providing game name (instead of gameId)
 ```json
 true
 ```
 * Remove a tag from game (api/game/remove-tag)
+Remove a tag from the specified game
 ```json
 true
 ```
@@ -313,6 +352,7 @@ true
 Comment controller consist of basic CRUD endpoints as well as comment-specific endpoints (e.g. reply to a comment).
 
 * Reply to a comment (api/comment/reply)
+Add a reply to a comment
 ```json
 true
 ```
@@ -325,6 +365,7 @@ true
 true
 ```
 * Delete a comment (api/comment/delete)
+Delete (softly) a comment
 ```json
 true
 ```
@@ -333,26 +374,32 @@ true
 Auth controller consist of authorization related endpoints such as register, login, forgot password, etc.
 
 * Verification of reset code (api/auth/verify-reset-code)
+Verify the reset code provided by the user
 ```json
 true
 ```
 * Register user (api/auth/register)
+Endpoint that handles register operation
 ```json
 true
 ```
 * Me endpoint (user authentication) (api/auth/me)
+Returns user information based on the retrieved token
 ```json
 true
 ```
 * Login user (api/auth/login)
+Endpoint that handles login operation
 ```json
 true
 ```
 * Forgot password (api/auth/forgot-password)
+Endpoint that handles forgot password operation (including sending mail, etc.)
 ```json
 true
 ```
 * Change password (api/auth/change-password)
+Endpoint that handles change password operation (including old password matching)
 ```json
 true
 ```
@@ -361,10 +408,12 @@ true
 Achievement controller consist of achievement related CRUD endpoints as well as achievement-specific endpoints (e.g. grant achievement to a user)
 
 * Update achievement (api/achievemet/update)
+Edit information of an achievement
 ```json
 true
 ```
 * Grant achievement to a user (api/achievement/grant-achievement)
+Give permission to a user to grant the provided achievement (specific to admins)
 ```json
 true
 ```
@@ -373,14 +422,17 @@ true
 true
 ```
 * Get game (type) achievements (api/achievement/get-game-achievements)
+Get achievements of type "Game"
 ```json
 true
 ```
 * Delete achievement (api/achievement/delete)
+Delete (softly) an achievement
 ```json
 true
 ```
 * Delete achievement by name (api/achievement/delete-by-name)
+Delete (softly) an achievement with provided name (instead of achievementId)
 ```json
 true
 ```
