@@ -220,6 +220,10 @@ Abbreviations:
 | 2.5 | Accessibility | C | C | C ||
 | 2.6 | Standards | NS | NS | NS ||
 
+
+## 6. API Endpoints
+You can access the API documentation [here](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation)
+
 ## 7. Generated Unit Test Reports
 
 <blockquote>
