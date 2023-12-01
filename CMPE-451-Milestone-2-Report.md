@@ -201,7 +201,7 @@ Regarding our plans for implementing functionalities associated with annotations
 
 - [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1-%E2%80%90-451-Milestone-2)
 
-- [Bilal Atım]()
+- [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Bilal-At%C4%B1m-%E2%80%90-451-Milestone-2)
 
 - [Can Uzduran]()
 
