@@ -1343,7 +1343,7 @@ Regarding our plans for implementing functionalities associated with annotations
 
 - [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Halis-Bal-451)
 
-- [Harun Sami Çelik]()
+- [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Harun-Sami-%C3%87elik-%E2%80%90-451-Milestone-2)
 
 - [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu-%E2%80%90-451-Milestone-2)
 
