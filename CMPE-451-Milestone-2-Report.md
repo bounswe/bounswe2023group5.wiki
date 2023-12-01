@@ -132,51 +132,6 @@ Recognizing the importance of a unified user experience, the mobile team has pri
 
 
 
-## 4. Evaluation of the Status of Deliverables and its Impact on Our Project Plan (Reflection)
-### [4.1 Software Requirements Specification](https://github.com/bounswe/bounswe2023group5/wiki/Requirements)
-
-
-### 4.2 Software Design (UML Diagrams):Use-Case Diagram, Class Diagram, Sequence Diagram
-
-
-
-### 4.3 Scenarios and Mockups
-
-
-
-### 4.4 Project Plan, Communication Plan, Responsibility Assignment Matrix
-#### 4.4.1 Project Plan
-
-
-
-
-#### 4.4.2 Communication Plan
-
-
-
-
-#### 4.4.3 Responsibility Assignment Matrix (RAM)
-
-
-
-
-### 4.5 Weekly reports and any additional meeting notes
-
-
-
-### 4.6 Milestone Review
-
-
-
-
-### 4.7 Individual Contributions
-
-
-
-### 4.8 A Pre-Release Version of Our Software
-
-
-
 
 ## 5. Progress According to Requirements
 
