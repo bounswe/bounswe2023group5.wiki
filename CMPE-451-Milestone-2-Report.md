@@ -800,6 +800,135 @@ Abbreviations:
 </details>
 
 </details>
+
+
+<details><summary><h4>Forum Service</h4></summary>
+
+<details><summary><h4> 1. createAchievement Method Tests:</h4></summary>
+
+**Test Case 1: testCreateAchievement_GameAchievement_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Creating a game achievement successfully.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Game exists. No existing achievements with the same title.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The game achievement should be successfully created.
+</li>
+</ul>
+</blockquote>
+
+**Test Case 2: testCreateAchievement_MetaAchievement_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Creating a meta achievement successfully.</li>
+<li>Tested Cases:
+  <ul>
+    <li>No existing achievements with the same title.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The meta achievement should be successfully created.</li>
+</ul>
+</blockquote>
+</details>
+<details>
+  <summary><h4> 2. updateAchievement Method Tests:</h4></summary>
+
+**Test Case 3: testUpdateAchievement_Success**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Updating an achievement successfully.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Achievement exists, and is not deleted.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: The achievement should be successfully updated with the new fields.</li>
+  </ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 3. deleteAchievement Method Tests:</h4></summary>
+
+**Test Case 4: testDeleteAchievementById_Success**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Deleting an achievement by ID successfully.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Achievement exists, and is not deleted.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: The achievement should be successfully marked as deleted.</li>
+  </ul>
+</blockquote>
+
+**Test Case 5: testDeleteAchievement_NotFoundById**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Handling the case when the achievement is not found by ID.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Achievement does not exist or already deleted.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+  </ul>
+</blockquote>
+
+**Test Case 6: testDeleteAchievementByNameAndGame_Success**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Deleting an achievement by name and game successfully.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Achievement exists, game exists, and the achievement is linked to the given game.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: The achievement should be successfully marked as deleted.</li>
+  </ul>
+</blockquote>
+
+</details>
+
+<details>
+  <summary><h4> 4. grantAchievement Method Tests:</h4></summary>
+
+**Test Case 7: testGrantAchievement_Success**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Granting an achievement successfully.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Achievement and user exist.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: The achievement should be successfully granted to the user.</li>
+  </ul>
+</blockquote>
+</details>
+
+<details>
+  <summary><h4> 5. getGameAchievements Method Tests:</h4></summary>
+
+**Test Case 8: testGetGameAchievements_Success**
+<blockquote>
+  <ul>
+    <li>Functionality Tested: Retrieving achievements for a game successfully.</li>
+    <li>Tested Cases:
+      <ul>
+        <li>Game exists.</li>
+      </ul>
+    </li>
+    <li>Expected Outcome: The list of achievements for the specified game should be retrieved successfully.</li>
+  </ul>
+</blockquote>
+</details>
+
+</details>
 </blockquote>
 
 
