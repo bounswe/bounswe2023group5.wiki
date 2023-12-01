@@ -41,7 +41,7 @@
 - [5. Progress according to requirements](#5-progress-according-to-requirements)
 - [6. API endpoints ](#6-requirements-addressed-in-this-milestone)
 - [7. Generated unit test reports](#7-individual-contributions)
-- [8. The general test plan for the project](#8-deliverables)
+- [8. The general test plan for the project](#8-general-test-plan-for-the-project)
 - [9. The status of the features in your software making use of the annotation technology.](#9-deliverables)
 - [10. The general test plan for the project](#10-deliverables)
 - [11. Plans for implementing functionalities associated with annotations.](#11-deliverables)
@@ -625,6 +625,30 @@ When reviewing a pull request (PR), the reviewer downloads the code to their own
 #### 8.2.2 Pre-Presentation Testing
 
 This testing is planned one or two days before important milestone presentations. It includes a thorough check of all the features that will be shown during the presentation. If bugs are found, they are treated as urgent. The developer who knows the most about the affected feature is quickly told about the problem. The goal is to fix these issues quickly so that the presentation goes smoothly.
+
+### 8.3 Mobile
+
+The mobile testing plan consists of manual testing. As one of the parts of the project (the other being front-end), that the user directly interacts, we need to simulate the user behaviour as close as possible, and best way to do it is manually, we deemed. The testing process can be divided to 4 phases:
+
+#### 8.3.1 Pre-Merge Prefab Testing
+
+After the coder of the functionality finished its coding. It first test the Http functions of the related C# class. After thorough testing, it is ensured that these functions indeed make requests as they supposed to do and they handle edge cases and unsuccessful responses. At this stage aldo the view of the respective page is checked and edited if necessary to suit to the decisions user interface and user experience.
+
+#### 8.3.2 Post-Merge Local Testing 
+
+After the prefab and its script is tested in isolation, it is tested together with other prefabs and their scripts in the local branch. Some of the functionalities is closely interwoven with other functionalities, thus some errors that are undetectable in the first phase, can be detected here. During this phase, the tester tries to mimic the user behaviour as close as possible, also keeps in mind and tests the edge cases, not only happy paths.
+
+#### 8.3.3 Reviewer Testing
+
+The reviewer of the task merges the changes and the current version of the remote main to her local environment and repeats the above steps. At this stage she tries various other scenarios that may not have come into the mind of the developer. Hence the common proverb: two eyes are better judge than a single eye.
+
+After the reviewer has tested the newly developed code, it is merged to the main and pushed to the remote.
+
+#### 8.3.4 Pre-Presentation Testing
+
+In the days leading to the milestone, the functionalities of the mobile part of the project is tested repeatedly and excessively. This is made to ensure that previously working parts are still working and a beautiful user experience is provided. As a last part of this testing phase, builds of the project is created, and the mobile application is tested on Android phones. 
+
+
 
 
 
