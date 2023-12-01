@@ -187,8 +187,9 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 | Description | Type of Work | Issue |
 | --- | --- | --- |
 | A summary of the customer feedback and reflections | Documentation | [#783](https://github.com/bounswe/bounswe2023group5/issues/783)
-| API endpoints documentation and links | Documentation | [#791](https://github.com/bounswe/bounswe2023group5/issues/791)
-| Generated unit test reports | Documentation | [#793](https://github.com/bounswe/bounswe2023group5/issues/793)
+| Writing Endpoint Use Cases for API Documentation | Documentation | [#942](https://github.com/bounswe/bounswe2023group5/issues/942)
+| Preparing a Report for Comment Service Test | Documentation | [#941](https://github.com/bounswe/bounswe2023group5/issues/941)
+| Preparing a Report for Profile Service Test | Documentation | [#940](https://github.com/bounswe/bounswe2023group5/issues/940)
 | Adding My Individual Contributions to Second Milestone Deliverables | Documentation | [#923](https://github.com/bounswe/bounswe2023group5/issues/923)
 
 </ul>
