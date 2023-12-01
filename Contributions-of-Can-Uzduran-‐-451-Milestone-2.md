@@ -80,17 +80,17 @@ Ultimately, I believe that I was an active member and I've contributed equally t
 ## Significant Work
 ### Code Related
 I have various code related contributions to the project but I believe that following four work is the most significant code related issues:
-- Implementing Group Creation Web Page
-- Implementing Achievement component
-- Implementing Comment and Reply components
-- Deployment of the Front-End of the Application
+- Implementing Group Feature and Relevant Endpoints
+- Implementing Review Feature and Relevant Endpoints
+- Implementing Voting Feature and Relevant Endpoints
+- Participated in Implementation of Profile and Achievement Features and Relevant Endpoints
 
 
 ### Management Related
 
 I have various management related contributions to the project but I believe that following two works are the most significant management related issues:
-- Communicating with the customer 
-- Preparing list and status of deliverables
+- Developing a Roadmap for Back-end Related Features
+- Documenting and Explaining Our Testing and Development Processes as BE Team
 
 ## Pull Requests
 
