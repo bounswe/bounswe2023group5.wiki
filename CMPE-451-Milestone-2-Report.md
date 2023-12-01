@@ -1116,7 +1116,7 @@ Regarding our plans for implementing functionalities associated with annotations
 
 - [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ali-Başaran-‐-451-Milestone-2)
 
-- [Alperen Bırçak]()
+- [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Alperen-B%C4%B1r%C3%A7ak-451)
 
 - [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1-%E2%80%90-451-Milestone-2)
 
