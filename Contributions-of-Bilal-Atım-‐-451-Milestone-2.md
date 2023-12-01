@@ -61,11 +61,11 @@ To sum up, I believe that I was an active member and I have contributed equally 
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Profile Page Implementation - MOBILE| [#813](https://github.com/bounswe/bounswe2023group5/issues/813) | 5 hrs |,
-| Achievement Functionality Implementation - MOBILE | [#814](https://github.com/bounswe/bounswe2023group5/issues/814) | 4 hrs |
-| Modifying ProfilePage with Agreed UI Design Decisions - MOBILE | [#815](https://github.com/bounswe/bounswe2023group5/issues/815) | 3 hrs |
-| Vote Functionality Implementation - MOBILE | [#838](https://github.com/bounswe/bounswe2023group5/issues/838) | 3 hrs |
-| Add App Icon and Change App Name for Mobile App | [#843](https://github.com/bounswe/bounswe2023group5/issues/843) | 3 hrs |
+| Profile Page Implementation - MOBILE | Feature|  [#813](https://github.com/bounswe/bounswe2023group5/issues/813) | 5 hrs |,
+| Achievement Functionality Implementation - MOBILE | Feature | [#814](https://github.com/bounswe/bounswe2023group5/issues/814) | 4 hrs |
+| Modifying ProfilePage with Agreed UI Design Decisions - MOBILE | Feature| [#815](https://github.com/bounswe/bounswe2023group5/issues/815) | 3 hrs |
+| Vote Functionality Implementation - MOBILE | Feature| [#838](https://github.com/bounswe/bounswe2023group5/issues/838) | 3 hrs |
+| Add App Icon and Change App Name for Mobile App | Feature| [#843](https://github.com/bounswe/bounswe2023group5/issues/843) | 3 hrs |
 | Adding My Individual Contributions to First Milestone Deliverables | Documentation| [#930](https://github.com/bounswe/bounswe2023group5/issues/930) | 2 hrs |
 </ul>
 
