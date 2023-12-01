@@ -802,7 +802,7 @@ Abbreviations:
 </details>
 
 
-<details><summary><h4>Forum Service</h4></summary>
+<details><summary><h4>Achievement Service</h4></summary>
 
 <details><summary><h4> 1. createAchievement Method Tests:</h4></summary>
 
@@ -930,6 +930,122 @@ Abbreviations:
 
 </details>
 </blockquote>
+
+<blockquote>
+<details><summary><h4>Post Service</h4></summary>
+
+<details><summary><h4> 1. GetPostList Method Tests:</h4></summary>
+
+**Test Case 1: testGetPostList_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Retrieving a list of posts successfully.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Valid user email is provided, and a list of posts is returned.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A non-null list of GetPostListResponseDto should be returned.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 2. GetPostById Method Tests:</h4></summary>
+
+**Test Case 2: testGetPostById_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Successfully retrieving a post by its ID.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Post exists and is retrieved successfully for the given ID and user email.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A non-null GetPostDetailResponseDto should be returned.</li>
+</ul>
+</blockquote>
+
+**Test Case 3: testGetPostById_NotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the specified post ID doesn't exist.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Post ID does not exist.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 3. CreatePost Method Tests:</h4></summary>
+
+**Test Case 4: testCreatePost_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Successfully creating a new post.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Valid post creation request and user are provided.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A non-null Post object should be returned and saved.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 4. EditPost Method Tests:</h4></summary>
+
+**Test Case 5: testEditPost_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Successfully editing an existing post.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Valid post ID, edit request, and user are provided.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The post should be updated with the new details and returned.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 5. DeletePost Method Tests:</h4></summary>
+
+**Test Case 6: testDeletePost_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Successfully deleting an existing post.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Valid post ID and user are provided.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The post should be marked as deleted and returned.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 6. GetUserPostList Method Tests:</h4></summary>
+
+**Test Case 7: testGetUserPostList_Success**
+<blockquote>
+<ul>
+<li>Functionality Tested: Retrieving a list of posts created by a specific user.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Valid user is provided.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A non-null list of Post objects should be returned.</li>
+</ul>
+</blockquote>
+</details>
+
+</details>
+</blockquote>
+
 
 
 ## 8. General Test Plan For The Project
