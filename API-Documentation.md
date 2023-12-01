@@ -1307,7 +1307,7 @@ Auth controller consist of authorization related endpoints such as register, log
 * Verification of reset code (api/auth/verify-reset-code)
 Verify the reset code provided by the user
 ```json
-string
+"string"
 ```
 * Register user (api/auth/register)
 Endpoint that handles register operation
