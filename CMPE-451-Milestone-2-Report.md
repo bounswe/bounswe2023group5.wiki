@@ -1061,6 +1061,215 @@ For direct access to the API, use the following link:
 </details>
 </blockquote>
 
+<blockquote>
+<details><summary><h4>Vote Service</h4></summary>
+
+<details><summary><h4> 1. getAllVotes Method Tests:</h4></summary>
+
+**Test Case 1: getAllVotes_RetrieveAllVotes**
+<blockquote>
+<ul>
+<li>Functionality Tested: Retrieving all votes based on a given filter.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Filter applied, and votes are retrieved successfully.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A list of votes should be returned, matching the applied filter.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 2. getVote Method Tests:</h4></summary>
+
+**Test Case 2: getVote_VoteFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Retrieving a specific vote by its ID.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Vote exists and is successfully retrieved.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The specified vote should be returned.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 3. addVote Method Tests:</h4></summary>
+
+**Test Case 3: addVote_SuccessfullyAdded**
+<blockquote>
+<ul>
+<li>Functionality Tested: Adding a new vote.</li>
+<li>Tested Cases:
+  <ul>
+    <li>New vote is added successfully.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The new vote should be added and returned.</li>
+</ul>
+</blockquote>
+
+**Test Case 4: addVote_ResourceNotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the resource for adding a vote doesn't exist.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Resource for vote addition does not exist.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 4. deleteVote Method Tests:</h4></summary>
+
+**Test Case 5: deleteVote_ResourceNotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Deleting a vote where the vote does not exist.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Attempt to delete a non-existing vote.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details><summary><h4>Review Service</h4></summary>
+
+<details><summary><h4>1. GetAllReviews Method Tests:</h4></summary>
+
+**Test Case 1: GetAllReviews_ReturnsAllReviews**
+<blockquote>
+<ul>
+<li>Functionality Tested: Retrieving all reviews based on provided filters.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Filters set for gameId, reviewedBy, withDeleted, sortBy, and sortDirection.</li>
+    <li>Valid return of review list from the repository.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A non-null list of GetAllReviewsResponseDto is returned.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4>2. GetReview Method Tests:</h4></summary>
+
+**Test Case 2: GetReview_ReturnsReview**
+<blockquote>
+<ul>
+<li>Functionality Tested: Retrieving a single review by its ID.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Review with the specified ID exists.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A non-null GetAllReviewsResponseDto corresponding to the given ID is returned.</li>
+</ul>
+</blockquote>
+
+**Test Case 3: GetReview_ReviewNotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the specified review ID does not exist.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Review with the specified ID does not exist.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4>3. AddReview Method Tests:</h4></summary>
+
+**Test Case 4: AddReview_SuccessfullyAdded**
+<blockquote>
+<ul>
+<li>Functionality Tested: Successfully adding a new review.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Valid review data is provided.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The review should be successfully added and returned.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4>4. UpdateReview Method Tests:</h4></summary>
+
+**Test Case 5: UpdateReview_SuccessfullyUpdated**
+<blockquote>
+<ul>
+<li>Functionality Tested: Successfully updating an existing review.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Review exists and valid update data is provided.</li>
+  </ul>
+</li>
+<li>Expected Outcome: Review should be successfully updated.</li>
+</ul>
+</blockquote>
+
+**Test Case 6: UpdateReview_ReviewNotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the review to update is not found.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Review with the specified ID does not exist.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4>5. DeleteReview Method Tests:</h4></summary>
+
+**Test Case 7: DeleteReview_SuccessfullyDeleted**
+<blockquote>
+<ul>
+<li>Functionality Tested: Successfully deleting a review.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Review exists for the given ID.</li>
+  </ul>
+</li>
+<li>Expected Outcome: Review should be successfully deleted.</li>
+</ul>
+</blockquote>
+
+**Test Case 8: DeleteReview_ReviewNotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the review to delete is not found.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Review with the specified ID does not exist.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+</details>
+</blockquote>
+
 
 
 ## 8. General Test Plan For The Project
