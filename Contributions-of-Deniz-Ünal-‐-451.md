@@ -1,5 +1,7 @@
 ### Member: [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Deniz-%C3%9Cnal)
 
+<details><summary><h1>Milestone 1</h1></summary>
+<ul> 
 ### Responsibilities
 I had various responsibilities until the first milestone. Some of those were:
 
@@ -92,3 +94,117 @@ Overall, I feel I contributed greatly to the project's development.
 
 ### Additional Information
 I've participated in all the meetings, and regularly communicated with mobile and frontend groups to make sure all groups are on the same page with backend. 
+
+</ul>
+</details>
+
+<details><summary><h1>Milestone 2</h1></summary>
+<ul>
+
+## Responsibilities
+
+Over the course of four weeks, I had various responsibilities in the project. Those responsibilities were mostly related to back-end the application, but I also contributed other fields of the project. My responsibilities were:
+
+- Taking part of decision processes in back-end team, such as designing the endpoints.
+- Attending the lab hours and taking notes if I am a note taker.
+- Checking the status of lab reports. (checked if something is missing, will it be deployed on time)
+- Implementing various parts in back-end such as posts, achievements, image uploading functionality
+- Improved various parts of old endpoints 
+- Helping implementation of CI/CD.
+- Resolving bugs I encountered.
+- Extensively reviewing and testing pull requests
+
+To sum up, I believe that I was an active member and I have contributed equally to the team's efforts, working on various implementation and documentation tasks. 
+
+
+
+### Main Contributions
+#### Code-related significant issues
+<details><summary>All</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Implementing create-game endpoint | Feature | [#557](https://github.com/bounswe/bounswe2023group5/issues/557) |
+| Forum Post Implementation - Backend | Feature | [#628](https://github.com/bounswe/bounswe2023group5/issues/628) |
+| Implementing image uploading functionality | Feature | [#698](https://github.com/bounswe/bounswe2023group5/issues/698) |
+| Creating achievement entity | Feature | [#805](https://github.com/bounswe/bounswe2023group5/issues/805) |
+| Achievement CRUD endpoints and grant-achievement endpoint | Feature | [#806](https://github.com/bounswe/bounswe2023group5/issues/806) |
+| get-game-achievements endpoint and adding achievements to posts  | Feature | [#807](https://github.com/bounswe/bounswe2023group5/issues/807) |
+| Returning join status for groups | Enhancement | [#827](https://github.com/bounswe/bounswe2023group5/issues/827) |
+
+</ul>
+</details>
+
+
+#### Management-related significant issues
+<details><summary>All</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Describe changes made since Milestone 1 for process impr | Documentation | [#784](https://github.com/bounswe/bounswe2023group5/issues/784) |
+| API endpoints documentation and links | Documentation | [#791](https://github.com/bounswe/bounswe2023group5/issues/791) |
+| Generated unit test reports | Documentation | [#793](https://github.com/bounswe/bounswe2023group5/issues/793) |
+| Adding My Individual Contributions to Second Milestone Deliverables | Documentation | [#926](https://github.com/bounswe/bounswe2023group5/issues/926) |
+
+</ul>
+</details>
+
+### Pull Requests
+<details><summary>Opened</summary>
+<ul>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Backend/forum post | [#658](https://github.com/bounswe/bounswe2023group5/pull/658)|
+| added filtering by forum to get-post-list endpoint | [#662](https://github.com/bounswe/bounswe2023group5/pull/662)|
+| get-post-list now returns user object rather than just id | [#672](https://github.com/bounswe/bounswe2023group5/pull/672)|
+| get-post-list and get-post-detail improvements | [#729](https://github.com/bounswe/bounswe2023group5/pull/729)|
+| Backend/image upload | [#751](https://github.com/bounswe/bounswe2023group5/pull/751)|
+| populated tags in get-post-detail and get-post-list endpoints | [#752](https://github.com/bounswe/bounswe2023group5/pull/752)|
+| Backend/achievement model | [#826](https://github.com/bounswe/bounswe2023group5/pull/826)|
+| group/get and get-all join status return | [#828](https://github.com/bounswe/bounswe2023group5/pull/828)|
+| grant-achievement now adds achievement to profile instead of user | [#846](https://github.com/bounswe/bounswe2023group5/pull/846)|
+| added achievement/delete-by-name endpoint | [#851](https://github.com/bounswe/bounswe2023group5/pull/851)|
+| added filtering by tags to get-post-list endpoint | [#857](https://github.com/bounswe/bounswe2023group5/pull/857)|
+| populated achievement in get-post-list | [#873](https://github.com/bounswe/bounswe2023group5/pull/873)|
+| resolved an error that is caused by argument type change in the main | [#875](https://github.com/bounswe/bounswe2023group5/pull/875)|
+| Backend/junit achievement post | [#929](https://github.com/bounswe/bounswe2023group5/pull/929)|
+
+</ul>
+</details>
+
+<details><summary>Merged</summary>
+<ul>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Backend/validation implementation | [#653](https://github.com/bounswe/bounswe2023group5/pull/653)
+| Voting Implementation - BE | [#656](https://github.com/bounswe/bounswe2023group5/pull/656)
+| backend forum moderation is added | [#663](https://github.com/bounswe/bounswe2023group5/pull/663)
+| Backend/forum Comment Feature is Implemented | [#673](https://github.com/bounswe/bounswe2023group5/pull/673)
+| Review improvements fixes | [#730](https://github.com/bounswe/bounswe2023group5/pull/730)
+| Delete achievement fix | [#895](https://github.com/bounswe/bounswe2023group5/pull/895)
+
+</ul>
+</details>
+<details><summary>Reviewed</summary>
+<ul>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Backend/validation implementation | [#653](https://github.com/bounswe/bounswe2023group5/pull/653)
+| Voting Implementation - BE | [#656](https://github.com/bounswe/bounswe2023group5/pull/656)
+| backend forum moderation is added | [#663](https://github.com/bounswe/bounswe2023group5/pull/663)
+| Backend/forum Comment Feature is Implemented | [#673](https://github.com/bounswe/bounswe2023group5/pull/673)
+| Review improvements fixes | [#730](https://github.com/bounswe/bounswe2023group5/pull/730)
+| Delete achievement fix | [#895](https://github.com/bounswe/bounswe2023group5/pull/895)
+</ul>
+</details>
+
+### Additional Information
+I've continued participating in all the meetings (except one where I was not available), and regularly communicated with mobile and frontend groups to make sure all groups are on the same page with backend.
+
+</ul>
+</details>
