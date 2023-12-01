@@ -134,23 +134,23 @@ I have various management related contributions to the project but I believe tha
 
 | Title | PR | Conflict |
 | --- | --- | --- |
-| Frontend admin page | [#675](https://github.com/bounswe/bounswe2023group5/pull/675) ||
-| Frontend/forum | [#676](https://github.com/bounswe/bounswe2023group5/pull/676) ||
-| Review implementation  | [#677](https://github.com/bounswe/bounswe2023group5/pull/677) ||
-| Report/lab report 6| [#723](https://github.com/bounswe/bounswe2023group5/pull/723) ||
-| Add Ban User and Give Admin Permission Functionality -FE   | [#766](https://github.com/bounswe/bounswe2023group5/pull/766) ||
-| Frontend/remove imports| [#809](https://github.com/bounswe/bounswe2023group5/pull/809) ||
-| Changed other eslint rules| [#819](https://github.com/bounswe/bounswe2023group5/pull/819) ||
-| Frontend/profile page| [#865](https://github.com/bounswe/bounswe2023group5/pull/865) ||
-| Frontend/groups improvements | [#871](https://github.com/bounswe/bounswe2023group5/pull/871) ||
-| Frontend/achievement post| [#876](https://github.com/bounswe/bounswe2023group5/pull/876) ||
-| Frontend/profile achievements| [#880](https://github.com/bounswe/bounswe2023group5/pull/880) ||
-| Fixes undefined rating bug| [#882](https://github.com/bounswe/bounswe2023group5/pull/882) ||
-| Frontend Replace Alerts With Toasters| [#888](https://github.com/bounswe/bounswe2023group5/pull/888) ||
-| Group image refactor in Groups page| [#891](https://github.com/bounswe/bounswe2023group5/pull/891) ||
-| Frontend last activities| [#899](https://github.com/bounswe/bounswe2023group5/pull/899) ||
-| Replace remaining Alerts| [#900](https://github.com/bounswe/bounswe2023group5/pull/900) ||
-| fix last activity bug| [#903](https://github.com/bounswe/bounswe2023group5/pull/903) ||
+| added only admin or reviewer can update or delete reviews | [#664](https://github.com/bounswe/bounswe2023group5/pull/664) ||
+| removed AdminRequired in delete review | [#669](https://github.com/bounswe/bounswe2023group5/pull/669) ||
+| get-post-list now returns user object rather than just id | [#672](https://github.com/bounswe/bounswe2023group5/pull/672) ||
+| get-post-list and get-post-detail improvements | [#729](https://github.com/bounswe/bounswe2023group5/pull/729) ||
+| added group moderation(ban user, remove moderator, add moderator) | [#750](https://github.com/bounswe/bounswe2023group5/pull/750) ||
+| populated tags in get-post-detail and get-post-list endpoints | [#752](https://github.com/bounswe/bounswe2023group5/pull/752) ||
+| Add Game Icon Field to Create Game Page | [#771](https://github.com/bounswe/bounswe2023group5/pull/771) ||
+| implemented apply to a private group feature  | [#874](https://github.com/bounswe/bounswe2023group5/pull/874) ||
+| modified tests according to password hashing | [#659](https://github.com/bounswe/bounswe2023group5/pull/659) ||
+| Backend admin role | [#660](https://github.com/bounswe/bounswe2023group5/pull/660) ||
+| Backend/achievement model | [#826](https://github.com/bounswe/bounswe2023group5/pull/826) ||
+| added last activities(review, post, comment,vote) | [#841](https://github.com/bounswe/bounswe2023group5/pull/841) ||
+| grant-achievement now adds achievement to profile instead of user  | [#846](https://github.com/bounswe/bounswe2023group5/pull/846) ||
+| Backend/profile | [#854](https://github.com/bounswe/bounswe2023group5/pull/854) ||
+| implemented junit tests for comment service | [#917](https://github.com/bounswe/bounswe2023group5/pull/917) ||
+| added group service unit tests | [#921](https://github.com/bounswe/bounswe2023group5/pull/921) ||
+| Backend/junit achievement post | [#929](https://github.com/bounswe/bounswe2023group5/pull/929) ||
 
 </details>
 
@@ -159,26 +159,25 @@ I have various management related contributions to the project but I believe tha
 
 | Title | PR | Conflict |
 | --- | --- | --- |
-| Frontend admin page | [#675](https://github.com/bounswe/bounswe2023group5/pull/675) ||
-| Frontend/forum | [#676](https://github.com/bounswe/bounswe2023group5/pull/676) ||
-| Review implementation  | [#677](https://github.com/bounswe/bounswe2023group5/pull/677) ||
-| Report/lab report 6| [#723](https://github.com/bounswe/bounswe2023group5/pull/723) ||
-| Add Ban User and Give Admin Permission Functionality -FE   | [#766](https://github.com/bounswe/bounswe2023group5/pull/766) ||
-| Frontend/remove imports| [#809](https://github.com/bounswe/bounswe2023group5/pull/809) ||
-| Changed other eslint rules| [#819](https://github.com/bounswe/bounswe2023group5/pull/819) ||
-| Frontend/profile page| [#865](https://github.com/bounswe/bounswe2023group5/pull/865) ||
-| Frontend/groups improvements | [#871](https://github.com/bounswe/bounswe2023group5/pull/871) ||
-| Frontend/achievement post| [#876](https://github.com/bounswe/bounswe2023group5/pull/876) ||
-| Frontend/profile achievements| [#880](https://github.com/bounswe/bounswe2023group5/pull/880) ||
-| Fixes undefined rating bug| [#882](https://github.com/bounswe/bounswe2023group5/pull/882) ||
-| Frontend Replace Alerts With Toasters| [#888](https://github.com/bounswe/bounswe2023group5/pull/888) ||
-| Group image refactor in Groups page| [#891](https://github.com/bounswe/bounswe2023group5/pull/891) ||
-| Frontend/game page additions| [#897](https://github.com/bounswe/bounswe2023group5/pull/897) ||
-| Frontend last activities| [#899](https://github.com/bounswe/bounswe2023group5/pull/899) ||
-| Replace remaining Alerts| [#900](https://github.com/bounswe/bounswe2023group5/pull/900) ||
-| fix last activity bug| [#903](https://github.com/bounswe/bounswe2023group5/pull/903) ||
+| added only admin or reviewer can update or delete reviews | [#664](https://github.com/bounswe/bounswe2023group5/pull/664) ||
+| removed AdminRequired in delete review | [#669](https://github.com/bounswe/bounswe2023group5/pull/669) ||
+| get-post-list now returns user object rather than just id | [#672](https://github.com/bounswe/bounswe2023group5/pull/672) ||
+| get-post-list and get-post-detail improvements | [#729](https://github.com/bounswe/bounswe2023group5/pull/729) ||
+| added group moderation(ban user, remove moderator, add moderator) | [#750](https://github.com/bounswe/bounswe2023group5/pull/750) ||
+| populated tags in get-post-detail and get-post-list endpoints | [#752](https://github.com/bounswe/bounswe2023group5/pull/752) ||
+| Add Game Icon Field to Create Game Page | [#771](https://github.com/bounswe/bounswe2023group5/pull/771) ||
+| implemented apply to a private group feature  | [#874](https://github.com/bounswe/bounswe2023group5/pull/874) ||
+| modified tests according to password hashing | [#659](https://github.com/bounswe/bounswe2023group5/pull/659) ||
+| Backend admin role | [#660](https://github.com/bounswe/bounswe2023group5/pull/660) ||
+| Backend/achievement model | [#826](https://github.com/bounswe/bounswe2023group5/pull/826) ||
+| added last activities(review, post, comment,vote) | [#841](https://github.com/bounswe/bounswe2023group5/pull/841) ||
+| grant-achievement now adds achievement to profile instead of user  | [#846](https://github.com/bounswe/bounswe2023group5/pull/846) ||
+| Backend/profile | [#854](https://github.com/bounswe/bounswe2023group5/pull/854) ||
+| implemented junit tests for comment service | [#917](https://github.com/bounswe/bounswe2023group5/pull/917) ||
+| added group service unit tests | [#921](https://github.com/bounswe/bounswe2023group5/pull/921) ||
+| Backend/junit achievement post | [#929](https://github.com/bounswe/bounswe2023group5/pull/929) ||
 
 </details>
 
 ## Additional Information:
-I regularly attended the classes, labs, team meetings and front-end team meetings. I tried to contribute as equal as my team members and I took various tasks to achieve my best. I started to implement CI/CD pipeline, but I could not finished the implementation, so I did not mention that issue. 
+I regularly attended the classes, labs, team meetings and back-end team meetings. I've also planned external meetings with front-end team members in order to avoid ambiguity among different tasks and discussed about requests and responses in general. I tried to contribute as equal as my team members and I took various tasks to achieve my best. I've also spent non-negligible effort on testing and documentation of my work.
