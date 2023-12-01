@@ -217,7 +217,7 @@ Abbreviations:
 | 2.5 | Accessibility | C | C | C ||
 | 2.6 | Standards | NS | NS | NS ||
 
-### 7. Generated Unit Test Reports
+## 7. Generated Unit Test Reports
 
 <blockquote>
 <details><summary><h4>Forum Service</h4></summary>
@@ -1091,10 +1091,10 @@ In the days leading to the milestone, the functionalities of the mobile part of 
 
 
 
-### 9. The status of the features in your software making use of the annotation technology.
+## 9. The status of the features in your software making use of the annotation technology.
 As of now, unfortunately we don’t have any feature that is making use of the annotations. Despite assigning research tasks on annotations to a couple of teammates for last two weeks, we couldn’t find time to delve deeper on the subject. This was mainly due to our focus on developing the core functionalities of the platform.
 
-### 10. Your plans for implementing functionalities associated with annotations 
+## 10. Your plans for implementing functionalities associated with annotations 
 Regarding our plans for implementing functionalities associated with annotations, our first step involves dedicating time to understand annotations. We’re going to achieve this by studying the Web Annotation Data Model and reviewing relevant examples. Once we are comfortable with the annotations and we can agree upon a common approach we’re going to proceed with their implementation and integration into both our games and posts. Later we can utilize these annotations to strengthen links between different games, calculating similarities.
 
 ## 11. Individual Contributions
