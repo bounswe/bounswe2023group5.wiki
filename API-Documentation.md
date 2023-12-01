@@ -59,7 +59,7 @@ Edits/Updates a tag.
 ```
 
 * Delete tag (api/tag/delete)
-Delets a tag (softly). Returns true if deleting operations is successfull, throws an error otherwise.
+Delets a tag (softly). Returns true if deleting operations is successful, throws an error otherwise.
 ```json
 true
 ```
@@ -118,13 +118,13 @@ Creates/adds a review.
 ```
 
 * Update review (api/review/update)
-Edits/Updates a review. (Returns true if update is successfull, throws an error otherwise)
+Edits/Updates a review. (Returns true if update is successful, throws an error otherwise)
 ```json
 true
 ```
 
 * Delete review (api/review/delete)
-Delets a review (softly). Returns true if deleting operations is successfull, throws an error otherwise.
+Delets a review (softly). Returns true if deleting operations is successful, throws an error otherwise.
 ```json
 true
 ```
@@ -161,37 +161,37 @@ Updates information of a group
 }
 ```
 * Unban user (api/group/unban-user)
-Unbans a user which is banned from the group
+Unbans a user which is banned from the group, returns true if operation is succesful, throws error otherwise.
 ```json
 true
 ```
 * Remove moderator (api/group/remove-moderator)
-Remove the moderation rights of a user
+Remove the moderation rights of a user, returns true if operation is succesful, throws error otherwise.
 ```json
 true
 ```
 * Ban user (api/group/ban-user)
-Bans a user from the group
+Bans a user from the group, returns true if operation is succesful, throws error otherwise.
 ```json
 true
 ```
 * Add moderator (api/group/add-moderator)
-Add moderator to a group
+Add moderator to a group, returns true if operation is succesful, throws error otherwise.
 ```json
 true
 ```
 * Review application (api/group/review-application)
-Enable moderator to review an application of a user (specific to private groups)
+Enable moderator to review an application of a user (specific to private groups). If application is accepted, return true. Returns false if application is rejected
 ```json
 true
 ```
 * Leave group (api/group/leave)
-Leave membership of a group
+Leave membership of a group, returns true if succesful, throws an error otherwise.
 ```json
 true
 ```
 * Join group (api/group/join)
-Join a group
+Join a group. Returns true if joining is succesful, throws error otherwise.
 ```json
 true
 ```
@@ -224,7 +224,7 @@ Create a group
 }
 ```
 * Apply to group (api/group/apply)
-Apply to a private group (specific to private groups)
+Apply to a private group (specific to private groups). Returns true if application is successful, throws error otherwise.
 ```json
 true
 ```
@@ -375,12 +375,12 @@ Get list of groups (Optional : Filtering)
 ]
 ```
 * Remove tag (api/group/remove-tag)
-Remove tag of a group
+Remove tag of a group. Returns true if removing is successful, throws error otherwise.
 ```json
 true
 ```
 * Delete group (api/group/delete)
-Delete (softly) a group
+Delete (softly) a group. Returns true if deletion is successful, throws error otherwise.
 ```json
 true
 ```
@@ -389,12 +389,12 @@ true
 Forum controller consist of two endpoints which are basically implementation of forum specific functionalities. Since only groups and games have forums and these forums are created with the creation of groups and games concurrently, there aren't any create or get endpoints for forums since they can be accessed through games and groups referentially.
 
 * Unban user (api/forum/unban-user)
-Unbans user which is banned before from the forum
+Unbans user which is banned before from the forum. Returns true if unbanning is successful, throws error otherwise.
 ```json
 true
 ```
 * Ban user (api/forum/ban-user)
-Bans user from forum
+Bans user from forum. Returns true if banning is successful, throws error otherwise.
 ```json
 true
 ```
@@ -1230,7 +1230,7 @@ Retrieve game detail by providing game name (instead of gameId)
 }
 ```
 * Remove a tag from game (api/game/remove-tag)
-Remove a tag from the specified game
+Remove a tag from the specified game. Returns true if removing is successful, throws error otherwise.
 ```json
 true
 ```
@@ -1352,10 +1352,10 @@ Endpoint that handles login operation
 * Forgot password (api/auth/forgot-password)
 Endpoint that handles forgot password operation (including sending mail, etc.)
 ```json
-string
+"string"
 ```
 * Change password (api/auth/change-password)
-Endpoint that handles change password operation (including old password matching)
+Endpoint that handles change password operation (including old password matching). Returns true if change password request is sent, throws error otherwise.
 ```json
 true
 ```
@@ -1447,13 +1447,14 @@ Image controller consists of single endpoint which is simply uploads the provide
 
 * Update image (api/image/upload)
 ```json
-string
+"string"
 ```
 
 ### User
 User controller consist of endpoints which are used inside other endpoints through API calls in backend. In other words, these endpoints are used by backend developers, basic users of our web application don't directly access these endpoints. (Note : Reader can think "Profile" entity to be an abstraction of our "User" entity. Profile enpoints are open to outside users whereas user endpoints are not.)
 
 * Change role of a user (api/user/change-role)
+Returns true if changing role is successful, throws error otherwise.
 ```json
 true
 ```
@@ -1474,6 +1475,7 @@ true
 ]
 ```
 * Delete a user (api/user/delete)
+Returns true if deletion is successful, throws error otherwise.
 ```json
 true
 ```
