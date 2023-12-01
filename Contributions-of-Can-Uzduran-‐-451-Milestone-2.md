@@ -98,35 +98,35 @@ I have various management related contributions to the project but I believe tha
 
 | Title | PR | Conflict |
 | --- | --- | --- |
-| Backend/validation implementation | [#653](https://github.com/bounswe/bounswe2023group5/pull/653) | Conflict |
-| tags are kept as ids instead - fix | [#654](https://github.com/bounswe/bounswe2023group5/pull/654) | Conflict |
-| implemented game review functionality | [#655](https://github.com/bounswe/bounswe2023group5/pull/655) | Conflict |
-| Voting Implementation - BE | [#656](https://github.com/bounswe/bounswe2023group5/pull/656) | Conflict |
-| objects as query param fix | [#661](https://github.com/bounswe/bounswe2023group5/pull/661) | Conflict |
-| Get reviews return username | [#665](https://github.com/bounswe/bounswe2023group5/pull/665) | Conflict |
-| createdAt field is added to response dto of reviews | [#667](https://github.com/bounswe/bounswe2023group5/pull/667) | Conflict |
-| review char limit fix | [#725](https://github.com/bounswe/bounswe2023group5/pull/725) | Conflict |
-| Review improvements fixes | [#730](https://github.com/bounswe/bounswe2023group5/pull/730) | Conflict |
-| Get game improvements and additions | [#732](https://github.com/bounswe/bounswe2023group5/pull/732) | Conflict |
-| same tag was being added to game - fixed | [#734](https://github.com/bounswe/bounswe2023group5/pull/734) | Conflict |
-| group implementation (get-all, get, create) | [#740](https://github.com/bounswe/bounswe2023group5/pull/740) | Conflict |
-| bugfix on tag type validator  | [#741](https://github.com/bounswe/bounswe2023group5/pull/741) | Conflict |
-| Tag operations implementation (game and group) | [#746](https://github.com/bounswe/bounswe2023group5/pull/746) | Conflict |
-| Delete group implementation | [#753](https://github.com/bounswe/bounswe2023group5/pull/753) | Conflict |
-| Edit group functionality is added | [#755](https://github.com/bounswe/bounswe2023group5/pull/755) | Conflict |
-| tag is populated in the response dtos | [#762](https://github.com/bounswe/bounswe2023group5/pull/762) | Conflict |
-| Id and createdAt fields are added to response dto of getGroup | [#768](https://github.com/bounswe/bounswe2023group5/pull/768) | Conflict |
-| Image controller swagger fix | [#772](https://github.com/bounswe/bounswe2023group5/pull/772) | Conflict |
-| Group tag population fix | [#829](https://github.com/bounswe/bounswe2023group5/pull/829) | Conflict |
-| Meta Achievements Implementation  | [#833](https://github.com/bounswe/bounswe2023group5/pull/833) | Conflict |
-| Auth service test fix (profile repository is mocked) | [#835](https://github.com/bounswe/bounswe2023group5/pull/835) | Conflict |
-| Get group and tag fixes | [#848](https://github.com/bounswe/bounswe2023group5/pull/848) | Conflict |
-| Changed return type of group detail | [#853](https://github.com/bounswe/bounswe2023group5/pull/853) | Conflict |
-| Is deleted criteria is added twice, hence fixed | [#860](https://github.com/bounswe/bounswe2023group5/pull/860) | Conflict |
-| arrays as query parameter fix (axios) | [#877](https://github.com/bounswe/bounswe2023group5/pull/877) | Conflict |
-| Delete achievement fix | [#895](https://github.com/bounswe/bounswe2023group5/pull/895) | Conflict |
-| JUnit tests for review service is implemented | [#911](https://github.com/bounswe/bounswe2023group5/pull/911) | Conflict |
-| JUnit tests for vote service are implemented | [#920](https://github.com/bounswe/bounswe2023group5/pull/920) | Conflict |
+| Backend/validation implementation | [#653](https://github.com/bounswe/bounswe2023group5/pull/653) | |
+| tags are kept as ids instead - fix | [#654](https://github.com/bounswe/bounswe2023group5/pull/654) | |
+| implemented game review functionality | [#655](https://github.com/bounswe/bounswe2023group5/pull/655) | |
+| Voting Implementation - BE | [#656](https://github.com/bounswe/bounswe2023group5/pull/656) | |
+| objects as query param fix | [#661](https://github.com/bounswe/bounswe2023group5/pull/661) | |
+| Get reviews return username | [#665](https://github.com/bounswe/bounswe2023group5/pull/665) | |
+| createdAt field is added to response dto of reviews | [#667](https://github.com/bounswe/bounswe2023group5/pull/667) | |
+| review char limit fix | [#725](https://github.com/bounswe/bounswe2023group5/pull/725) | |
+| Review improvements fixes | [#730](https://github.com/bounswe/bounswe2023group5/pull/730) | |
+| Get game improvements and additions | [#732](https://github.com/bounswe/bounswe2023group5/pull/732) | |
+| same tag was being added to game - fixed | [#734](https://github.com/bounswe/bounswe2023group5/pull/734) | |
+| group implementation (get-all, get, create) | [#740](https://github.com/bounswe/bounswe2023group5/pull/740) | |
+| bugfix on tag type validator  | [#741](https://github.com/bounswe/bounswe2023group5/pull/741) | |
+| Tag operations implementation (game and group) | [#746](https://github.com/bounswe/bounswe2023group5/pull/746) | |
+| Delete group implementation | [#753](https://github.com/bounswe/bounswe2023group5/pull/753) | |
+| Edit group functionality is added | [#755](https://github.com/bounswe/bounswe2023group5/pull/755) | |
+| tag is populated in the response dtos | [#762](https://github.com/bounswe/bounswe2023group5/pull/762) | |
+| Id and createdAt fields are added to response dto of getGroup | [#768](https://github.com/bounswe/bounswe2023group5/pull/768) | |
+| Image controller swagger fix | [#772](https://github.com/bounswe/bounswe2023group5/pull/772) | |
+| Group tag population fix | [#829](https://github.com/bounswe/bounswe2023group5/pull/829) | |
+| Meta Achievements Implementation  | [#833](https://github.com/bounswe/bounswe2023group5/pull/833) | |
+| Auth service test fix (profile repository is mocked) | [#835](https://github.com/bounswe/bounswe2023group5/pull/835) | |
+| Get group and tag fixes | [#848](https://github.com/bounswe/bounswe2023group5/pull/848) | |
+| Changed return type of group detail | [#853](https://github.com/bounswe/bounswe2023group5/pull/853) | |
+| Is deleted criteria is added twice, hence fixed | [#860](https://github.com/bounswe/bounswe2023group5/pull/860) | |
+| arrays as query parameter fix (axios) | [#877](https://github.com/bounswe/bounswe2023group5/pull/877) | |
+| Delete achievement fix | [#895](https://github.com/bounswe/bounswe2023group5/pull/895) | |
+| JUnit tests for review service is implemented | [#911](https://github.com/bounswe/bounswe2023group5/pull/911) | |
+| JUnit tests for vote service are implemented | [#920](https://github.com/bounswe/bounswe2023group5/pull/920) | |
 
 </details>
 
