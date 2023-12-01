@@ -67,7 +67,7 @@ To sum up, I believe that I was an active member and I have contributed equally 
 | Vote Functionality Implementation - MOBILE | Feature| [#838](https://github.com/bounswe/bounswe2023group5/issues/838) | 3 hrs |
 | Add App Icon and Change App Name for Mobile App | Feature| [#843](https://github.com/bounswe/bounswe2023group5/issues/843) | 3 hrs |
 | Adding My Individual Contributions to First Milestone Deliverables | Documentation| [#930](https://github.com/bounswe/bounswe2023group5/issues/930) | 2 hrs |
-| Add Summary of the Project Status to Milestone 2 | Documentation| [#932](https://github.com/bounswe/bounswe2023group5/issues/932) | 2 hrs |
+| Add Summary of the Project Status to Milestone 2 | Documentation| [#931](https://github.com/bounswe/bounswe2023group5/issues/931) | 2 hrs |
 </ul>
 
 </details>
