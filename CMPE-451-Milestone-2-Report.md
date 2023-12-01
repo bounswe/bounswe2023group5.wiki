@@ -31,7 +31,7 @@
 - [Table Of Contents](#table-of-contents)
 - [1. Executive Summary](#1-executive-summary)
   - [1.1 Summary of the Project Status](#1-executive-summary)
-- [2. Customer Feedback and Reflections](#2-a-summary-of-the-customer-feedback-and-reflections)
+- [2. Customer Feedback and Reflections](#2-customer-feedback-and-reflections)
 - [3. Changes has made since Milestone 1 or planned for the future to improve the development.](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
    - [3.1 General](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
    - [3.2 Frontend](#3-changes-has-made-since-milestone-1-or-planned-for-the-future-to-improve-the-development)
@@ -234,7 +234,7 @@ Regarding our plans for implementing functionalities associated with annotations
 
 - [Ege Ekşi]()
 
-- [Halis Bal]()
+- [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Halis-Bal-451)
 
 - [Harun Sami Çelik]()
 
