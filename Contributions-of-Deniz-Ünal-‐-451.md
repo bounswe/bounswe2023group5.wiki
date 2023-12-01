@@ -144,10 +144,11 @@ To sum up, I believe that I was an active member and I have contributed equally 
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
-| Describe changes made since Milestone 1 for process impr | Documentation | [#784](https://github.com/bounswe/bounswe2023group5/issues/784) |
-| API endpoints documentation and links | Documentation | [#791](https://github.com/bounswe/bounswe2023group5/issues/791) |
-| Generated unit test reports | Documentation | [#793](https://github.com/bounswe/bounswe2023group5/issues/793) |
+| Describe changes made since Milestone 1 for process improvement | Documentation | [#784](https://github.com/bounswe/bounswe2023group5/issues/784) |
 | Adding My Individual Contributions to Second Milestone Deliverables | Documentation | [#926](https://github.com/bounswe/bounswe2023group5/issues/926) |
+| Preparing the API documentation: endpoint explanations | Documentation | [#935](https://github.com/bounswe/bounswe2023group5/issues/935) |
+| Preparing a Report for Achievement Service Test | Documentation | [#937](https://github.com/bounswe/bounswe2023group5/issues/937) |
+| Preparing a Report for Post Service Test | Documentation | [#939](https://github.com/bounswe/bounswe2023group5/issues/939) |
 
 </ul>
 </details>
