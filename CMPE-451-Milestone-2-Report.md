@@ -211,7 +211,7 @@ Regarding our plans for implementing functionalities associated with annotations
 
 - [Mehmet Said Yolcu]()
 
-- [Zeynep Baydemir]()
+- [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Zeynep-Baydemir-Individual-Contributions-%E2%80%90-451-Milestone-2)
 
 ## 8. Deliverables
 ### 8.1 Requirements
