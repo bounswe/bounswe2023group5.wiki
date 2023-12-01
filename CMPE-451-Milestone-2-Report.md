@@ -607,6 +607,200 @@ Abbreviations:
 </details>
 </blockquote>
 
+<blockquote>
+<details><summary><h4>Comment Service</h4></summary>
+
+<details><summary><h4> 1. createComment Method Tests:</h4></summary>
+
+**Test Case 1: createComment_SuccessfulCreation**
+<blockquote>
+<ul>
+<li>Functionality Tested: Creating a comment on a post successfully.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Post exists, profile exists, and comment creation is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A new comment should be successfully created and saved.</li>
+</ul>
+</blockquote>
+
+**Test Case 2: createComment_PostNotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the specified post doesn't exist.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Post does not exist.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 2. replyComment Method Tests:</h4></summary>
+
+**Test Case 3: replyComment_SuccessfulReply**
+<blockquote>
+<ul>
+<li>Functionality Tested: Replying to a comment on a post.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Parent comment exists, profile exists, and reply comment creation is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A reply to the comment should be successfully created and saved.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 3. editComment Method Tests:</h4></summary>
+
+**Test Case 4: editComment_SuccessfulEdit**
+<blockquote>
+<ul>
+<li>Functionality Tested: Editing an existing comment.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Comment exists and edit operation is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The comment should be successfully edited and updated.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 4. deleteComment Method Tests:</h4></summary>
+
+**Test Case 5: deleteComment_SuccessfulDeletion**
+<blockquote>
+<ul>
+<li>Functionality Tested: Deleting an existing comment.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Comment exists and deletion operation is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The comment should be successfully marked as deleted.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 5. getUserCommentList Method Tests:</h4></summary>
+
+**Test Case 6: getUserCommentList_SuccessfulRetrieval**
+<blockquote>
+<ul>
+<li>Functionality Tested: Retrieving a list of comments made by a user.</li>
+<li>Tested Cases:
+  <ul>
+    <li>User has made comments and retrieval operation is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: A list of comments made by the user should be successfully retrieved.</li>
+</ul>
+</blockquote>
+</details>
+
+</details>
+</blockquote>
+
+<blockquote>
+<details><summary><h4>Profile Service</h4></summary>
+
+<details><summary><h4> 1. Edit Profile Method Tests:</h4></summary>
+
+**Test Case 1: editProfile_SuccessfulEdit**
+<blockquote>
+<ul>
+<li>Functionality Tested: Editing a user's profile successfully.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Profile exists and edit operation is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The profile should be successfully updated.</li>
+</ul>
+</blockquote>
+
+**Test Case 2: editProfile_ProfileNotFound**
+<blockquote>
+<ul>
+<li>Functionality Tested: Handling the case when the specified profile doesn't exist.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Profile does not exist.</li>
+  </ul>
+</li>
+<li>Expected Outcome: ResourceNotFoundException should be thrown.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 2. Add Game to Profile Method Tests:</h4></summary>
+
+**Test Case 3: addGameToProfile_SuccessfulAddition**
+<blockquote>
+<ul>
+<li>Functionality Tested: Adding a game to a user's profile.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Profile and game exist, and addition operation is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The game should be successfully added to the profile.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 3. Remove Game from Profile Method Tests:</h4></summary>
+
+**Test Case 4: removeGameFromProfile_SuccessfulRemoval**
+<blockquote>
+<ul>
+<li>Functionality Tested: Removing a game from a user's profile.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Profile and game exist, and removal operation is successful.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The game should be successfully removed from the profile.</li>
+</ul>
+</blockquote>
+</details>
+
+<details><summary><h4> 4. Get Profile Method Tests:</h4></summary>
+
+**Test Case 5: getProfile_PrivateProfileAccessDenied**
+<blockquote>
+<ul>
+<li>Functionality Tested: Accessing a private profile by a non-owner and non-admin user.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Profile is private, and accessed by a non-owner and non-admin user.</li>
+  </ul>
+</li>
+<li>Expected Outcome: BadRequestException should be thrown.</li>
+</ul>
+</blockquote>
+
+**Test Case 6: getProfile_SuccessfulRetrieval**
+<blockquote>
+<ul>
+<li>Functionality Tested: Successfully retrieving a public profile.</li>
+<li>Tested Cases:
+  <ul>
+    <li>Profile is public and accessible.</li>
+  </ul>
+</li>
+<li>Expected Outcome: The profile should be successfully retrieved.</li>
+</ul>
+</blockquote>
+</details>
+
+</details>
+</blockquote>
 
 
 ## 8. General Test Plan For The Project
