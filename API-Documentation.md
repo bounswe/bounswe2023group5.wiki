@@ -2,6 +2,258 @@ Link to the API : [Swagger](http://ec2-16-16-166-22.eu-north-1.compute.amazonaws
 
 This documentation provides an overview of various controllers, including Tag, Review, Group, Forum, Vote, Profile, Post, Image, Game, Comment, Auth, User and Achievement. Each controller serves a specific purpose in managing different aspects and features of our application. This documentation offers insights into how to interact with these controllers effectively. Below documentation explains the functionality of each endpoint to facilitate seamless integration with our application via additionally providing *example responses* of each endpoint. (Required request body types or request parameters can be examined through Swagger documentation.)
 
+
+# Table of contents
+
+- [Table Of Contents](#table-of-contents)
+- [1. API Endpoint Explanations (Use Cases)](#1-api-endpoint-explanations-use-cases)
+- [2. API Documentation (Example Responses)](#2-api-documentation-example-responses)
+
+## 1. API Endpoint Explanations (Use Cases)
+
+### User Controller
+
+#### /get-all (GET)
+This endpoint allows any user, including guests, to retrieve a list of all users. Users can apply filters to narrow down the list based on specific criteria. The available filters include username, email, role, and account status (active or inactive). It is useful for users who want to find other users for interaction, like sending friend requests, or for admins who need to manage user accounts.
+
+#### /delete (DELETE)
+This endpoint is designated for removing a user account. It is primarily used by admins to delete accounts that violate terms of service or by users who wish to deactivate their own account. To delete an account, the specific user ID must be provided. This action is irreversible, so it's important that the user confirms their intention before the account is permanently deleted.
+
+#### /change-role (PUT)
+This endpoint is specifically for admins to change the role of a user. Roles include 'BASIC' or 'ADMIN'. This function is crucial for managing user permissions and access within the system. To change a user's role, the admin must provide the user's ID and the new role they should be assigned. This endpoint ensures that only authorized personnel can alter user roles, maintaining the security and integrity of the user management system.
+
+### Tag Controller 
+#### /create (POST)
+Admins can add neccessary tags using this endpoint. The color field need to be in hexadecimal format with "#" in front. The tagType can be one of the following:
+
+ART_STYLE, GENRE, DURATION, OTHER, MONETIZATION, PLATFORM, DEVELOPER, PLAYER_TYPE, POST, PRODUCTION, GROUP
+#### /update (POST)
+If there is a need to change something in the tag admins can use this endpoint. The usage is same with create endpoint except admin should add the id of the tag in the id parameter.
+#### /delete (DELETE)
+If the admin wants to remove a tag, this endpoint can be utilized. The id of the tag should be given in the id parameter.
+#### /get (GET)
+If any user (including guests) wants to get the information about a tag, this endpoint can be used. The id of the tag will be given as parameter.
+#### /get-all (GET)
+If any user (including guests) wants to get the information about all tags at the same time, this endpoint can be used. The user can filter using name, color and tagType which should exactly match the tags. If the isDeleted field is set to true, the deleted tags will also be returned.
+
+### Review Controller
+#### /create (POST)
+All registered users can add their reviews to specific games using this endpoint. Rating field should be a float between 0 and 5, gameId should exactly match the id of the game the user wants to review.
+#### /update (POST)
+If any user wants to update their reviews they can use this enpoint. Usage is same but there is no need to give gameId, id of the review should be given as parameter instead.
+#### /delete (DELETE)
+If a user wants to remove their review, or an admin finds the review inappropriate, they can use this endpoint to remove the review. The review id should be given as a parameter.
+#### /get (GET)
+If any user (including guests) wants to get the information about a review, this endpoint can be used. The id of the review will be given as parameter.
+#### /get-all (GET)
+If any user (including guests) wants to get the information about all reviews for a game at the same time, this endpoint can be used. The user can filter using gameId, and reviewer id which should exactly match the review fields. If the withDeleted field is set to true, the deleted reviews will also be returned. The user needs to specify sorting criteria and direction which can be the following:
+
+sortBy: OVERALL_VOTE, CREATION_DATE, VOTE_COUNT
+
+sortDirection: ASCENDING, DESCENDING
+
+### Group Controller
+#### /get-all (GET)
+This endpoint allows any user, including guests, to view a list of groups. Users can filter groups based on specific criteria like game name, title, or other attributes. For example, a user looking for gaming groups can filter by related tags or group titles. No authentication is required to access this information, making it user-friendly for newcomers exploring the platform.
+
+#### /get (GET)
+Users can access detailed information about a specific group using this endpoint. They just need to provide the group's unique identifier. This feature is particularly useful for users who want to learn more about a group they are interested in joining or following.
+
+#### /create (POST)
+Registered users who want to create a new group can use this endpoint. They need to provide necessary details like group title, description, and membership policy. This feature empowers users to build their own communities within the platform.
+
+#### /update (PUT)
+Group moderators can update group information using this endpoint. This could include changing the group's title, description, or rules. This functionality is essential for maintaining an up-to-date and relevant group space.
+
+#### /delete (DELETE)
+Group moderators can delete their group using this endpoint. This is a critical feature for managing the lifecycle of a group, especially if the group is no longer active or relevant.
+
+#### /add-tag (POST)
+Group moderators can use this endpoint to add specific tags to their group. This could include tags related to the group’s theme, activities, or interests. Tags help in better categorizing the group and making it easier for like-minded users to find it.
+
+#### /remove-tag (DELETE)
+Group moderators can remove tags from their group using this endpoint. This is useful for keeping the group's focus and tags relevant and up-to-date.
+
+#### /join (POST)
+Registered users can join a public group by using this endpoint. This feature facilitates community building by allowing users to become part of groups that interest them.
+
+#### /leave (POST)
+Members of a group can leave the group using this endpoint. This functionality respects user choice, allowing them to exit groups whenever they wish.
+
+#### /ban-user (PUT)
+Group moderators can ban users from their group using this endpoint. This is an important feature for maintaining a healthy and respectful group environment.
+
+#### /add-moderator (PUT)
+Group moderators can appoint moderators to their group using this endpoint. Moderators play a crucial role in overseeing group activities and ensuring that group rules are followed.
+
+#### /remove-moderator (PUT)
+This endpoint allows the removal of a moderator from a group. It is essential for group moderators to manage their team of moderators effectively.
+
+#### /unban-user (PUT)
+Group moderators can unban previously banned users using this endpoint. This feature provides a second chance to users who have improved their behavior.
+
+#### /apply (POST)
+Users can apply to join private groups using this endpoint. This feature is crucial for groups that require screening or approval before adding new members.
+
+#### /review-application (POST)
+Group moderators can review applications from users who wish to join the group. This process helps maintain the quality and relevance of the group's membership.
+
+#### /list-applications (GET)
+Group moderators can view a list of all applications to their group using this endpoint. This feature is vital for managing new member applications efficiently.
+
+### Forum Controller
+#### /ban-user (PUT)
+This endpoint allows moderators to ban a user from a specific forum. To ban a user, an admin must provide the forum's identifier and the user's identifier. The admin must be logged in and authorized to perform this action, which is verified through the Authorization header in the request. This feature is particularly useful in managing community conduct, allowing admins to restrict access to users who violate forum rules or community standards.
+
+#### /unban-user (PUT)
+This endpoint is used by moderators to unban a previously banned user from a forum. Similar to the ban-user endpoint, the admin must supply both the forum's and the user's identifiers. This action requires the admin to be logged in and have appropriate authorization. Unbanning a user is a crucial feature for restoring access to users who have been banned, either mistakenly or after they have complied with community guidelines or served a suspension period.
+
+### Vote Controller
+#### /create (POST)
+If any registered user wants to give a vote on some post, comment, game or review; they can utilize this endpoint. They can also cancel or change their vote types by sending this request again as they can not vote on the same thing twice. (Downvoting two times will cancel the first downvote, downvoting and upvoting will change the downvote to upvote) They need to specify type of vote, id of the thing that is voted, and the choice of the user which can be the following:
+
+voteType: GAME, COMMENT, REVIEW, POST
+
+choice: DOWNVOTE, UPVOTE
+
+#### /get (GET)
+If any user (including guests) wants to get the information about a vote, this endpoint can be used. The id of the vote will be given as parameter.
+
+#### /get-all (GET)
+If any user (including guests) wants to get the information about all votes at the same time, this endpoint can be used. The user can filter using typeId, choice, votedBy and voteType which should exactly match the vote fields. If the withDeleted field is set to true, the deleted votes will also be returned.
+
+
+### Profile Controller
+
+#### /get-activities (GET)
+Registered users can view their recent activities on the platform using this endpoint. After logging in, a user can access their activity history, such as game reviews, votes or comments they have made. This feature provides a personalized experience, allowing users to easily track and revisit their contributions on the platform.
+
+#### /get (GET)
+This endpoint allows any user, including guests, to view a user's profile if it is set to public. The user's ID is required as a parameter. Only the owner of the profile and admins will have access to a private profile.
+
+#### /edit (POST)
+Registered users can update their profile information using this endpoint. This feature enables users to maintain up-to-date information, such as their name, profile picture, game store profile links and additional preferences. The changes are immediately reflected on the user's profile, ensuring that their public persona on the platform is current and reflects their desired image.
+
+#### /add-game (POST)
+Users can add games to their profile with this endpoint, showcasing their gaming interests and experiences. This function enhances the social aspect of the platform, allowing users to share their gaming preferences and find like-minded individuals or groups. It also assists in personalizing the user experience, as the platform can suggest content based on the games in a user's profile.
+
+#### /remove-game (POST)
+This endpoint allows users to remove games from their profile. It offers flexibility and control to the users over their profile content, ensuring that their interests are accurately represented. Removing a game might be relevant for users who no longer play or associate with that game, helping them keep their profile aligned with their current gaming interests.
+
+### Post Controller
+
+#### /create (POST)
+Requires authorization. Allows authenticated users to create a new post by providing the necessary information in the request body.
+
+#### /get-post-list (GET)
+Allows users (including guests) to retrieve a list of posts based on optional filters. Users can provide filter criteria in the request using the request body.
+
+sortBy: OVERALL_VOTE, CREATION_DATE, VOTE_COUNT
+
+sortDirection: ASCENDING, DESCENDING
+
+#### /get-post-detail (GET)
+Allows users (including guests) to retrieve detailed information about a post by providing its `id`.
+
+#### /get-post-comments (GET)
+Requires authorization. Allows authenticated users to retrieve comments for a specific post by providing its `id`.
+
+#### /edit (POST)
+Requires authorization. Allows authenticated users to edit an existing post by providing its `id` and the updated information in the request body.
+
+#### /delete (DELETE)
+Requires authorization. Allows authenticated users to delete a post by providing its `id`.
+
+### Image Controller
+#### /api/{folder}/{fileName:.+} (GET)
+Deprecated, don't use.
+
+#### /api/image/upload (POST)
+Enables users to upload an image to the server by providing the `folder` as a request parameter and the image file as a multipart file in the request body. (should be in binary) Returns a string containing the path where the uploaded image is stored, formatted as "folder/fileName".
+
+### Game Controller
+#### /get-game-list (POST)
+Deprecated don't use.
+
+#### /get-game-list (GET)
+Enables users (including guests) to get a list of games based on specific filter criteria. Users can provide filter parameters in the parameter object.
+
+#### /game-by-name (GET)
+Allows users to retrieve detailed information about a game by providing its name.
+
+#### /add-tag (POST)
+Requires authorization and admin privileges. Allows admins to add tags to a game.
+
+#### /remove-tag (DELETE)
+Requires authorization and admin privileges. Enables admins to remove tags from a game.
+
+#### /get-all-tags (GET)
+Allows users (including guests) to retrieve all tags associated with a specific game. Users need to provide the `gameId` as a query parameter.
+
+#### /get-game (GET)
+Allows users (including guests) to retrieve detailed information about a game by providing its `gameId` as a query parameter.
+
+#### /create (POST)
+Requires authorization. Allows admins to create a new game by providing the necessary information in the request body. gameIcon should be the path of image in the server.
+
+### Comment Controller
+#### /create (POST)
+This endpoint allows registered and authenticated users to add comments to posts. When creating a comment, users need to provide the content of their comment and the ID of the post they are commenting on. This feature enhances user interaction and discussion on the platform.
+
+#### /reply (POST)
+Users who are registered and logged in can use this endpoint to reply to existing comments. To reply, users must provide the content of their reply and the ID of the comment they are responding to. This facilitates threaded conversations, allowing users to engage directly with each other's comments.
+
+#### /edit (POST)
+Registered users who wish to modify their existing comments can use this endpoint. To edit a comment, users need to provide the new content for their comment and the ID of the comment they want to edit. This feature gives users flexibility and control over their contributions, ensuring they can update or correct their comments as needed.
+
+#### /delete (DELETE)
+This endpoint allows users to delete their comments. To delete a comment, the user must be registered, logged in, and provide the ID of the comment they wish to remove. This feature is essential for users who want to manage their digital footprint or retract comments they no longer wish to share.
+
+### Auth Controller
+
+#### /register (POST)
+This endpoint allows users to create a new account. When making a registration request, users should provide their desired username, password, and email. The password must be at least 6 characters long and meet specific criteria, including the inclusion of at least one uppercase letter, one lowercase letter, and one digit. The provided email should be in a valid email format.
+
+#### /change-password (POST)
+Users can utilize this endpoint to change their account password. To do so, they need to provide their current password and the new password they wish to set. The new password must meet certain criteria, including being at least 6 characters long and containing at least one uppercase letter, one lowercase letter, and one digit.
+
+#### /change-forgot-password (POST)
+This endpoint is used by authenticated users who want to change their password using a reset code sent to their email. To change the password, users need to provide the new password they wish to set. The new password must meet specific criteria, including being at least 6 characters long and containing at least one uppercase letter, one lowercase letter, and one digit.
+
+#### /login (POST)
+To access their accounts, users can use this endpoint to log in. They should provide their email and password in the request body, and if the credentials match an existing account, they will receive an authentication token.
+
+#### /forgot-password (POST)
+Users can request a reset code for their forgotten password using this endpoint. They should provide their email address, and if it matches an existing account, a reset code will be sent to their email.
+
+#### /verify-reset-code (POST)
+This endpoint is used to verify a reset code and generate a JWT token for password reset. Users need to provide the reset code they received and their email address. If the code is valid and matches the provided email, a JWT token will be generated, allowing them to reset their password.
+
+#### /me (POST)
+Authenticated users can retrieve their own user information using this endpoint. To access this information, users need to include an Authorization header with a JWT token for authentication. This ensures that only authorized users can retrieve their user data.
+
+### Achievement Controller
+#### /create (POST)
+Requires authorization and admin privileges. Allows admins to create a new achievement by providing the necessary information in the request body. Icon should be the path of image in server. Type can be GAME or META.
+
+#### /update (POST)
+Requires authorization and admin privileges. Enables admins to update an existing achievement by providing its `id` and the updated information in the request body.
+
+#### /delete (DELETE)
+Requires authorization and admin privileges. Allows admins to delete an achievement by providing its `id`.
+
+#### /delete-by-name (DELETE)
+Requires authorization and admin privileges. Enables admins to delete an achievement by providing its `achievementName` and an optional `gameName`. If gameName is not provided it is assumed that the achievement is META achievement.
+
+#### /get-game-achievements (GET)
+Allows users (including guests) to retrieve a list of achievements associated with a specific game. Users need to provide the `gameId` as a query parameter.
+
+#### /grant-achievement (POST)
+Requires authorization and admin privileges. Enables admins to grant an achievement to a user by providing the necessary information in the request body.
+
+
+## 2. API Documentation (Example Responses)
+
 ### Tag
 Tag controller consist of basic CRUD (create, read, update, delete) endpoints enable user to observe existing tags, create, update or delete one.
 
