@@ -222,7 +222,15 @@ Abbreviations:
 
 
 ## 6. API Endpoints
-You can access the API documentation [here](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation)
+
+For a comprehensive guide and detailed information on the API, visit the following link to the API documentation:
+- **API Documentation Link:** [GitHub Wiki - API Documentation](https://github.com/bounswe/bounswe2023group5/wiki/API-Documentation)
+
+To interact with the API through a user-friendly interface and to explore the available endpoints, use the Swagger UI:
+- **Swagger Link:** [Swagger UI](http://ec2-16-16-166-22.eu-north-1.compute.amazonaws.com/swagger-ui/index.html#/)
+
+For direct access to the API, use the following link:
+- **API Link:** [API Access](http://ec2-16-16-166-22.eu-north-1.compute.amazonaws.com/)
 
 ## 7. Generated Unit Test Reports
 
