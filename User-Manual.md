@@ -1,1 +1,48 @@
-### Register/Login
+<details>
+  <summary>Register/Login</summary>
+   
+  - When a guest user visits our website and decides to register into our application in order to use all of the functionalities we are providing, he/she can visit the top right corner and choose to register into our system.
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/8e69d809-ef1d-4694-9672-b5eef8e3748e" width="800"/>
+    </p>
+
+  - User need to fill the relevant information into the redirected page in order to register succesfully.
+
+    <p align="center">
+       <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/489c8ed6-3f5e-4f96-a419-fdeed498778e" width="800"/>
+    </p>
+
+  - After registering, user can login into our application using the email and password combination he/she provided in register page.
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/9267f982-5e6e-4878-b64f-c63618f1041e" width="800"/>
+    </p>
+
+</details>
+
+<!---
+### Forgot Password
+* If user forgets his password he may click to "Forgot Password" hyperlink (located under login form) that will redirect user to forgot password page.
+
+<p align="center">
+  <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/8ca41048-8d3a-43ed-b007-aab321123510" width="800"/>
+</p>
+-->
+
+<details>
+  <summary>Homepage</summary>
+  
+  - After logging in user will be redirected to homepage where he/she can see the posts from the forums of the groups or games that user follows. Hence, every (logged in) user will see a different personalized homepage. User can interact with posts during surfing through homepage such as voting a post or taking a look at characters or achievements relevant to a post. (Background color indicates the type of a post. If a post is posted in a group forum it will have a yellow background and a greenish background if post is from a game forum.)
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/0da6fc5f-8610-4443-8478-321edf0def86" width="800"/>
+    </p>
+
+  - Needless to say, guest users will have a different homepage compared to signed in users. By default, guest user will be greeted with latest posts posted on game forums. User of course can define a different sorting criteria and sorting direction.
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/10cb0681-bc0b-49e1-9e65-f49f74e7dbec" width="800"/>
+    </p>
+
+</details>
