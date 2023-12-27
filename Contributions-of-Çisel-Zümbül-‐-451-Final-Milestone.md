@@ -2,7 +2,9 @@
 ## Member
  Çisel Zümbül
 
- Group: 5
+Group: 5
+
+Subgroup: Frontend
 
 ## Responsibilities
 
@@ -45,7 +47,7 @@ For the main contribution tables below,
 </blockquote>
 
 ## Pull Requests
-PRs opened: [#897](https://github.com/bounswe/bounswe2023group5/pull/897), [#892](https://github.com/bounswe/bounswe2023group5/pull/892) , [#891](https://github.com/bounswe/bounswe2023group5/pull/891) , [#886](https://github.com/bounswe/bounswe2023group5/pull/886) , [#882](https://github.com/bounswe/bounswe2023group5/pull/882) , [#871](https://github.com/bounswe/bounswe2023group5/pull/871), [#867](https://github.com/bounswe/bounswe2023group5/pull/867), [#866](https://github.com/bounswe/bounswe2023group5/pull/866), [#763](https://github.com/bounswe/bounswe2023group5/pull/763), [#736](https://github.com/bounswe/bounswe2023group5/pull/736), [#677](https://github.com/bounswe/bounswe2023group5/pull/677)
+PRs opened: [#1111](https://github.com/bounswe/bounswe2023group5/pull/1111), [#1104](https://github.com/bounswe/bounswe2023group5/pull/1104) , [#1103](https://github.com/bounswe/bounswe2023group5/pull/1103) , [#1092](https://github.com/bounswe/bounswe2023group5/pull/1092), [#1087](https://github.com/bounswe/bounswe2023group5/pull/1087) , [#1031](https://github.com/bounswe/bounswe2023group5/pull/1031) , [#1030](https://github.com/bounswe/bounswe2023group5/pull/1030), [#985](https://github.com/bounswe/bounswe2023group5/pull/985), [#984](https://github.com/bounswe/bounswe2023group5/pull/984)
 
 PRs reviewed: [#898](https://github.com/bounswe/bounswe2023group5/pull/898) , [#894](https://github.com/bounswe/bounswe2023group5/pull/894) , [#872](https://github.com/bounswe/bounswe2023group5/pull/872) , [#868](https://github.com/bounswe/bounswe2023group5/pull/868), [#862](https://github.com/bounswe/bounswe2023group5/pull/862), [#848](https://github.com/bounswe/bounswe2023group5/pull/848),  [#765](https://github.com/bounswe/bounswe2023group5/pull/765), [#761](https://github.com/bounswe/bounswe2023group5/pull/761), [#760](https://github.com/bounswe/bounswe2023group5/pull/760), [#757](https://github.com/bounswe/bounswe2023group5/pull/757), [#703](https://github.com/bounswe/bounswe2023group5/pull/703), [#678](https://github.com/bounswe/bounswe2023group5/pull/678), [#667](https://github.com/bounswe/bounswe2023group5/pull/667)
 
