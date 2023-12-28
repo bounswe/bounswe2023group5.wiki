@@ -628,6 +628,39 @@ Get details of a group
   "userJoined": true
 }
 ```
+
+* Get Recommended Groups (api/group/get-recommendations)
+Get list of recommended groups based on user's activity (followed games, group memberships)
+```json
+[
+  {
+    "id": "string",
+    "createdAt": "2023-12-28T14:55:01.477Z",
+    "isDeleted": true,
+    "title": "string",
+    "description": "string",
+    "membershipPolicy": "PUBLIC",
+    "tags": [
+      "string"
+    ],
+    "gameId": "string",
+    "forumId": "string",
+    "groupIcon": "string",
+    "quota": 0,
+    "moderators": [
+      "string"
+    ],
+    "members": [
+      "string"
+    ],
+    "bannedMembers": [
+      "string"
+    ],
+    "avatarOnly": true
+  }
+]
+```
+
 * Get all groups (api/group/get-all)
 Get list of groups (Optional : Filtering)
 ```json
@@ -1216,6 +1249,58 @@ Delete (softly) a post
 ### Game
 Game controller consist of basic CRUD endpoints as well as game-specific tag operations (e.g. add tag to a game).
 
+* Update (Edit) Game (api/game/update)
+Update fields of the provided game
+```json
+{
+  "gameName": "string",
+  "gameDescription": "string",
+  "gameIcon": "string",
+  "releaseDate": "2023-12-28T14:56:02.776Z",
+  "minSystemReq": "string"
+}
+```
+
+* Promote Game (api/game/promote)
+Change promotion status of the provided game (promoted to unpromoted or unpromoted to promoted)
+```json
+{
+  "id": "string",
+  "createdAt": "2023-12-28T14:58:10.202Z",
+  "isDeleted": true,
+  "gameName": "string",
+  "gameDescription": "string",
+  "gameIcon": "string",
+  "overallRating": 0,
+  "ratingCount": 0,
+  "releaseDate": "2023-12-28T14:58:10.202Z",
+  "forum": "string",
+  "playerTypes": [
+    "string"
+  ],
+  "genre": [
+    "string"
+  ],
+  "production": "string",
+  "duration": "string",
+  "platforms": [
+    "string"
+  ],
+  "artStyles": [
+    "string"
+  ],
+  "developer": "string",
+  "otherTags": [
+    "string"
+  ],
+  "minSystemReq": "string",
+  "isPromoted": true,
+  "allTags": [
+    "string"
+  ]
+}
+```
+
 * Get list of games (api/game/get-game-list)
 Retrieve list of games (Optional : Filtering)
 ```json
@@ -1309,6 +1394,48 @@ Add tag to the provided game
   }
 }
 ```
+* Get recommended games (api/game/get-recommendations)
+Returns recommended games based on user's activity (followed games)
+```json
+[
+  {
+    "id": "string",
+    "createdAt": "2023-12-28T14:58:35.998Z",
+    "isDeleted": true,
+    "gameName": "string",
+    "gameDescription": "string",
+    "gameIcon": "string",
+    "overallRating": 0,
+    "ratingCount": 0,
+    "releaseDate": "2023-12-28T14:58:35.998Z",
+    "forum": "string",
+    "playerTypes": [
+      "string"
+    ],
+    "genre": [
+      "string"
+    ],
+    "production": "string",
+    "duration": "string",
+    "platforms": [
+      "string"
+    ],
+    "artStyles": [
+      "string"
+    ],
+    "developer": "string",
+    "otherTags": [
+      "string"
+    ],
+    "minSystemReq": "string",
+    "isPromoted": true,
+    "allTags": [
+      "string"
+    ]
+  }
+]
+```
+
 * Get game detail (api/game/get-game)
 Retrieve details of a game
 ```json
@@ -1517,6 +1644,11 @@ Retrieve game detail by providing game name (instead of gameId)
 ```
 * Remove a tag from game (api/game/remove-tag)
 Remove a tag from the specified game. Returns true if removing is successful, throws error otherwise.
+```json
+true
+```
+* Delete game (api/game/delete)
+Deletes (softly) the provided game
 ```json
 true
 ```
