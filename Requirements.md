@@ -151,7 +151,7 @@
         <li> 1.1.4.1.7 Users shall be able to delete their posts</li>
         <li> 1.1.4.1.8 Users shall be able to vote on posts</li>
         <li> 1.1.4.1.9 Users shall be able to embed images to their posts</li>
-        <li> 1.1.4.1.10 Users shall be able to choose an avatar to represent themselves if related game forum supports avatar feature while posting </li>
+        <li> 1.1.4.1.10 Users shall be able to choose an character to represent themselves if related game forum supports character feature while posting </li>
         <li> 1.1.4.1.11 Users shall be able to link an achievement to their forum posts </li>
         <li> 1.1.4.1.12 Users shall be able to see downvote and upvote of the posts </li>
      </ul>
