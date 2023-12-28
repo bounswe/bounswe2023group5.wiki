@@ -307,7 +307,7 @@
     <ul>
        <li> 1.2.2.1 System shall keep track of users’ interactions with groups to gather data for the recommendation </li>
        <li> 1.2.2.2 System shall be able to recommend groups based on users interests </li>
-       <li> 1.2.2.4 System shall make sure that there is no group without a moderator </li>
+       <li> 1.2.2.3 System shall make sure that there is no group without a moderator </li>
     </ul>
 </details>
 
