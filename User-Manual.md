@@ -1,7 +1,10 @@
 # Table of Contents
 
 [1. Register/Login](#register-login)
+
 [2. Homepage](#homepage)
+
+---
 
 <details>
   <summary id = "register-login">Register/Login</summary>
