@@ -1898,3 +1898,223 @@ Returns true if deletion is successful, throws error otherwise.
 true
 ```
 
+### Character
+Besides basic CRUD endpoints, character controller also contains a game specific endpoint where user can retrieve list of characters of a game.
+
+* Update (edit) character (api/character/update)
+Updates/edits fields of the provided character
+```json
+{
+  "name": "string",
+  "icon": "string",
+  "description": "string",
+  "games": [
+    "string"
+  ],
+  "type": "string",
+  "gender": "string",
+  "race": "string",
+  "status": "string",
+  "occupation": "string",
+  "birthDate": "string",
+  "voiceActor": "string",
+  "height": "string",
+  "age": "string",
+  "customFields": {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+  }
+}
+```
+* Create character (api/character/create)
+Creates character based on the provided information in request body
+```json
+{
+  "name": "string",
+  "icon": "string",
+  "description": "string",
+  "games": [
+    "string"
+  ],
+  "type": "string",
+  "gender": "string",
+  "race": "string",
+  "status": "string",
+  "occupation": "string",
+  "birthDate": "string",
+  "voiceActor": "string",
+  "height": "string",
+  "age": "string",
+  "customFields": {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+  }
+}
+```
+* Get characters of a game (api/character/get-game-characters)
+Returns characters associated with the provided game
+```json
+[
+  {
+    "id": "string",
+    "createdAt": "2023-12-28T20:46:51.117Z",
+    "isDeleted": true,
+    "name": "string",
+    "icon": "string",
+    "description": "string",
+    "games": [
+      "string"
+    ],
+    "type": "string",
+    "gender": "string",
+    "race": "string",
+    "status": "string",
+    "occupation": "string",
+    "birthDate": "string",
+    "voiceActor": "string",
+    "height": "string",
+    "age": "string",
+    "customFields": {
+      "additionalProp1": "string",
+      "additionalProp2": "string",
+      "additionalProp3": "string"
+    }
+  }
+]
+```
+* Delete a character (api/character/delete)
+Returns the provided character that is deleted. (isDeleted field is expected to be true on the returned data)
+```json
+{
+  "id": "string",
+  "createdAt": "2023-12-28T20:47:40.944Z",
+  "isDeleted": true,
+  "name": "string",
+  "icon": "string",
+  "description": "string",
+  "games": [
+    "string"
+  ],
+  "type": "string",
+  "gender": "string",
+  "race": "string",
+  "status": "string",
+  "occupation": "string",
+  "birthDate": "string",
+  "voiceActor": "string",
+  "height": "string",
+  "age": "string",
+  "customFields": {
+    "additionalProp1": "string",
+    "additionalProp2": "string",
+    "additionalProp3": "string"
+  }
+}
+```
+
+### Notification
+Notification controller consist of single endpoint which is used to retrieve the notifications of the signed in user. Since notifications are generated internally (inside service methods itself) there is no need to implement additional update and create endpoints.
+
+* Get notifications (api/notification/get-notifications)
+Returns notifications of the signed in user, optionally can be filtered whether notifications are read or not. (uses signing information)
+```json
+[
+  {
+    "id": "string",
+    "createdAt": "2023-12-28T20:52:18.046Z",
+    "isDeleted": true,
+    "parent": "string",
+    "parentType": "POST",
+    "message": "string",
+    "user": "string",
+    "isRead": true
+  }
+]
+```
+
+### Home
+Home controller consists of single endpoints that returns a list of posts that is being presented to users at the homepage. If user is signed in, he/she will be greeted with personalized posts based on games that user follows or groups that user is a member of. If user is a guest, he/she will be greeted with most popular posts from different forums.
+
+* Get homepage posts (api/home)
+Returns list of posts that will be presented to user at homepage of the application. Posts can be filtered based on creation date, overall vote and vote count (creation date by default). (Sorting can be ascending and descending (by default) based on user's needs)
+```json
+[
+  {
+    "id": "string",
+    "title": "string",
+    "postContent": "string",
+    "postImage": "string",
+    "poster": {
+      "id": "string",
+      "createdAt": "2023-12-28T20:55:15.296Z",
+      "isDeleted": true,
+      "username": "string",
+      "password": "string",
+      "email": "string",
+      "role": "BASIC",
+      "isVerified": true,
+      "verified": true
+    },
+    "achievement": {
+      "id": "string",
+      "createdAt": "2023-12-28T20:55:15.296Z",
+      "isDeleted": true,
+      "title": "string",
+      "description": "string",
+      "icon": "string",
+      "type": "GAME",
+      "game": "string"
+    },
+    "character": {
+      "id": "string",
+      "createdAt": "2023-12-28T20:55:15.296Z",
+      "isDeleted": true,
+      "name": "string",
+      "icon": "string",
+      "description": "string",
+      "games": [
+        "string"
+      ],
+      "type": "string",
+      "gender": "string",
+      "race": "string",
+      "status": "string",
+      "occupation": "string",
+      "birthDate": "string",
+      "voiceActor": "string",
+      "height": "string",
+      "age": "string",
+      "customFields": {
+        "additionalProp1": "string",
+        "additionalProp2": "string",
+        "additionalProp3": "string"
+      }
+    },
+    "userVote": "UPVOTE",
+    "forum": "string",
+    "type": "GAME",
+    "typeId": "string",
+    "typeName": "string",
+    "lastEditedAt": "2023-12-28T20:55:15.296Z",
+    "tags": [
+      {
+        "id": "string",
+        "createdAt": "2023-12-28T20:55:15.296Z",
+        "isDeleted": true,
+        "name": "string",
+        "tagType": "GROUP",
+        "color": "string"
+      }
+    ],
+    "inappropriate": true,
+    "locked": true,
+    "overallVote": 0,
+    "voteCount": 0,
+    "createdAt": "2023-12-28T20:55:15.296Z",
+    "isDeleted": true,
+    "isPromoted": true
+  }
+]
+```
