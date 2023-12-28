@@ -98,6 +98,9 @@ Users can apply to join private groups using this endpoint. This feature is cruc
 #### /review-application (POST)
 Group moderators can review applications from users who wish to join the group. This process helps maintain the quality and relevance of the group's membership.
 
+#### /get-recommendations (GET)
+This endpoint is is used to recommend different groups to users. If user is a guest, he/she will get recommended by most popular groups. If user is a signed in user, he will see recommended groups based on his followed games and groups that he is a member of.
+
 #### /list-applications (GET)
 Group moderators can view a list of all applications to their group using this endpoint. This feature is vital for managing new member applications efficiently.
 
@@ -172,6 +175,13 @@ Deprecated, don't use.
 Enables users to upload an image to the server by providing the `folder` as a request parameter and the image file as a multipart file in the request body. (should be in binary) Returns a string containing the path where the uploaded image is stored, formatted as "folder/fileName".
 
 ### Game Controller
+
+#### /update (PUT)
+Allows user to edit (update) fields of games such as name, icon, etc.
+
+#### /promote (POST)
+This endpoint is used to promote/unpromote games. When this endpoint is called with the desired gameId, it will toggle the promotion field of the game which is a boolean (isPromoted). So basically one can call this endpoint in order to change the promotion status of the game.
+
 #### /get-game-list (POST)
 Deprecated don't use.
 
@@ -184,6 +194,9 @@ Allows users to retrieve detailed information about a game by providing its name
 #### /add-tag (POST)
 Requires authorization and admin privileges. Allows admins to add tags to a game.
 
+#### /get-recommendations (GET)
+This endpoint returns the recommended games. Game recommendation logic is mainly works around similarity score among games. For each game that user follows, some similarity score is generated (using tags of the games) between that game and all other games that user does not follow and this endpoint returns the most similar (highest similarity score) games based on user's followed games. (Genre and production tags have higher effects on similarity score.)
+
 #### /remove-tag (DELETE)
 Requires authorization and admin privileges. Enables admins to remove tags from a game.
 
@@ -195,6 +208,9 @@ Allows users (including guests) to retrieve detailed information about a game by
 
 #### /create (POST)
 Requires authorization. Allows admins to create a new game by providing the necessary information in the request body. gameIcon should be the path of image in the server.
+
+#### /delete (DELETE)
+Allows user to delete (softly) games.
 
 ### Comment Controller
 #### /create (POST)
@@ -251,6 +267,29 @@ Allows users (including guests) to retrieve a list of achievements associated wi
 #### /grant-achievement (POST)
 Requires authorization and admin privileges. Enables admins to grant an achievement to a user by providing the necessary information in the request body.
 
+### Character Controller
+
+#### /update (POST)
+Allows users to edit (update) characters' fields such as name, icon , etc.
+
+#### /create (POST)
+Allows admins to create new characters. Enables admins to create character by providing information in the request body.
+
+#### /get-game-characters (GET)
+Allows users (including guests) to get the list of characters of provided game.
+
+#### /delete (DELETE)
+Allows admins to delete (softly) character.
+
+### Notification Controller
+
+#### /get-notifications (GET)
+Returns the list of notifications of the signed in user. Can be filtered by `isRead` field of notification model.
+
+### Home Controller
+
+#### /home (GET)
+Returns the list of posts specifically personalized for the signed in user. If user is signed in, posts are collected from the groups that user is a member of or groups that are created under the games that user follows. If user is a guest user, most popular posts are returned.
 
 ## 2. API Documentation (Example Responses)
 
