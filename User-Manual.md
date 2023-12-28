@@ -1,5 +1,10 @@
+# Table of Contents
+
+[1. Register/Login](#register-login)
+[2. Homepage](#homepage)
+
 <details>
-  <summary>Register/Login</summary>
+  <summary id = "register-login">Register/Login</summary>
    
   - When a guest user visits our website and decides to register into our application in order to use all of the functionalities we are providing, he/she can visit the top right corner and choose to register into our system.
 
@@ -31,7 +36,7 @@
 -->
 
 <details>
-  <summary>Homepage</summary>
+  <summary id = "homepage">Homepage</summary>
   
   - After logging in user will be redirected to homepage where he/she can see the posts from the forums of the groups or games that user follows. Hence, every (logged in) user will see a different personalized homepage. User can interact with posts during surfing through homepage such as voting a post or taking a look at characters or achievements relevant to a post. (Background color indicates the type of a post. If a post is posted in a group forum it will have a yellow background and a greenish background if post is from a game forum.)
 
