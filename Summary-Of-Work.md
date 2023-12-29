@@ -60,6 +60,31 @@
 | Can Uzduran| Implementation of Recommendation System for Games |  [#1013](https://github.com/bounswe/bounswe2023group5/issues/1013)|
 | Can Uzduran| Improvements On Game Recommendations |  [#1057](https://github.com/bounswe/bounswe2023group5/issues/1057)| 
 | Can Uzduran| Game Promotion Implementation  | [#1058](https://github.com/bounswe/bounswe2023group5/issues/1058)| 
+|Halis Bal| Change Password Endpoints |  [#448](https://github.com/bounswe/bounswe2023group5/issues/448)
+|Halis Bal| Implementing Authorization Middleware for Backend  | [#513](https://github.com/bounswe/bounswe2023group5/issues/513)
+|Halis Bal| Implementing CI/CD for Backend  | [#512](https://github.com/bounswe/bounswe2023group5/issues/512)
+|Halis Bal| Utilizing the Error Handling Mechanism | [#544](https://github.com/bounswe/bounswe2023group5/issues/544)
+|Halis Bal| Research Sources and Tools for Back-end Development |  [#383](https://github.com/bounswe/bounswe2023group5/issues/383)
+|Halis Bal| Decide on the List of Weekly Note Takers and Moderators of Meetings |  [#384](https://github.com/bounswe/bounswe2023group5/issues/384)
+|Halis Bal| Reviewing the Repository  | [#389](https://github.com/bounswe/bounswe2023group5/issues/389)
+|Halis Bal| Filling the Lab Report  | [#390](https://github.com/bounswe/bounswe2023group5/issues/390)
+|Halis Bal| Decide on the Technologies That Will Be Used in Back-end Development | [#421](https://github.com/bounswe/bounswe2023group5/issues/421)
+|Halis Bal| Update/Redesign Class Diagrams | [#424](https://github.com/bounswe/bounswe2023group5/issues/424)
+|Halis Bal| Additional Labels That Describes Which Team Works On That Corresponding Issue  | [#429] (https://github.com/bounswe/bounswe2023group5/issues/429)
+|Halis Bal| Discussion about the overall structure of the backend project  | [#422](https://github.com/bounswe/bounswe2023group5/issues/422)
+|Halis Bal| Preparing evaluation of the status of deliverables and its impact on your project plan | Documentation | [#546](https://github.com/bounswe/bounswe2023group5/issues/546)
+|Halis Bal| Updating the RAM  | [#548](https://github.com/bounswe/bounswe2023group5/issues/548)
+|Halis Bal| Adding My Individual Contributions to First Milestone Deliverables  | [#549](https://github.com/bounswe/bounswe2023group5/issues/549)
+|Halis Bal| Forum Comment Implementation - Backend  | [#639](https://github.com/bounswe/bounswe2023group5/issues/639)
+|Halis Bal| Implementing Application to a Private Group Feature - Backend | Feature | [#717](https://github.com/bounswe/bounswe2023group5/issues/717)
+|Halis Bal| Profile Page Implementation - Backend  | [#822](https://github.com/bounswe/bounswe2023group5/issues/822)
+|Halis Bal| Writing Junit Tests for Comment Service  | [#914](https://github.com/bounswe/bounswe2023group5/issues/914)
+|Halis Bal| Writing Junit Tests for Profile Service  | [#915](https://github.com/bounswe/bounswe2023group5/issues/915)
+|Halis Bal| A summary of the customer feedback and reflections | [#783](https://github.com/bounswe/bounswe2023group5/issues/783)
+|Halis Bal| Writing Endpoint Use Cases for API Documentation  | [#942](https://github.com/bounswe/bounswe2023group5/issues/942)
+|Halis Bal| Preparing a Report for Comment Service Test | [#941](https://github.com/bounswe/bounswe2023group5/issues/941)
+|Halis Bal| Preparing a Report for Profile Service Test | [#940](https://github.com/bounswe/bounswe2023group5/issues/940)
+|Halis Bal| Adding My Individual Contributions to Second Milestone Deliverables  | [#923](https://github.com/bounswe/bounswe2023group5/issues/923)
 | Ege | Reviewing Repository | [#379](https://github.com/bounswe/bounswe2023group5/issues/379) |
 | Ege | Researching Sources and Tools for Mobile Development | [#395](https://github.com/bounswe/bounswe2023group5/issues/395) |
 | Ege | Deciding the Mobile Technologies to Use and Setting Them Up | [#411](https://github.com/bounswe/bounswe2023group5/issues/411) |
