@@ -28,8 +28,11 @@ As a member of the project team, I have contributed to various tasks related to 
 <details><summary><h3>Management Related Significant Issues</h3> </summary>
 <ul>
 
-| Description |  Issue | Output | Time Spent |
-| --- | --- | --- | --- |
+| Description |  Type of Work | Issue | 
+| --- | --- | --- |
+| Writing JUnit Test Report For Final Deliverables|  Documentation| [#1129](https://github.com/bounswe/bounswe2023group5/issues/1129) | 
+| User Manual - Post/Comment/Profile|  Documentation|  [#1144](https://github.com/bounswe/bounswe2023group5/issues/1144) | 
+| Adding My Individual Contributions to Final Deliverables |  Documentation|[#1145](https://github.com/bounswe/bounswe2023group5/issues/1145)|
 </ul>
 </details>
 
