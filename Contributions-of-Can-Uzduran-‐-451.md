@@ -188,5 +188,19 @@ I have various management related contributions to the project but I believe tha
 
 </details>
 
+## Unit Tests
+I've participated in writing unit tests for our API extensively. Although I've taken parts on different unit tests by adding few more tests to increase the overall coverage, I wrote the unit tests of the services I've personally implemented completely.
+
+* [Vote Service Test](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/VoteServiceTest.java)
+
+* [Review Service Test](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/ReviewServiceTest.java)
+
+* [Tag Service Test](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/TagServiceTest.java)
+
+* [Post Service Test (P)](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/PostServiceTest.java)
+
+
+(P) : Partial
+
 ## Additional Information:
 Throughout the entire semester I've participated in lab sessions and team meetings regularly. I tried to contribute as equal as my team members and I took various tasks to achieve my best. I've also spent non-negligible effort on testing and documentation of my work and our application overall (UI tests and API documentation).
