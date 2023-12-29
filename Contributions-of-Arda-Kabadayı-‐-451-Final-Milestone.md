@@ -9,7 +9,6 @@ Arda Kabadayı
 Between Milestone 2 and the last milestone, I've got various responsibilities. My main focus was on adding annotation functionality to frontend. Firstly, I added text annotation functionality to game details and post details page. Then I add the image annotation functionality to these pages. While implementing I comply to the [W3C Annotation Data Model](https://www.w3.org/TR/annotation-model/). I also worked on character admin functionalities such as creating a character and adding a character to game. Additionally, I consider the given feedbacks in milestone 1 and 2. According to that I refactor the login/register pages.
 ## Main Contributions
 
-For the main contribution tables below,
 
 <details><summary><h3>Management Related Significant Issues</h3> </summary>
 <ul>
