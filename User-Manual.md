@@ -149,6 +149,18 @@
 ![Screenshot_20231229_123856](https://github.com/bounswe/bounswe2023group5/assets/100769724/f05516da-d7a5-462d-9135-bcddda5c6822)
 
   - A notification will pop up and the game will be deleted.
+
+4. Finding Games
+
+  - Users can find the games from the games section on the top bar and can filter them by, selecting filters and then clicking filter button.
+
+![Screenshot_20231229_142158](https://github.com/bounswe/bounswe2023group5/assets/100769724/a7cf8141-d562-452b-98ee-fae0730d672d)
+
+5. Getting Info About Games
+
+  - The detail page can be viewed by clicking on the details button from the games page.
+
+![Screenshot_20231229_142227](https://github.com/bounswe/bounswe2023group5/assets/100769724/e789525d-c0ae-4eed-b7ca-caedbb80b464)
  
 
 
