@@ -233,7 +233,21 @@
 | Ali Başaran  | Achievement Component Enhancement                    | [#881](https://github.com/bounswe/bounswe2023group5/issues/881) |
 | Ali Başaran  | Integrate Achievement Component to Games Page        | [#893](https://github.com/bounswe/bounswe2023group5/issues/893) |
 | Ali Başaran  | List and Status of Deliverables                      | [#785](https://github.com/bounswe/bounswe2023group5/issues/785) |
+| Ali Başaran  | Implement Notification Page               | [#963](https://github.com/bounswe/bounswe2023group5/issues/963)             | [#996](https://github.com/bounswe/bounswe2023group5/pull/996)               | 3 hours    |
+| Ali Başaran  | Implement Apply Group Functionality       | [#965](https://github.com/bounswe/bounswe2023group5/issues/965)             | [#996](https://github.com/bounswe/bounswe2023group5/pull/996)               | 3.5 hours  |
+| Ali Başaran  | Implement Notification Component          | [#981](https://github.com/bounswe/bounswe2023group5/issues/981)             | [#996](https://github.com/bounswe/bounswe2023group5/pull/996)               | 2.5 hours  |
+| Ali Başaran  | Implement Components for Promoted Entities| [#998](https://github.com/bounswe/bounswe2023group5/issues/998)             | [#1078](https://github.com/bounswe/bounswe2023group5/pull/1078)             | 4 hours    |
+| Ali Başaran  | Implement Apply Group Enhancements        | [#999](https://github.com/bounswe/bounswe2023group5/issues/999)             | [#1023](https://github.com/bounswe/bounswe2023group5/pull/1023)             | 3 hours    |
+| Ali Başaran  | Fix Create Private Group Bug              | [#1068](https://github.com/bounswe/bounswe2023group5/issues/1068)           | [#1067](https://github.com/bounswe/bounswe2023group5/pull/1067)             | 2 hours    |
+| Ali Başaran  | Preparing List and Status of Deliverables | [#1160](https://github.com/bounswe/bounswe2023group5/issues/1160)           |                                                                             | 2.5 hours  |
 | Ali Başaran  | Adding My Individual Contributions to First Milestone Deliverables | [#918](https://github.com/bounswe/bounswe2023group5/issues/918) |
+| Ali Başaran  | Implement Notification Page               | [#963](https://github.com/bounswe/bounswe2023group5/issues/963)             | [#996](https://github.com/bounswe/bounswe2023group5/pull/996)               | 3 hours    |
+| Ali Başaran  | Implement Apply Group Functionality       | [#965](https://github.com/bounswe/bounswe2023group5/issues/965)             | [#996](https://github.com/bounswe/bounswe2023group5/pull/996)               | 3.5 hours  |
+| Ali Başaran  | Implement Notification Component          | [#981](https://github.com/bounswe/bounswe2023group5/issues/981)             | [#996](https://github.com/bounswe/bounswe2023group5/pull/996)               | 2.5 hours  |
+| Ali Başaran  | Implement Components for Promoted Entities| [#998](https://github.com/bounswe/bounswe2023group5/issues/998)             | [#1078](https://github.com/bounswe/bounswe2023group5/pull/1078)             | 4 hours    |
+| Ali Başaran  | Implement Apply Group Enhancements        | [#999](https://github.com/bounswe/bounswe2023group5/issues/999)             | [#1023](https://github.com/bounswe/bounswe2023group5/pull/1023)             | 3 hours    |
+| Ali Başaran  | Fix Create Private Group Bug              | [#1068](https://github.com/bounswe/bounswe2023group5/issues/1068)           | [#1067](https://github.com/bounswe/bounswe2023group5/pull/1067)             | 2 hours    |
+| Ali Başaran  | Preparing List and Status of Deliverables | [#1160](https://github.com/bounswe/bounswe2023group5/issues/1160)           |                                                                             | 2.5 hours  |
 | Çisel Zümbül   | Reviewing repository and remember what was done in CmpE 352   | [#388](https://github.com/bounswe/bounswe2023group5/issues/388) |
 | Çisel Zümbül   | Reevaluating platform requirements with emphasis on domain specific features | [Meeting Notes](https://github.com/bounswe/bounswe2023group5iki/Meeting-%231-Notes-08.10.2023) |
 | Çisel Zümbül   | Deciding the members on sub-groups of frontend, backend, and mobile | [#372](https://github.com/bounswe/bounswe2023group5/issues/372) |
