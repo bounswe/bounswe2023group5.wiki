@@ -63,6 +63,11 @@ As a member of the project team, I have contributed to various tasks related to 
 | Fixed Group Recommendations Size | [#1090](https://github.com/bounswe/bounswe2023group5/pull/1090)|  |
 | Comments Authorization Fix| [#1116](https://github.com/bounswe/bounswe2023group5/pull/1116)|  |
 
+## Unit Tests
+* Auth Service Test
+* Forum Service Test
+* Group Service Test
+* Profile Service Test(I wrote tests related to last activities)
 
   
 ## Additional Information
