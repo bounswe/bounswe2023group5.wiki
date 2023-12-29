@@ -298,6 +298,10 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 | Description | Type of Work | Issue |
 | --- | --- | --- |
+| User Manual - Admin Functionality | Documentation | [#1154](https://github.com/bounswe/bounswe2023group5/issues/1154) |
+| System Manual - Backend | Documentation | [#1159](https://github.com/bounswe/bounswe2023group5/issues/1159) |
+| Final Report - Database Dump | Documentation | [#1162](https://github.com/bounswe/bounswe2023group5/issues/1162) |
+| Individual Report - Halis Bal | Documentation | [#1158](https://github.com/bounswe/bounswe2023group5/issues/1158) |
 
 </ul>
 </details>
@@ -373,7 +377,7 @@ I took responsibility in writing unit tests to increase the test coverage of our
 
 
 ### Additional Information
-During this period of time, I regularly attended to the weekly labs and actively participated in process of distributing the tasks to team members.
+During this period of time, I regularly attended to the weekly labs and actively participated in process of distributing the tasks to backend team members.
 
 </ul>
 </details>
