@@ -145,7 +145,7 @@
 * [Ali Başaran]()
 * [Alperen Bırçak]()
 * [Arda Kabadayı]()
-* [Bilal Atım]()
+* [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Bilal-At%C4%B1m-%E2%80%90-451-Final-Milestone)
 * [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Can-Uzduran-%E2%80%90-451)
 * [Çisel Zümbül]()
 * [Deniz Ünal]()
