@@ -33,26 +33,47 @@
 ## Various Admin Functionalities
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/a3f57113-5cc0-4638-a6d6-3f80c233ce3c)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Game/CreateGame/CreateGame.tsx)
+---
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/3adf8d90-d2a0-4f81-a753-fbcb66964321)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Game/UpdateGame/UpdateGame.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/f3fc5d46-3443-4674-9fd4-70a842016c51)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Game/DeleteGame/DeleteGame.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/7fc4124a-0dce-413e-880e-a079de44cf97)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Tag/CreateTag/CreateTag.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/959b0978-7ab5-4599-9389-da7d7094a813)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Tag/UpdateTag/UpdateTag.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/e2058799-e867-48c8-89fb-8c6138d93155)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Tag/DeleteTag/DeleteTag.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/b7ac52d1-162a-4d6a-88ed-f3310117a82b)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/User/BanUser/BanUser.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/dec7cffa-9c21-43eb-8a46-875615e32229)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/User/GiveAdminPermission/GiveAdminPermission.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/09bf8d33-52b1-4691-b5da-4f57df300d1a)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Achievement/CreateAchievement/CreateAchievement.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/f71eb8f0-f3f1-4ccf-a3f8-8a6753ee3e1e)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Achievement/DeleteAchievement/DeleteAchievement.tsx)
+---
+
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/48db5425-998b-4e7b-822f-3e2b89c7b220)
 ### [Code](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Admin/Character/CreateCharacter/CreateCharacter.tsx)
+---
+
 ## [Notifications](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Pages/Notifications/Notifications.tsx)
 ![image](https://github.com/bounswe/bounswe2023group5/assets/9443815/e566c02e-40ed-4cee-93d8-1d09d147b49f)
 ## [Side Bar](https://github.com/bounswe/bounswe2023group5/blob/main/app/frontend/src/Layout/SideBar/SideBar.tsx)
