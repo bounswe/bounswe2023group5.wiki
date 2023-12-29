@@ -57,7 +57,7 @@
 
 * [Milestone 1 report](https://github.com/bounswe/bounswe2023group5/wiki/CMPE-451-Milestone-1-Report) 
 * [Milestone 2 report](https://github.com/bounswe/bounswe2023group5/wiki/CMPE-451-Milestone-2-Report) 
-* [Final Milestone](https://github.com/bounswe/bounswe2023group5/blob/final-report/deliverables/Final%20Deliverables/451_Final_Project_Report.md)
+* [Final Milestone Report](https://github.com/bounswe/bounswe2023group5/blob/final-report/deliverables/Final%20Deliverables/451_Final_Project_Report.md)
 </details>
 
 ***
