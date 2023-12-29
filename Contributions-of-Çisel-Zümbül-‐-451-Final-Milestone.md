@@ -7,8 +7,7 @@ Group: 5
 Subgroup: Frontend
 
 ## Responsibilities
-
-Between Milestone 1 and 2, I've got various responsibilities. Firstly, I implemented the review component, integrating essential functionalities such as edit, delete, and vote. Additionally, I implemented the posting of reviews and further enriched the user experience by incorporating sorting and filtering features in align with the specified requirements. After that, I moved on to the groups page. I added the groups along with the option to join and/or leave a group. I also added filters for game names, tags, membership policy to help users find what they're looking for. My other responsibility was to implement the edit profile section in the profile page which also had been completed in time. Upon implementation of the profile I also linked users' games and groups to the sidebar making it functional now. I also spent some time making the website look better, I played around with colors and fixed a few bugs before we hit the milestone.
+From milestone 2 till the final milestone, I've played a role in various aspects of our project. I implemented one of the most important features of our platform, characters. I integrated the backend for the change password web page. Taking on the role of a visual enhancer within the frontend team, my key contributions also focused on improving the aesthetic elements of several pages, including the last activities page, home page, forum post detail page and notifications section. Additionally, I addressed and resolved bugs related to groups image/leave/join, notification redirection functionalities. 
 
 ## Main Contributions
 
@@ -52,9 +51,6 @@ PRs opened: [#1111](https://github.com/bounswe/bounswe2023group5/pull/1111), [#1
 PRs reviewed: [#1101](https://github.com/bounswe/bounswe2023group5/pull/1101) , [#1086](https://github.com/bounswe/bounswe2023group5/pull/1086) , [#1067](https://github.com/bounswe/bounswe2023group5/pull/1067) , [#1033](https://github.com/bounswe/bounswe2023group5/pull/1033), [#1029](https://github.com/bounswe/bounswe2023group5/pull/1029), [#1023](https://github.com/bounswe/bounswe2023group5/pull/1023),  [#987](https://github.com/bounswe/bounswe2023group5/pull/987)
 
 ## Additional Information
-Reaching this milestone required a significant effort from both me and my team. I believe we've achieved remarkable progress in a relatively short period. I hope that this will be appreciated.
-
-
  
 
   
