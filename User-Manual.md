@@ -10,13 +10,17 @@
 
 [5. Post](#post)
 
-[6. Comment](#comment)
+[6. Game](#game)
 
-[7. Profile](#profile)
+[7. Comment](#comment)
 
-[8. Review](#review)
+[8. Profile](#profile)
 
-[9. Forum](#forum)
+[9. Review](#review)
+
+[10. Forum](#forum)
+
+[11. Annotation](#annotation)
 
 ---
 
@@ -238,6 +242,35 @@
   <summary id = "forum">Forum</summary>
 
 - Every game and group has a section where users can create posts and interact with each other and each other's posts by commenting and voting functionalities. 
+
+- An example of a forum of a game called *Fallout: New Vegas* can be observed below
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/f4182677-a334-4357-adcc-85454a6c01e2" width="800"/>
+    </p>
+
+- An example of a forum of a group called *Persone 4 Golden Fans* can be observed below
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/8de71f89-bde3-4f51-b557-6aa80a4f8ea3" width="800"/>
+    </p>
+
+</details>
+
+<details>
+  <summary id = "annotation">Annotation</summary>
+
+- An image annotation can be created by admin by holding left click and dragging mouse across the image. While drawing a rectangle will appear and after the mouse button is released, a box to type text will appear. After typing the annotation there and clicking OK, the annotation will be created.
+
+![Screenshot_20231229_202610](https://github.com/bounswe/bounswe2023group5/assets/100769724/a8a21552-0006-4307-a03a-169d130a4c13)
+
+- A textual annotation can be created by an admin on game and post descriptions. Also users can create textual annotations on their own posts. In order to create them, the user should simple drag their mouse on text while holding the mouse button. And after releasing the button a text box will appear. After adding text and clicking Ok the annotation will be created.
+
+![Screenshot_20231229_202421](https://github.com/bounswe/bounswe2023group5/assets/100769724/2a029197-146b-40d8-abae-00abf6232d50)
+
+- By clicking the annotation area, users can see the annotated text. The annotation can be edited and removed from there (by admins or creators of annotation). Also a reply to annotation can be added in the text box below.
+
+![Screenshot_20231229_202626](https://github.com/bounswe/bounswe2023group5/assets/100769724/5a5f4908-5edf-4543-805f-1c11afd59886)
 
 - An example of a forum of a game called *Fallout: New Vegas* can be observed below
 
