@@ -170,3 +170,84 @@ Overall, I believe my contributions were significant and impactful in the develo
 
 </ul>
 </details>
+
+<details><summary><h1>Final Milestone</h1></summary>
+<ul>
+
+
+# Responsibilities
+
+As a member of this team, my responsibilities included:
+
+- **Home Page and Forum Features Development:** Implementing key components such as the forum post component, web page, post creation page, and home page implementation.
+- **Group Detail and Profile Page Development:** Developing the Group Detail and Profile Web Pages.
+- **Enhanced Forum Functionalities:** Implementing filters, search, sort functionalities, and character linking for forum posts.
+- **Reporting Features and Quick Fixes:** Creating the post reporting feature, implementing quick fixes for the homepage for non-logged users, and addressing frontend/promoted entities issues.
+- **Integration and Enhancement:** Integrating achievement components into forum posts and user profiles, and making enhancements to the forum post page and character creation admin page.
+- **Home Page Improvements:** Contributing to the implementation of home page recommendation carousels and the sidebar.
+- **Content Creation and Management:** Creating and uploading videos for the frontend and actively participating in the planning and execution of milestone presentations.
+
+Overall, I believe my contributions were significant and impactful in the development of the project.
+
+
+
+# Contributions
+
+<details><summary><h2> Main Contributions</summary><blockquote>
+
+<details><summary>Code</summary>
+<ul>
+
+| Description                                                  | Type of Work | Issue | Time Spent |
+| ------------------------------------------------------------ | ------------ | ----- | ---------- |
+| Add Group Image To The Groups                                | feature      | #949  | 2hrs       |
+| Home page implementation                                     | feature      | #955  | 3hrs       |
+| Implement character linking functionality for forum posts    | feature      | #957  | 3hrs       |
+| Home page recommendation carousels                           | feature      | #1010 | 2hrs       |
+| Make sidebar sticky                                          | feature      | #1047 | 1hr        |
+
+
+</ul>
+</details>
+
+<details><summary>Management</summary>
+<ul>
+
+| Description | Type of Work | Issue | Time Spent |
+| --- | --- | --- | --- |
+| Meeting for Final Milestone planning | meeting | - | 1 hours |
+| Create and upload the video for frontend                     | feature      | #1130 |    1hours    |
+
+
+
+</ul>
+</details>
+</blockquote></details>
+
+<details><summary>Pull Requests</summary>
+<ul>
+
+| Description                                       | Type of Work | Issue | Time Spent |
+| ------------------------------------------------- | ------------ | ----- | ---------- |
+| Frontend/home page                                | feature      | #983  |    1hrs    |
+| Characters integrated to forum post               | feature      | #1029 |    2hrs   |
+| Frontend/homepage improvements                    | feature      | #1092 |    1.5hrs    |
+| A quick fix regarding the homepage for non-logged in users | bugfix    | #1100 |   1hrs   |
+| Frontend/promoted entities fix                    | bugfix       | #1118 |     2hrs  |
+| Fixed Character Create Admin Page                 | bugfix       | #1127 |     1.5hrs    |
+
+
+
+</ul>
+</details>
+
+<details><summary>Additional Information</summary>
+<ul>
+
+* I attended all the labs and contributed to lab reports
+*  I played an active role in planning an presenting for the final milestone.
+</ul>
+</details>
+
+</ul>
+</details>
