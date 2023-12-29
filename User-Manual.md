@@ -8,6 +8,8 @@
 
 [4. Promotion](#promotion)
 
+[5. Post](#post)
+
 ---
 
 <details>
@@ -70,6 +72,32 @@
 
     <p align="center">
         <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/72b1585d-adaf-4f7a-814b-7691b4f6c8e7" width="800"/>
+    </p>
+
+</details>
+
+<details>
+  <summary id = "post">Post</summary>
+  
+  - When user visits the game page and "Forum" tab in the game page, he/she will see posts related to that game. 
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/1968d0ef-82dd-4870-8fd3-1b0322474bd2" width="800"/>
+    </p>
+
+ - When user clicks "Add Post" in the posts page, he/she can fill the information about post and share it.
+   <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/c904e15d-3aca-46ee-a34d-eb1ab6c62681" width="800"/>
+    </p>
+
+ - When user clicks "Read More" in the posts page, he/she can see the detail of the post and comments.
+   <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/e81b918b-ab75-4cbe-b7e4-d88fdb02e50a" width="800"/>
+    </p>
+
+ - When user clicks pencil icon in the posts page, he/she can edit the title and description of the post.
+   <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/042b4019-4748-444c-b920-b2ea940c69dd" width="800"/>
     </p>
 
 </details>
