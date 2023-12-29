@@ -12,6 +12,8 @@
 
 [6. Comment](#comment)
 
+[7. Profile](#profile)
+
 ---
 
 <details>
@@ -184,3 +186,20 @@
 
 </details>
 
+<details>
+  <summary id = "profile">Profile</summary>
+  
+  - When user clicks the "Profile" tab in the top bar, he/she can see his/her profile. In profile page he/she can see his/her achievements
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/ee146539-12ed-485a-9567-545f2fa1be08" width="800"/>
+    </p>
+
+  - When user clicks the "Edit Profile" button in the profile page, he/she can edit his/her profile. 
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/61927ea7-eb20-4513-baa5-8994465cb984" width="800"/>
+    </p>
+
+  - When user clicks the "Last Activities" button in the profile page, he/she can see last activities including posts, comments, reviews, votes. 
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/74dd7459-975d-428e-a389-9a5da8b6061a" width="800"/>
+    </p>
