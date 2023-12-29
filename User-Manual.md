@@ -228,3 +228,24 @@
   
 
 </details>
+
+
+<details>
+  <summary id = "forum">Forum</summary>
+
+- Every game and group has a section where users can create posts and interact with each other and each other's posts by commenting and voting functionalities. 
+
+- An example of a forum of a game called *Fallout: New Vegas* can be observed below
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/f4182677-a334-4357-adcc-85454a6c01e2" width="800"/>
+    </p>
+
+- An example of a forum of a group called *Persone 4 Golden Fans* can be observed below
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/8de71f89-bde3-4f51-b557-6aa80a4f8ea3" width="800"/>
+    </p>
+
+</details>
+
