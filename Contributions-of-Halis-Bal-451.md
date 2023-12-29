@@ -257,9 +257,20 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 ### Responsibilities
 <p>As a member of the project team, I have contributed to various tasks related to the development of the project. My specific responsibilities for the final milestone include:
 <ul>
-<li>Forum Comment Implementation: Lead the backend implementation of the forum comment feature, ensuring seamless interaction with forum threads.</li>
-</ul>
 
+<li>Implementing Additional Notification Creation Logic: I played a role in enhancing our notification system by implementing additional logic, thereby improving the overall user experience and functionality of our application.</li>
+
+<li>Researching Annotation Web Standards: My contribution to researching web standards for annotations has been crucial in ensuring our project supports the latest industry standards and practices, which is fundamental for our project's scalability.</li>
+
+<li>Implementing and Deploying the Annotation Service - Backend: I took parts in both implementing and deploying the backend of our annotation service. This involved not only development but also ensuring that our deployment was stable and efficient.</li>
+
+<li>Implementing Additional Notification Cases Related to Groups: I extended the notification system to handle cases related to group activities.</li>
+
+<li>Writing Unit Tests for Character and Notification Services: I contributed our repository by writing comprehensive unit tests for the Character and Notification services. This task was vital for maintaining high-quality standards in our development process.</li>
+
+<li>Generating and Analyzing the Coverage Report for Tests on Backend: I was responsible for generating and analyzing coverage reports for our backend tests. This helped us identify areas lacking sufficient testing, thereby guiding us to focus our efforts on improving those sections of the code.</li>
+</ul>
+<br>
 Overall, I have contributed equally to the team's efforts, working on various tasks to ensure the project's success.</p>
 
 ### Main Contributions
