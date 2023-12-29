@@ -102,3 +102,61 @@
 
 </details>
 
+<details>
+  <summary id = "promotion">Game</summary>
+
+1. Game Creation
+
+  - In order to create games, an admin should first be logged in. Then the admin should go to admin page by using admin button in the top bar and click create game button.
+
+  
+![Screenshot_20231229_122827](https://github.com/bounswe/bounswe2023group5/assets/100769724/4cf7e582-d61b-48d8-aaa4-7bfe7c42979c)
+
+  - Then the admin needs to fill the information regarding game and click the create game button.
+
+![Screenshot_20231229_123449](https://github.com/bounswe/bounswe2023group5/assets/100769724/2b398d4a-61d3-4a6b-9df2-0603ad46050d)
+
+  - A notification will pop up and the game will be created.
+
+2. Game Update
+  
+  - In order to update games, an admin should first be logged in. Then the admin should go to admin page by using admin button in the top bar and click update game button.
+
+![Screenshot_20231229_123538](https://github.com/bounswe/bounswe2023group5/assets/100769724/73463177-d889-4fcc-8305-10f1ec186224)
+
+  - Then the admin should select the game to be updated.
+
+![Screenshot_20231229_123610](https://github.com/bounswe/bounswe2023group5/assets/100769724/97ee56fd-dea9-4ae0-bafb-2fb5e74538e4)
+
+  - Lastly the admins should change the fields that he/she wants it to be changed and keep the others untouched.
+
+![Screenshot_20231229_123702](https://github.com/bounswe/bounswe2023group5/assets/100769724/7a8f294f-9537-4993-b8fe-829d314a6c4f)
+
+  - A notification will pop up and the game will be updated.
+
+3. Game Removal
+
+  - In order to delete games, an admin should first be logged in. Then the admin should go to admin page by using admin button in the top bar and click delete game button.
+
+![Screenshot_20231229_123830](https://github.com/bounswe/bounswe2023group5/assets/100769724/2dd29cb4-1cd6-4b1b-ae19-1ed66f147005)
+
+  - Then the admin should select the game to be deleted and click on delete game button.
+
+![Screenshot_20231229_123856](https://github.com/bounswe/bounswe2023group5/assets/100769724/f05516da-d7a5-462d-9135-bcddda5c6822)
+
+  - A notification will pop up and the game will be deleted.
+ 
+
+
+
+
+
+  
+
+
+
+
+
+
+</details>
+
