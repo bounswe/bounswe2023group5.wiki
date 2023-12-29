@@ -10,6 +10,8 @@
 
 [5. Post](#post)
 
+[6. Comment](#comment)
+
 ---
 
 <details>
@@ -149,12 +151,34 @@
 
 
 
+</details>
 
-
+<details>
+  <summary id = "comment">Comment</summary>
   
+  - When user visits the post detail page, he/she will see comments related to that post. 
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/b77245e3-a396-4cfa-b6dd-204bad8dddf3" width="800"/>
+    </p>
 
+  - When user clicks "Comments" button in the post detail page, he/she can write a comment. 
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/10d80817-c0d6-433c-b0cf-e3e44ebba3c9" width="800"/>
+    </p>
+ - When user clicks pencil icon in the comment, he/she can edit the comment.
+   <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/a5a25033-fd3d-45c8-a552-c61bb6735666" width="800"/>
+    </p>
 
+ - When user clicks trash can icon in the comment, he/she can delete the comment.
+   <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/6f872898-8fff-4cee-8924-6a135c68a38e" width="800"/>
+    </p>
 
+ - When user clicks message bubble icon in the comment, he/she can reply to the comment.
+   <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/5c20139d-19e8-4840-a414-bb698773ccee" width="800"/>
+    </p>
 
 
 
