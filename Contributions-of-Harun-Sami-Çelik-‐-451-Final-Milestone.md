@@ -40,5 +40,16 @@ Throughout the term, I had multiple responsibilities within the project, with a 
 
 </blockquote>
 
+## Pull Requests
+
+<details><summary><h3> Created </h3> </summary>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Buttons updated | [#1123 ](https://github.com/bounswe/bounswe2023group5/pull/1123 ) | |
+| Recent Activities implementation | [#993 ](https://github.com/bounswe/bounswe2023group5/pull/993 ) | |
+| implement filter for games page | [#1072](https://github.com/bounswe/bounswe2023group5/pull/1072) ||
+
+
 ## Additional Information:
 I regularly attended the classes, labs, team meetings and mobile team meetings. I tried to contribute my part as a team member and I undertook many tasks to achieve my best.
