@@ -104,35 +104,14 @@ NOTES :
 ```
 
 
-### Get Games
+### Get Characters of a Game
 
-- Request Url (POST) : http://ec2-16-16-166-22.eu-north-1.compute.amazonaws.com/api/game/get-game-list
+- Request Url (GET) : http://ec2-16-16-166-22.eu-north-1.compute.amazonaws.com/api/character/get-game-characters?gameId=5bb15f8e-c975-4b52-91ac-5a9ba8f64586
 
-- Info : This request returns every game in database. (Optional : Filter is applicable) Although it is a read operation, it is easier to give large numbers of filters in request body, hence it is implemented as a POST request. (There is still an implemented GET version of this request which does exactly the same thing but the one who make the call need to give filter parameters as request parameters instead of in request body.)
+- Info : This request returns every character associated with the provided game.
 
-#### Example Request Body :
-``` json
-{
-  "findDeleted": true,
-  "gameName": "string",
-  "playerTypes": [
-    "string"
-  ],
-  "genre": [
-    "string"
-  ],
-  "production": "string",
-  "platform": [
-    "string"
-  ],
-  "artStyle": [
-    "string"
-  ],
-  "search": "string"
-}
-```
-
-*If all parameters are null, isDeleted would be assigned to false and all undeleted games will be returned without applying any filter*
+#### Params :
+- gameId
 
 #### Headers :
 
@@ -145,9 +124,28 @@ NOTES :
 [
   {
     "id": "string",
-    "gameName": "string",
-    "gameDescription": "string",
-    "gameIcon": "string"
+    "createdAt": "2023-12-29T19:06:54.010Z",
+    "isDeleted": true,
+    "name": "string",
+    "icon": "string",
+    "description": "string",
+    "games": [
+      "string"
+    ],
+    "type": "string",
+    "gender": "string",
+    "race": "string",
+    "status": "string",
+    "occupation": "string",
+    "birthDate": "string",
+    "voiceActor": "string",
+    "height": "string",
+    "age": "string",
+    "customFields": {
+      "additionalProp1": "string",
+      "additionalProp2": "string",
+      "additionalProp3": "string"
+    }
   }
 ]
 ```
