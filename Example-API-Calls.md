@@ -1,6 +1,7 @@
 NOTES : 
 - In order to replicate requests, one may take a JWT token by calling login endpoint with his/her register info. All of these endpoints can be found in the API documentation and [Swagger](http://ec2-16-16-166-22.eu-north-1.compute.amazonaws.com/swagger-ui/index.html#/).
 - All requests can be called without JWT token yet the caller will be treated as a guest user.
+- Postman collection : [final milestone collection.postman_collection.json](https://github.com/bounswe/bounswe2023group5/files/13795622/final.milestone.collection.postman_collection.json)
 
 
 ### Get Homepage Posts
