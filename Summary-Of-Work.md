@@ -32,25 +32,6 @@
 | Bilal | Adding Filtering Functionality for Games Page | [#995](https://github.com/bounswe/bounswe2023group5/issues/995) |
 | Bilal | Adding Image Uploading Functionality for Mobile | [#1001](https://github.com/bounswe/bounswe2023group5/issues/1001) | 
 | Bilal | Adding Recommendation Functionality for Mobile | [#1046](https://github.com/bounswe/bounswe2023group5/issues/1046) |
-| Said | Reviewing Repository | [#367](https://github.com/bounswe/bounswe2023group5/issues/367) | 
-| Said | Reviewing and Re-designing Requirements | [#370](https://github.com/bounswe/bounswe2023group5/issues/370) | 
-| Said | Filling the First Lab Report| [#373](https://github.com/bounswe/bounswe2023group5/issues/373) | 
-| Said | Researching Sources and Tools for Mobile Development | [#399](https://github.com/bounswe/bounswe2023group5/issues/399) | 
-| Said | Deciding Which Mobile Technologies to Use and Setting Them Up | [#411](https://github.com/bounswe/bounswe2023group5/issues/411) [#416](https://github.com/bounswe/bounswe2023group5/issues/416) | 
-| Said | Learning Unity and C# | [#446](https://github.com/bounswe/bounswe2023group5/issues/446) | 
-| Said | Adding Logout Functionality for Mobile | [#463](https://github.com/bounswe/bounswe2023group5/issues/463) [#509](https://github.com/bounswe/bounswe2023group5/issues/509) | 
-| Said | Creating Change Password Page for Mobile | [#465](https://github.com/bounswe/bounswe2023group5/issues/465) [#510](https://github.com/bounswe/bounswe2023group5/issues/510) | 
-| Said | Creating Game Details Page for Mobile | [#511](https://github.com/bounswe/bounswe2023group5/issues/511) | 
-| Said | Writing an Evaluation of Tools and Processes Used to Manage the Project for First Milestone | [#606](https://github.com/bounswe/bounswe2023group5/issues/606) | 
-| Said | Adding My Individual Contributions to the First Milestone Deliverables and to the RAM | [#616](https://github.com/bounswe/bounswe2023group5/issues/616) [#617](https://github.com/bounswe/bounswe2023group5/issues/617) | 
-| Said | Creating Admin Control Panel for Mobile | [#637](https://github.com/bounswe/bounswe2023group5/issues/637) | 
-| Said | Creating a Functional Forum Page for Mobile | [#645](https://github.com/bounswe/bounswe2023group5/issues/645) [#801](https://github.com/bounswe/bounswe2023group5/issues/801) [#1003](https://github.com/bounswe/bounswe2023group5/issues/1003) | 
-| Said | Create Request Functions for Game and Tag Controller Endpoints for Mobile | [#709](https://github.com/bounswe/bounswe2023group5/issues/709) [#710](https://github.com/bounswe/bounswe2023group5/issues/710) | 
-| Said | Creating Create-, Delete-, and Update-Tag Pages for Mobile | [#747](https://github.com/bounswe/bounswe2023group5/issues/747) [#749](https://github.com/bounswe/bounswe2023group5/issues/749) [#748](https://github.com/bounswe/bounswe2023group5/issues/748) | 
-| Said | Writing, Reviewing and Editing Controller Scripts | [#708](https://github.com/bounswe/bounswe2023group5/issues/708) [#758](https://github.com/bounswe/bounswe2023group5/issues/758) | 
-| Said | Creating a Functional Group Details Page for Mobile | [#799](https://github.com/bounswe/bounswe2023group5/issues/799) | 
-| Said | Writing the Progress According to Requirements for Milestone 2 | [#909](https://github.com/bounswe/bounswe2023group5/issues/909) | 
-| Said | Creating Character Functionality for Mobile | [#943](https://github.com/bounswe/bounswe2023group5/issues/943) | 
 | Ege | Reviewing Repository | [#379](https://github.com/bounswe/bounswe2023group5/issues/379) |
 | Ege | Researching Sources and Tools for Mobile Development | [#395](https://github.com/bounswe/bounswe2023group5/issues/395) |
 | Ege | Deciding the Mobile Technologies to Use and Setting Them Up | [#411](https://github.com/bounswe/bounswe2023group5/issues/411) |
@@ -86,3 +67,22 @@
 | Harun Sami | Adding Last Activities Display Functionality for Mobile | [#952](https://github.com/bounswe/bounswe2023group5/issues/952) |
 | Harun Sami | Adding Filtering to Games Page | [#995](https://github.com/bounswe/bounswe2023group5/issues/995) |
 | Harun Sami | Preparing User Scenarios for Final Milestone | [#1053](https://github.com/bounswe/bounswe2023group5/issues/1053) |
+| Mehmet Said | Reviewing Repository | [#367](https://github.com/bounswe/bounswe2023group5/issues/367) | 
+| Mehmet Said | Reviewing and Re-designing Requirements | [#370](https://github.com/bounswe/bounswe2023group5/issues/370) | 
+| Mehmet Said | Filling the First Lab Report| [#373](https://github.com/bounswe/bounswe2023group5/issues/373) | 
+| Mehmet Said | Researching Sources and Tools for Mobile Development | [#399](https://github.com/bounswe/bounswe2023group5/issues/399) | 
+| Mehmet Said | Deciding Which Mobile Technologies to Use and Setting Them Up | [#411](https://github.com/bounswe/bounswe2023group5/issues/411) [#416](https://github.com/bounswe/bounswe2023group5/issues/416) | 
+| Mehmet Said | Learning Unity and C# | [#446](https://github.com/bounswe/bounswe2023group5/issues/446) | 
+| Mehmet Said | Adding Logout Functionality for Mobile | [#463](https://github.com/bounswe/bounswe2023group5/issues/463) [#509](https://github.com/bounswe/bounswe2023group5/issues/509) | 
+| Mehmet Said | Creating Change Password Page for Mobile | [#465](https://github.com/bounswe/bounswe2023group5/issues/465) [#510](https://github.com/bounswe/bounswe2023group5/issues/510) | 
+| Mehmet Said | Creating Game Details Page for Mobile | [#511](https://github.com/bounswe/bounswe2023group5/issues/511) | 
+| Mehmet Said | Writing an Evaluation of Tools and Processes Used to Manage the Project for First Milestone | [#606](https://github.com/bounswe/bounswe2023group5/issues/606) | 
+| Mehmet Said | Adding My Individual Contributions to the First Milestone Deliverables and to the RAM | [#616](https://github.com/bounswe/bounswe2023group5/issues/616) [#617](https://github.com/bounswe/bounswe2023group5/issues/617) | 
+| Mehmet Said | Creating Admin Control Panel for Mobile | [#637](https://github.com/bounswe/bounswe2023group5/issues/637) | 
+| Mehmet Said | Creating a Functional Forum Page for Mobile | [#645](https://github.com/bounswe/bounswe2023group5/issues/645) [#801](https://github.com/bounswe/bounswe2023group5/issues/801) [#1003](https://github.com/bounswe/bounswe2023group5/issues/1003) | 
+| Mehmet Said | Create Request Functions for Game and Tag Controller Endpoints for Mobile | [#709](https://github.com/bounswe/bounswe2023group5/issues/709) [#710](https://github.com/bounswe/bounswe2023group5/issues/710) | 
+| Mehmet Said | Creating Create-, Delete-, and Update-Tag Pages for Mobile | [#747](https://github.com/bounswe/bounswe2023group5/issues/747) [#749](https://github.com/bounswe/bounswe2023group5/issues/749) [#748](https://github.com/bounswe/bounswe2023group5/issues/748) | 
+| Mehmet Said | Writing, Reviewing and Editing Controller Scripts | [#708](https://github.com/bounswe/bounswe2023group5/issues/708) [#758](https://github.com/bounswe/bounswe2023group5/issues/758) | 
+| Mehmet Said | Creating a Functional Group Details Page for Mobile | [#799](https://github.com/bounswe/bounswe2023group5/issues/799) | 
+| Mehmet Said | Writing the Progress According to Requirements for Milestone 2 | [#909](https://github.com/bounswe/bounswe2023group5/issues/909) | 
+| Mehmet Said | Creating Character Functionality for Mobile | [#943](https://github.com/bounswe/bounswe2023group5/issues/943) | 
