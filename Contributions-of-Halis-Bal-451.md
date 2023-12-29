@@ -371,6 +371,10 @@ I took responsibility in writing unit tests to increase the test coverage of our
 - [Notification Service Test (%100 Coverage)](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/NotificationServiceTest.java)
 - [User Service Test (%59 Coverage)](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/UserServiceTests.java)
 
+
+### Additional Information
+During this period of time, I regularly attended to the weekly labs and actively participated in process of distributing the tasks to team members.
+
 </ul>
 </details>
 
