@@ -22,6 +22,8 @@
 
 [11. Annotation](#annotation)
 
+[12. Admin Functionality](#admin)
+
 ---
 
 <details>
@@ -283,6 +285,48 @@
     <p align="center">
         <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/8de71f89-bde3-4f51-b557-6aa80a4f8ea3" width="800"/>
     </p>
+
+</details>
+
+
+<details>
+  <summary id = "admin">Admin Functionality</summary>
+
+- Platform admins can see the "Admin" tab in the top bar. By clicking it, admins will be redirected to the Admin main page. In this page, there are functions that only admins are allowed to perform.
+
+<img width="1918" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/05e8cd46-7e92-49ee-9a57-84dd71cc1aec">
+
+- Using the "Create Tag" page, admins can create tags in the platform.
+
+<img width="1919" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/6f41cb5d-6c26-49e0-bcf0-4251b8851f12">
+
+- Using the "Update Tag" page, admins can update a tag.
+
+<img width="1920" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/cdf039a2-3756-4ff2-a09d-04a54d028617">
+
+- Using the "Delete Tag" page, admins can delete a tag.
+
+<img width="1920" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/7870dae5-d3ce-48e7-aa27-1d52e18392b8">
+
+- Using the "Ban User" page, admins can ban a user.
+
+<img width="1920" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/5a814b0d-0349-46b4-9233-f5581948c24b">
+
+- Using the "Give Admin Permission" page, admins can change a user's role to admin.
+
+<img width="1920" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/fe6bc55f-54b1-4d9a-9e15-bcde8fc3640a">
+
+- Using the "Create Achievement" page, admins can create an achievement within the platform.
+
+<img width="1920" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/cfd25ca4-8320-4646-8e06-41923267bf46">
+
+- Using the "Delete Achievement" page, admins can delete an achievement.
+
+<img width="1920" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/08724789-5cad-42c9-bd63-ead660e24ea6">
+
+- Using the "Add Character" page, admins can add characters to the platform.
+
+<img width="1905" alt="image" src="https://github.com/bounswe/bounswe2023group5/assets/83141387/5fa28305-3a69-4418-be62-3b453f398028">
 
 </details>
 
