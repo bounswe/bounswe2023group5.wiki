@@ -50,7 +50,7 @@
   <summary id = "recommendation">Recommendation</summary>
   
   - After logging in user will be redirected to homepage where he/she can see the recommended games and recommended groups presented to him/her on top of the homepage posts. 
-  - Recommended games that are presented to signed in user are consist of personalized selections based on the games that user follows. Same logic also applies to recommended groups where recommended groups are selected from the games that user follows and groups user is a member of.
+  - Recommended games that are presented to signed in user are consist of personalized selections based on the games that user follows. Same logic also applies to recommended groups where recommended groups are selected using the information obtained from the games that user follows and groups user is a member of. (Similarity score calculation is being calculated among games and groups)
   - Guest users will be greeted with most popular games and groups overall
 
     <p align="center">
