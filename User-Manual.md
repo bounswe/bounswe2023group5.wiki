@@ -14,6 +14,10 @@
 
 [7. Profile](#profile)
 
+[8. Review](#review)
+
+[9. Forum](#forum)
+
 ---
 
 <details>
