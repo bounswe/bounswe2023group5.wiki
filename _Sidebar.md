@@ -149,7 +149,7 @@
 * [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Can-Uzduran-%E2%80%90-451)
 * [Çisel Zümbül]()
 * [Deniz Ünal]()
-* [Ege Ekşi]()
+* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ege-Ek%C5%9Fi-%E2%80%90-451-Final-Milestone)
 * [Halis Bal]()
 * [Harun Sami Çelik]()
 * [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu-%E2%80%90-451-Final-Milestone)
