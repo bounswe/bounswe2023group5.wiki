@@ -205,4 +205,77 @@
 | Zeynep Baydemir| Writing JUnit Test Report For Final Deliverables|  [#1129](https://github.com/bounswe/bounswe2023group5/issues/1129) | 
 | Zeynep Baydemir| User Manual - Post/Comment/Profile|  [#1144](https://github.com/bounswe/bounswe2023group5/issues/1144) | 
 | Zeynep Baydemir| Adding My Individual Contributions to Final Deliverables | [#1145](https://github.com/bounswe/bounswe2023group5/issues/1145)|
+| Ali Başaran | Deciding on Front-End Technologies | [#419](https://github.com/bounswe/bounswe2023group5/issues/419) |
+| Ali Başaran | Deciding on a Component Library for Styling the Front-End Project | [#425](https://github.com/bounswe/bounswe2023group5/issues/425) |
+| Ali Başaran | Update/Redesign our Requirements | [#428](https://github.com/bounswe/bounswe2023group5/issues/428) |
+| Ali Başaran | Create and Design a To-Do List for Project | [#437](https://github.com/bounswe/bounswe2023group5/issues/437) |
+| Ali Başaran | Talking with the Customer and Sharing Feedback on Communication Channels | [Issue #374](https://github.com/bounswe/bounswe2023group5/issues/374) |
+| Ali Başaran | Reviewing the Existing Repository | [#396](https://github.com/bounswe/bounswe2023group5/issues/396) |
+| Ali Başaran | Attending Weekly Team Meeting and Adding Notes to the Wiki | [Issue #398](https://github.com/bounswe/bounswe2023group5/issues/398) |
+| Ali Başaran | Implementing Logout Functionality for Frontend | [#449](https://github.com/bounswe/bounswe2023group5/issues/449) |
+| Ali Başaran | Connecting Implemented Pages to Endpoints | [#451](https://github.com/bounswe/bounswe2023group5/issues/451) |
+| Ali Başaran | Deciding on Color Palette of the Application | [#468](https://github.com/bounswe/bounswe2023group5/issues/468) |
+| Ali Başaran | Review Game Page Web Mockups | [#460](https://github.com/bounswe/bounswe2023group5/issues/460) |
+| Ali Başaran | Deploy Frontend To AWS | [#495](https://github.com/bounswe/bounswe2023group5/issues/495) |
+| Ali Başaran | Determining Text Colors | [#498](https://github.com/bounswe/bounswe2023group5/issues/498) |
+| Ali Başaran | Creating Release for Milestone 1 | [#596](https://github.com/bounswe/bounswe2023group5/issues/596) |
+| Ali Başaran | Adding My Individual Contributions to First Milestone Deliverables | [ #531](https://github.com/bounswe/bounswe2023group5/issues/531) |
+| Ali Başaran | Preparing List and Status of Deliverables | [#545](https://github.com/bounswe/bounswe2023group5/issues/545) |
+| Ali Başaran | Updating Communication Plan | [#619](https://github.com/bounswe/bounswe2023group5/issues/619) |
+| Ali Başaran | Forum Post Comment Component Implementation | [#646](https://github.com/bounswe/bounswe2023group5/issues/646) |
+| Ali Başaran | Implementing Comment Creation Form | [#647](https://github.com/bounswe/bounswe2023group5/issues/647) |
+| Ali Başaran | Implementing Group Creation Web Page | [#682](https://github.com/bounswe/bounswe2023group5/issues/682) |
+| Ali Başaran | Implementing Forum Post Comment Reply Component | [#690](https://github.com/bounswe/bounswe2023group5/issues/690) |
+| Ali Başaran | Researching the Annotation for Frontend | [#684](https://github.com/bounswe/bounswe2023group5/issues/684) |
+| Ali Başaran | Forum Post Page Enhancement | [#738](https://github.com/bounswe/bounswe2023)
+| Ali Başaran  | Implementing Achievement Component                   | [#775](https://github.com/bounswe/bounswe2023group5/issues/775) |
+| Ali Başaran  | Integrate Achievement Component to Games Page        | [#777](https://github.com/bounswe/bounswe2023group5/issues/777) |
+| Ali Başaran  | Achievement Component Enhancement                    | [#881](https://github.com/bounswe/bounswe2023group5/issues/881) |
+| Ali Başaran  | Integrate Achievement Component to Games Page        | [#893](https://github.com/bounswe/bounswe2023group5/issues/893) |
+| Ali Başaran  | List and Status of Deliverables                      | [#785](https://github.com/bounswe/bounswe2023group5/issues/785) |
+| Ali Başaran  | Adding My Individual Contributions to First Milestone Deliverables | [#918](https://github.com/bounswe/bounswe2023group5/issues/918) |
+| Member         | Explanation of Work                                           | Related Issues                                          |
+|----------------|---------------------------------------------------------------|---------------------------------------------------------|
+| Çisel Zümbül   | Reviewing repository and remember what was done in CmpE 352   | [#388](https://github.com/bounswe/bounswe2023group5/issues/388) |
+| Çisel Zümbül   | Reevaluating platform requirements with emphasis on domain specific features | [Meeting Notes](https://github.com/bounswe/bounswe2023group5iki/Meeting-%231-Notes-08.10.2023) |
+| Çisel Zümbül   | Deciding the members on sub-groups of frontend, backend, and mobile | [#372](https://github.com/bounswe/bounswe2023group5/issues/372) |
+| Çisel Zümbül   | Creating a poll to decide a common meeting time for synchronization | [#385](https://github.com/bounswe/bounswe2023group5/issues/385) |
+| Çisel Zümbül   | Attending a meeting with Alper Hoca to discuss game specific refactors | [Domain Specific Ideas](https://github.com/bounswe/bounswe2023group5/wiki/Domain-Specific-Feature-Ideas) |
+| Çisel Zümbül   | Redesigning platform requirements                              | [#428](https://github.com/bounswe/bounswe2023group5/issues/428) |
+| Çisel Zümbül   | Creating roadmap of the project                                | [#427](https://github.com/bounswe/bounswe2023group5/issues/427) |
+| Çisel Zümbül   | Determining the logo of the platform                           | [#540](https://github.com/bounswe/bounswe2023group5/issues/540) |
+| Çisel Zümbül   | Determining the name of the platform                           | [#539](https://github.com/bounswe/bounswe2023group5/issues/539) |
+| Çisel Zümbül   | Preparing presentation slides                                  | [#593](https://github.com/bounswe/bounswe2023group5/issues/593) |
+| Çisel Zümbül   | Researching sources and tools for front-end development        | [#404](https://github.com/bounswe/bounswe2023group5/issues/404) |
+| Çisel Zümbül   | Deciding on technologies to be used in frontend                | [#419](https://github.com/bounswe/bounswe2023group5/issues/419) |
+| Çisel Zümbül   | Deciding on a component library for styling of frontend        | [#425](https://github.com/bounswe/bounswe2023group5/issues/425) |
+| Çisel Zümbül   | Implementing change password web page                          | [#457](https://github.com/bounswe/bounswe2023group5/issues/457) |
+| Çisel Zümbül   | Implementing forgot password web page                          | [#462](https://github.com/bounswe/bounswe2023group5/issues/462) |
+| Çisel Zümbül   | Deciding on Color Palette of the Application                   | [#468](https://github.com/bounswe/bounswe2023group5/issues/468) |
+| Çisel Zümbül   | Implementing Side Bar and Footer For Web Page                  | [#501](https://github.com/bounswe/bounswe2023group5/issues/501) |
+| Çisel Zümbül   | Implementing Navigation Bar For Web Page                       | [#501](https://github.com/bounswe/bounswe2023group5/issues/501) |
+| Çisel Zümbül   | Implementing Individual Game Details Web Page                  | [#494](https://github.com/bounswe/bounswe2023group5/issues/494) |
+| Çisel Zümbül   | Reviewing Game Page Web Mockups                                | [#496](https://github.com/bounswe/bounswe2023group5/issues/496) |
+| Çisel Zümbül   | Preparing The Presentation Slides For MS2                      | [#908](https://github.com/bounswe/bounswe2023group5/issues/908) |
+| Çisel Zümbül   | Preparing The Report For Lab 6                                 | [#723](https://github.com/bounswe/bounswe2023group5/issues/723) |
+| Çisel Zümbül   | Creating Review Component                                      | [#644](https://github.com/bounswe/bounswe2023group5/issues/644) |
+| Çisel Zümbül   | Adding Reviews to Individual Game Page                         | [#621](https://github.com/bounswe/bounswe2023group5/issues/621) |
+| Çisel Zümbül   | Implementing Review Posting                                    | [#632](https://github.com/bounswe/bounswe2023group5/issues/632) |
+| Çisel Zümbül   | Implementing Filters And Sort of Reviews                       | [#692](https://github.com/bounswe/bounswe2023group5/issues/692) |
+| Çisel Zümbül   | Implementing Review Reporting                                  | [#713](https://github.com/bounswe/bounswe2023group5/issues/713) |
+| Çisel Zümbül   | Groups Web Page Implementation                                 | [#681](https://github.com/bounswe/bounswe2023group5/issues/681) |
+| Çisel Zümbül   | Implementing Group's Join                                      | [#736](https://github.com/bounswe/bounswe2023group5/issues/736) |
+| Çisel Zümbül   | Implementing Edit Profile Page                                 | [#792](https://github.com/bounswe/bounswe2023group5/issues/792) |
+| Çisel Zümbül   | Link Followed Games and Joined Groups in Sidebar               | [#800](https://github.com/bounswe/bounswe2023group5/issues/800) |
+| Çisel Zümbül   | Beautifying Input Component Styles                             | [#788](https://github.com/bounswe/bounswe2023group5/issues/496) |
+| Çisel Zümbül   | Implement Character Detail Modals For Frontend                 | [#948](https://github.com/bounswe/bounswe2023group5/issues/948) |
+| Çisel Zümbül   | Implement Character Component For Frontend                     | [#947](https://github.com/bounswe/bounswe2023group5/issues/947) |
+| Çisel Zümbül   | Add Group Image To The Groups                                  | [#949](https://github.com/bounswe/bounswe2023group5/issues/949) |
+| Çisel Zümbül   | Forum Post Page Enhancements                                   | [#1008](https://github.com/bounswe/bounswe2023group5/issues/1008) |
+| Çisel Zümbül   | Last Activities Refactor                                       | [#1005](https://github.com/bounswe/bounswe2023group5/issues/1005) |
+| Çisel Zümbül   | Change Password Backend and Profile Integration                | [#1006](https://github.com/bounswe/bounswe2023group5/issues/1006) |
+| Çisel Zümbül   | Home Page Visual Improvements                                  | [#1007](https://github.com/bounswe/bounswe2023group5/issues/1007) |
+| Çisel Zümbül   | Link New Notification Types To The Related Pages               | [#1050](https://github.com/bounswe/bounswe2023group5/issues/1050) |
+| Çisel Zümbül   | Prepare the scenarios for the final presentation               | [#1051](https://github.com/bounswe/bounswe2023group5/issues/1051) |
+
 
