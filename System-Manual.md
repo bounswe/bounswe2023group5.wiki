@@ -52,3 +52,19 @@ $ sudo apt-get update``
 ``docker build -t bounswe2023group5:latest .``
 ``docker run -p 8080:8080 bounswe2023group5:latest``
 6. Then you can check the local swagger page to see if it is working. http://localhost:8080/swagger-ui/index.html
+
+### Mobile 
+
+#### System Requirements
+
+ -  You need at least 5GB free space to install Unity
+ 
+#### Mobile Installation Instructions
+1. You need to install [Unity](https://unity.com/). You can see the installation steps [here](https://docs.unity3d.com/hub/manual/InstallHub.html).
+2. You need to clone our repository by:
+ ``git clone git@github.com:bounswe/bounswe2023group5.git``
+3. Open the mobile project with Unity from path ``app/mobile``  
+4. You need to install Android Build Support. You can install it from ``File > Build settings > Select Platform: Android > Install with Unity Hub``.
+5. Build the .apk file of the app by ``File > Build settings >  Select Platform: Android > Build``.
+6. Transfer the .apk file to your Android device.
+7. Then you can use the application by executing the .apk file. 
