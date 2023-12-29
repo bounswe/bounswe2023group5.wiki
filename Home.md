@@ -1,4 +1,4 @@
-# Cmpe 352 Group 5 Wiki
+# Cmpe 451 Group 5 Wiki
 
 ## 🖥️ Game Guru
 
