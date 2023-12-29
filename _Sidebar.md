@@ -152,7 +152,7 @@
 * [Ege Ekşi]()
 * [Halis Bal]()
 * [Harun Sami Çelik]()
-* [Mehmet Said Yolcu]()
+* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu-%E2%80%90-451-Final-Milestone)
 * [Zeynep Baydemir]()
 
 </details>
