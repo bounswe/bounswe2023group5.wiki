@@ -22,9 +22,9 @@ For the main contribution tables below,
 
 | Description |  Issue | Output | Time Spent |
 | --- | --- | --- | --- |
-| Prepare the scenarios for the final presentation | [#1051](https://github.com/bounswe/bounswe2023group5/issues/1051) | - | 2hrs |
-| Initialize The Final Project Report And Manage It | [#1153](https://github.com/bounswe/bounswe2023group5/issues/1153) | - | 1hr |
-| Write Scenario For Final Project Report | [#1152](https://github.com/bounswe/bounswe2023group5/issues/1152) | - | 5hrs |
+| Prepare the scenarios for the final presentation | [#1051](https://github.com/bounswe/bounswe2023group5/issues/1051) |  2hrs |
+| Initialize The Final Project Report And Manage It | [#1153](https://github.com/bounswe/bounswe2023group5/issues/1153) | 1hr |
+| Write Scenario For Final Project Report | [#1152](https://github.com/bounswe/bounswe2023group5/issues/1152) |  5hrs |
 </ul>
 </details>
 
