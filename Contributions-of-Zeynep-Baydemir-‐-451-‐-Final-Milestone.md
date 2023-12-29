@@ -10,7 +10,7 @@
 
 ## Responsibilities
 
-As a member of the project team, I have contributed to various tasks related to the backend development of the project. My specific responsibilities include:
+As a member of the project team, I have contributed to various tasks related to the backend development of the project between 2nd Milestone and Final Milestone. My specific responsibilities include:
 * I implemented recommendations related to group. 
 * I refactored homepage posts that posts in forum of promoted games is seen top of the page.
 * I implemented notifications related to achievements.
