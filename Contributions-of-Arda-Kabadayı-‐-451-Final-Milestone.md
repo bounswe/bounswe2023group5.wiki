@@ -11,21 +11,31 @@ Between Milestone 2 and the last milestone, I've got various responsibilities. M
 
 For the main contribution tables below,
 
+<details><summary><h3>Management Related Significant Issues</h3> </summary>
+<ul>
+
+
+| Description |  Issue | Pr | Time Spent |
+| --- | --- | --- | --- |
+| Prepare the scenarios for the final presentation | [#1051](https://github.com/bounswe/bounswe2023group5/issues/1051) | - | 2hrs |
+</ul>
+</details>
+
 <details><summary><h3>Code Related Significant Issues</h3> </summary>
 <ul>
 
 | Description |  Issue | Pr | Time Spent |
 | --- | --- | --- | --- | 
-| Implement Character Addition Functionality for Admins                                          | [#958](https://github.com/bounswe/bounswe2023group5/issues/958) | [#987](https://github.com/bounswe/bounswe2023group5/pull/987)     |  5 hrs         |
-| Frontend Game Update Functionality                    | [#961](https://github.com/bounswe/bounswe2023group5/issues/961) | [#986](https://github.com/bounswe/bounswe2023group5/pull/986)|3.5 hrs |
-| Frontend Game Delete Functionality                           | [#961](https://github.com/bounswe/bounswe2023group5/issues/961) |   [#988](https://github.com/bounswe/bounswe2023group5/pull/988)     |  1 hr             |
-|  Put Character to Game               | [#959](https://github.com/bounswe/bounswe2023group5/issues/959)| [#997](https://github.com/bounswe/bounswe2023group5/pull/997)| 3 hrs |
-| Frontend Refactor Auth                           | [#1012](https://github.com/bounswe/bounswe2023group5/issues/1012) |  [#1020](https://github.com/bounswe/bounswe2023group5/pull/1020)                | 6 hrs|
-| Frontend Text Annotations Functionality                       | [#1011](https://github.com/bounswe/bounswe2023group5/issues/1011) |  [#1033](https://github.com/bounswe/bounswe2023group5/pull/1033)| 4 hrs  |
-| Frontend Replace Messages                      | [#1054](https://github.com/bounswe/bounswe2023group5/issues/1054) | [#1062](https://github.com/bounswe/bounswe2023group5/pull/1062)| 45 mins|
-| Frontend Add System Requirement Field To Create/Update Game | [#1055](https://github.com/bounswe/bounswe2023group5/issues/1055) | [#1063](https://github.com/bounswe/bounswe2023group5/pull/1063)| 2 hrs |
-| Frontend Text Annotation Refactor                  | [#1065](https://github.com/bounswe/bounswe2023group5/issues/1065) | [#1098](https://github.com/bounswe/bounswe2023group5/pull/1098)| 3 hrs
-| Frontend Image annotation Implementation                   | [#1056](https://github.com/bounswe/bounswe2023group5/issues/1056) | [#1099](https://github.com/bounswe/bounswe2023group5/pull/1099) |2 hrs             |
+| Implement Character Addition Functionality for Admins                                          | [#958](https://github.com/bounswe/bounswe2023group5/issues/958) | [#987](https://github.com/bounswe/bounswe2023group5/pull/987)     |  2 hrs         |
+| Frontend Game Update Functionality                    | [#961](https://github.com/bounswe/bounswe2023group5/issues/961) | [#986](https://github.com/bounswe/bounswe2023group5/pull/986)|2.5 hrs |
+| Frontend Game Delete Functionality                           | [#961](https://github.com/bounswe/bounswe2023group5/issues/961) |   [#988](https://github.com/bounswe/bounswe2023group5/pull/988)     |  1.5 hrs             |
+|  Put Character to Game               | [#959](https://github.com/bounswe/bounswe2023group5/issues/959)| [#997](https://github.com/bounswe/bounswe2023group5/pull/997)| 1 hr |
+| Frontend Refactor Auth                           | [#1012](https://github.com/bounswe/bounswe2023group5/issues/1012) |  [#1020](https://github.com/bounswe/bounswe2023group5/pull/1020)                | 1 hrs|
+| Frontend Text Annotations Functionality                       | [#1011](https://github.com/bounswe/bounswe2023group5/issues/1011) |  [#1033](https://github.com/bounswe/bounswe2023group5/pull/1033)| 7 hrs  |
+| Frontend Replace Messages                      | [#1054](https://github.com/bounswe/bounswe2023group5/issues/1054) | [#1062](https://github.com/bounswe/bounswe2023group5/pull/1062)| 15 mins|
+| Frontend Add System Requirement Field To Create/Update Game | [#1055](https://github.com/bounswe/bounswe2023group5/issues/1055) | [#1063](https://github.com/bounswe/bounswe2023group5/pull/1063)| 30mins |
+| Frontend Text Annotation Refactor                  | [#1065](https://github.com/bounswe/bounswe2023group5/issues/1065) | [#1098](https://github.com/bounswe/bounswe2023group5/pull/1098)| 2 hrs
+| Frontend Image annotation Implementation                   | [#1056](https://github.com/bounswe/bounswe2023group5/issues/1056) | [#1099](https://github.com/bounswe/bounswe2023group5/pull/1099) |5 hrs             |
 
 
 </ul>
