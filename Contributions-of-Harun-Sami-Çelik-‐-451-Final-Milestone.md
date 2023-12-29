@@ -42,7 +42,6 @@ Throughout the term, I had multiple responsibilities within the project, with a 
 
 ## Pull Requests
 
-<details><summary><h3> Created </h3> </summary>
 
 | Title | PR | Conflict |
 | --- | --- | --- |
