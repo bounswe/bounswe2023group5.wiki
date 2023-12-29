@@ -62,8 +62,11 @@
 ***
 
 ### 🎇 General Contributions
+
+#### Cmpe 352 Contributions
+
 <details close>
-<summary>Cmpe 352 Contributions</summary>
+<summary>Milestone 1</summary>
 
 * [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ali-Başaran)
 * [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Alperen-B%C4%B1r%C3%A7ak)
@@ -81,7 +84,27 @@
 </details>
 
 <details close>
-<summary>Cmpe 451 Contributions</summary>
+<summary>Final Milestone</summary>
+
+* [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ali-Ba%C5%9Faran)
+* [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribitions-for-Alperen-B%C4%B1r%C3%A7ak)
+* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Arda-Kabaday%C4%B1)
+* [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Bilal-At%C4%B1m)
+* [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Can-Uzduran)
+* [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section--%C3%87isel-Z%C3%BCmb%C3%BCl)
+* [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Deniz-%C3%9Cnal)
+* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Ege-Ek%C5%9Fi)
+* [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contributions-for-Practice-App-Halis-Bal)
+* [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Harun-Sami-%C3%87elik)
+* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Mehmet-Said-Yolcu)
+* [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Individual-Contribution-Section-Zeynep-Baydemir)
+</details>
+
+
+#### Cmpe 451 Contributions
+
+<details close>
+<summary>Milestone 1</summary>
 
 * [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ali-Başaran)
 * [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Alperen-B%C4%B1r%C3%A7ak-451)
@@ -93,11 +116,46 @@
 * [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ege-Ek%C5%9Fi-451)
 * [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Halis-Bal-451)
 * [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Harun-Sami-%C3%87elik-451)
-* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu)
+* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu-%E2%80%90-451)
 * [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir-‐-451)
 
 </details>
 
+<details close>
+<summary>Milestone 2</summary>
+
+* [Ali Başaran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ali-Ba%C5%9Faran-%E2%80%90-451-Milestone-2)
+* [Alperen Bırçak](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Alperen-B%C4%B1r%C3%A7ak-451)
+* [Arda Kabadayı](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Arda-Kabaday%C4%B1-%E2%80%90-451-Milestone-2)
+* [Bilal Atım](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Bilal-At%C4%B1m-%E2%80%90-451-Milestone-2)
+* [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Can-Uzduran-%E2%80%90-451-Milestone-2)
+* [Çisel Zümbül](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-%C3%87isel-Z%C3%BCmb%C3%BCl-%E2%80%90-451-Milestone-2)
+* [Deniz Ünal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Deniz-%C3%9Cnal-%E2%80%90-451)
+* [Ege Ekşi](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Ege-Ek%C5%9Fi-451)
+* [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Halis-Bal-451)
+* [Harun Sami Çelik](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Harun-Sami-%C3%87elik-%E2%80%90-451-Milestone-2)
+* [Mehmet Said Yolcu](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Mehmet-Said-Yolcu-%E2%80%90-451-Milestone-2)
+* [Zeynep Baydemir](https://github.com/bounswe/bounswe2023group5/wiki/Contributions-of-Zeynep-Baydemir-‐-451)
+
+</details>
+
+<details close>
+<summary>Final Milestone</summary>
+
+* [Ali Başaran]()
+* [Alperen Bırçak]()
+* [Arda Kabadayı]()
+* [Bilal Atım]()
+* [Can Uzduran]()
+* [Çisel Zümbül]()
+* [Deniz Ünal]()
+* [Ege Ekşi]()
+* [Halis Bal]()
+* [Harun Sami Çelik]()
+* [Mehmet Said Yolcu]()
+* [Zeynep Baydemir]()
+
+</details>
 
 ***
 
