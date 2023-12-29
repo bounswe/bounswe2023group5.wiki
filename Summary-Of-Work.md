@@ -86,3 +86,22 @@
 | Mehmet Said | Creating a Functional Group Details Page for Mobile | [#799](https://github.com/bounswe/bounswe2023group5/issues/799) | 
 | Mehmet Said | Writing the Progress According to Requirements for Milestone 2 | [#909](https://github.com/bounswe/bounswe2023group5/issues/909) | 
 | Mehmet Said | Creating Character Functionality for Mobile | [#943](https://github.com/bounswe/bounswe2023group5/issues/943) | 
+| Zeynep Baydemir | Researching Tools for Backend |[#383](https://github.com/bounswe/bounswe2023group5/issues/383)  | 
+| Zeynep Baydemir | Reviewing Repository | [#378](https://github.com/bounswe/bounswe2023group5/issues/378)  | 
+| Zeynep Baydemir | Updating Class Diagrams |  [#424](https://github.com/bounswe/bounswe2023group5/issues/424) | 
+| Zeynep Baydemir | Updating Sequence Diagrams |  [#607](https://github.com/bounswe/bounswe2023group5/issues/607) |
+| Zeynep Baydemir | Updating RAM | [#534](https://github.com/bounswe/bounswe2023group5/issues/534) |
+| Zeynep Baydemir | Login Implementation  | [#447](https://github.com/bounswe/bounswe2023group5/issues/447) | 
+| Zeynep Baydemir| Me Endpoint Implementation |  [#508](https://github.com/bounswe/bounswe2023group5/issues/508) |
+| Zeynep Baydemir| Game Detail Implementation | [#528](https://github.com/bounswe/bounswe2023group5/issues/528) | 
+| Zeynep Baydemir| Admin Role Implementation-BE |  [#631](https://github.com/bounswe/bounswe2023group5/issues/631)  | 
+| Zeynep Baydemir| Forum Moderation Implementation |  [#635](https://github.com/bounswe/bounswe2023group5/issues/635)  | 
+| Zeynep Baydemir| Password Hashing |  [#638](https://github.com/bounswe/bounswe2023group5/issues/638)  | 
+| Zeynep Baydemir| Admin Permissions in Post Comments |  [#706](https://github.com/bounswe/bounswe2023group5/issues/706)  | 
+| Zeynep Baydemir| Group Moderation Implementation | [#705](https://github.com/bounswe/bounswe2023group5/issues/705)  |
+| Zeynep Baydemir| Join-Leave Group Implementation |[#704](https://github.com/bounswe/bounswe2023group5/issues/704)  | 
+| Zeynep Baydemir| Unban User Implementation | [#803](https://github.com/bounswe/bounswe2023group5/issues/803)  | 
+| Zeynep Baydemir| Last Activities Implementation |  [#804](https://github.com/bounswe/bounswe2023group5/issues/804)  | 
+| Zeynep Baydemir| Achievement notifications | [#950](https://github.com/bounswe/bounswe2023group5/issues/950)| 
+| Zeynep Baydemir| Recommendations Related to Groups Implementation |  [#1002](https://github.com/bounswe/bounswe2023group5/issues/1002)| 
+| Zeynep Baydemir| Promotion-Refactoring Posts in Homepage |[#1043](https://github.com/bounswe/bounswe2023group5/issues/1043)| 
