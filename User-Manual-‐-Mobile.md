@@ -4,23 +4,21 @@
 
 [2. Homepage](#homepage)
 
-[3. Recommendation](#recommendation)
+[3. Promotion](#promotion)
 
-[4. Promotion](#promotion)
+[4. Post](#post)
 
-[5. Post](#post)
+[5. Game](#game)
 
-[6. Game](#game)
+[6. Comment](#comment)
 
-[7. Comment](#comment)
+[7. Profile](#profile)
 
-[8. Profile](#profile)
+[8. Review](#review)
 
-[9. Review](#review)
+[9. Forum](#forum)
 
-[10. Forum](#forum)
-
-[11. Annotation](#annotation)
+[10. Admin Functionality](#admin-functionality)
 
 ---
 
