@@ -18,6 +18,9 @@ For the main contribution tables below,
 | Description |  Issue | Pr | Time Spent |
 | --- | --- | --- | --- |
 | Prepare the scenarios for the final presentation | [#1051](https://github.com/bounswe/bounswe2023group5/issues/1051) | - | 2hrs |
+| Add Frontend System Manual to the final milestone report | [#1155](https://github.com/bounswe/bounswe2023group5/issues/1155) | - | 1.5hrs |
+| Add Individual Report to the Final Milestone Report | [#1156](https://github.com/bounswe/bounswe2023group5/issues/1156) | - | 1hrs |
+| Add Management Part to the Final Milestone Report | [#1157](https://github.com/bounswe/bounswe2023group5/issues/1157) | - | 2hrs |
 </ul>
 </details>
 
