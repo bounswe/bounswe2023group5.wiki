@@ -51,6 +51,4 @@ PRs opened: [#1111](https://github.com/bounswe/bounswe2023group5/pull/1111), [#1
 PRs reviewed: [#1101](https://github.com/bounswe/bounswe2023group5/pull/1101) , [#1086](https://github.com/bounswe/bounswe2023group5/pull/1086) , [#1067](https://github.com/bounswe/bounswe2023group5/pull/1067) , [#1033](https://github.com/bounswe/bounswe2023group5/pull/1033), [#1029](https://github.com/bounswe/bounswe2023group5/pull/1029), [#1023](https://github.com/bounswe/bounswe2023group5/pull/1023),  [#987](https://github.com/bounswe/bounswe2023group5/pull/987)
 
 ## Additional Information
- 
-
-  
+ Throughout the semester I've regularly attended classes, labs and additional meetings we've hold with the team. I've actively participated in those meetings and contributed to project's management, closely following the requirements and encouraging team members to do the same. At the end, I think we were very successful to realize our requirements. I've worked hard to make our web-site look decent and I'm happy with with the overall result we achieved.
