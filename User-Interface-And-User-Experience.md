@@ -10,6 +10,10 @@
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/5e5df981-884a-4bfc-99e9-37242f470dba" width="150" height="300">
 
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/Log-in.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/AuthenticationRequests/Login.cs)
+
 </details>
 </details>
 
@@ -24,6 +28,10 @@
   <br>
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/577c0bf4-3410-4622-9ccd-5108ce7dc11f" width="150" height="300">
+
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/Sign-up.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/AuthenticationRequests/RegisterUser.cs)
 
 </details>
 </details>
@@ -41,6 +49,10 @@
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/02da8975-f38a-44d0-9484-19c9203857d8" width="150" height="300">
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/dbe81b82-23f5-4f7c-ae6f-dbe8d420ca5b" width="150" height="300">
 
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/Forget%20Password.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/AuthenticationRequests/ForgetPassword.cs)
+
 </details>
 </details>
 
@@ -55,6 +67,10 @@
   <br>
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/ca37ddbb-e6ce-4185-8bce-3a4c625824d7" width="150" height="300">
+
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/Home.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/HomeRequests/HomeScreen.cs)
 
 </details>
 </details>
@@ -71,6 +87,10 @@
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/2db5982c-e86a-4e83-a41b-592a5d748099" width="150" height="300">
 
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/Games.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/GameRequests/GameScreen.cs)
+
 </details>
 </details>
 
@@ -85,6 +105,10 @@
   <br>
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/26053181-f9ef-480e-9123-bc27c8d50bcb" width="150" height="300">
+
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/GameDetailsPage.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/GameRequests/GameDetails.cs)
 
 </details>
 </details>
@@ -101,6 +125,10 @@
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/5f6cf122-40ca-4fc0-9bb3-ee132514dc5b" width="150" height="300">
 
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/GameDetailsPage.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/ReviewRequests/GameReview.cs)
+
 </details>
 </details>
 
@@ -115,6 +143,9 @@
   <br>
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/f48404f4-edd9-4986-ac44-ce820dd8a602" width="150" height="300">
+
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/GameDetailsPage.prefab)
 
 </details>
 </details>
@@ -131,6 +162,10 @@
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/02b890dd-86a9-4181-bf98-d46c67646fbd" width="150" height="300">
 
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/PostComments.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/PostRequests/ForumPost.cs)
+
 </details>
 </details>
 
@@ -146,6 +181,10 @@
 
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/637ec7ec-b875-468c-84bc-05d0f0ee8bad" width="150" height="300">
 <img src="https://github.com/bounswe/bounswe2023group5/assets/102464921/13d242a4-e734-422c-9fe1-eeea47e72f83" width="150" height="300">
+
+Link to source code:
+* [Prefab](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Prefabs/CreateEditPost.prefab)
+* [Script](https://github.com/bounswe/bounswe2023group5/blob/main/app/mobile/Assets/Scripts/PostRequests/ForumCreatePost.cs)
 
 </details>
 </details>
