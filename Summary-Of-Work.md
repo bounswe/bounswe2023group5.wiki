@@ -122,6 +122,7 @@
 | Zeynep Baydemir | Login Implementation  | [#447](https://github.com/bounswe/bounswe2023group5/issues/447) | 
 | Zeynep Baydemir| Me Endpoint Implementation |  [#508](https://github.com/bounswe/bounswe2023group5/issues/508) |
 | Zeynep Baydemir| Game Detail Implementation | [#528](https://github.com/bounswe/bounswe2023group5/issues/528) | 
+| Zeynep Baydemir| Auth Service Unit Test  |  | 
 | Zeynep Baydemir| Adding My Individual Contributions to Second Milestone Deliverables | [#928](https://github.com/bounswe/bounswe2023group5/issues/928)|
 | Zeynep Baydemir| Updating Sequence Diagrams |  [#607](https://github.com/bounswe/bounswe2023group5/issues/607) |
 | Zeynep Baydemir| Admin Role Implementation-BE |  [#631](https://github.com/bounswe/bounswe2023group5/issues/631)  | 
