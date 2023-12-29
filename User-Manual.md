@@ -4,6 +4,10 @@
 
 [2. Homepage](#homepage)
 
+[3. Recommendation](#recommendation)
+
+[4. Promotion](#promotion)
+
 ---
 
 <details>
@@ -57,7 +61,16 @@
         <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/f3774ec4-6ea1-4cf3-98a3-68b0269c7fc0" width="800"/>
     </p>
 
+</details>
 
+<details>
+  <summary id = "promotion">Promotion</summary>
+  
+  - When user visits the "Games" tab of the website to observe the games overall, he/she will observe two randomly picked promoted games on top of the stack of other games. Idea behind promotion is presented for game developers (or producers) to advertise their games. 
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/72b1585d-adaf-4f7a-814b-7691b4f6c8e7" width="800"/>
+    </p>
 
 </details>
 
