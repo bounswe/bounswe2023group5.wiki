@@ -265,6 +265,7 @@ To sum up, I believe that I was an active member and I have contributed equally 
 | User Manual - Game | Documentation | [#1134](https://github.com/bounswe/bounswe2023group5/issues/1134) |
 | User Manual - Review | Documentation | [#1135](https://github.com/bounswe/bounswe2023group5/issues/1135) |
 | Individual Report - Deniz Ünal | Documentation | [#1143](https://github.com/bounswe/bounswe2023group5/issues/1143) |
+| User Manual - Annotations | Documentation | [#1165](https://github.com/bounswe/bounswe2023group5/issues/1165) |
 
 
 
