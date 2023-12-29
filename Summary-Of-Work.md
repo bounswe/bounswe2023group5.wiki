@@ -318,5 +318,39 @@
 | Arda Kabadayı  | Frontend Add System Requirement Field To Create/Update Game       | [#1055](https://github.com/bounswe/bounswe2023group5/issues/1055) |
 | Arda Kabadayı  | Frontend Text Annotation Refactor                                 | [#1065](https://github.com/bounswe/bounswe2023group5/issues/1065) |
 | Arda Kabadayı  | Frontend Image annotation Implementation                          | [#1056](https://github.com/bounswe/bounswe2023group5/issues/1056) |
-
-
+| Alperen Bırçak | Researching the domain specific elements                          | [#375](https://github.com/bounswe/bounswe2023group5/issues/375)       |
+| Alperen Bırçak | Research sources and tools for front-end development              | [#380](https://github.com/bounswe/bounswe2023group5/issues/380)       |
+| Alperen Bırçak | Review repository and remember what we've done in CmpE 352        | [#381](https://github.com/bounswe/bounswe2023group5/issues/381)       |
+| Alperen Bırçak | Creating An Initial 'Hello World' App For the Front-end Project   | [#418](https://github.com/bounswe/bounswe2023group5/issues/418)       |
+| Alperen Bırçak | Decide on Front-End Technologies                                  | [#419](https://github.com/bounswe/bounswe2023group5/issues/419)       |
+| Alperen Bırçak | Update/Redesign Class Diagrams                                     | [#424](https://github.com/bounswe/bounswe2023group5/issues/424)       |
+| Alperen Bırçak | Decide on a component library for styling the front-end project   | [#425](https://github.com/bounswe/bounswe2023group5/issues/425)       |
+| Alperen Bırçak | Decide on which platform to use for our milestones                | [#426](https://github.com/bounswe/bounswe2023group5/issues/426)       |
+| Alperen Bırçak | Individual Game Web Page Implementation                           | [#494](https://github.com/bounswe/bounswe2023group5/issues/494)       |
+| Alperen Bırçak | AuthWrapper and useUser hook                                      | [#500](https://github.com/bounswe/bounswe2023group5/issues/500)       |
+| Alperen Bırçak | Adding a Toast Library and Global Error Handling on Queries       | [#503](https://github.com/bounswe/bounswe2023group5/issues/503)       |
+| Alperen Bırçak | Configuring AntD to Use Our Color Palette                         | [#514](https://github.com/bounswe/bounswe2023group5/issues/514)       |
+| Alperen Bırçak | Adding conventions to the wiki page                               | [#517](https://github.com/bounswe/bounswe2023group5/issues/517)       |
+| Alperen Bırçak | Adding a favicon and titles to the web frontend                   | [#574](https://github.com/bounswe/bounswe2023group5/issues/574)       |
+| Alperen Bırçak | Automatic routing on no path visits                               | [#577](https://github.com/bounswe/bounswe2023group5/issues/577)       |
+| Alperen Bırçak | Deciding on Color Palette of the Application                      | [#468](https://github.com/bounswe/bounswe2023group5/issues/468)       |
+| Alperen Bırçak | Determining the Primary, Secondary, Background, Text and Dark Text Colors | [#498](https://github.com/bounswe/bounswe2023group5/issues/498)       |
+| Alperen Bırçak | Adding conventions to the wiki page                               | [#517](https://github.com/bounswe/bounswe2023group5/issues/517)       |
+| Alperen Bırçak | Forum Post Component Implementation                               | [#626](https://github.com/bounswe/bounswe2023group5/issues/626)       |
+| Alperen Bırçak | Forum Web Page Development                                         | [#629](https://github.com/bounswe/bounswe2023group5/issues/629)       |
+| Alperen Bırçak | Forum Post Creation Web Page Creation                             | [#636](https://github.com/bounswe/bounswe2023group5/issues/636)       |
+| Alperen Bırçak | Group Detail Web Page Implementation                              | [#693](https://github.com/bounswe/bounswe2023group5/issues/693)       |
+| Alperen Bırçak | Implementing Filters, Search and Sort of Forum Posts              | [#695](https://github.com/bounswe/bounswe2023group5/issues/695)       |
+| Alperen Bırçak | Implementing Post Reporting Feature                               | [#721](https://github.com/bounswe/bounswe2023group5/issues/721)       |
+| Alperen Bırçak | Forum Post Page Enhancement                                       | [#738](https://github.com/bounswe/bounswe2023group5/issues/738)       |
+| Alperen Bırçak | Integrate Achievement Component to Posts                          | [#776](https://github.com/bounswe/bounswe2023group5/issues/776)       |
+| Alperen Bırçak | Integrate Achievement Component to Profile                        | [#779](https://github.com/bounswe/bounswe2023group5/issues/779)       |
+| Alperen Bırçak | Profile Page Implementation                                       | [#780](https://github.com/bounswe/bounswe2023group5/issues/780)       |
+| Alperen Bırçak | Resolving Pnpm Build Error                                        | [#808](https://github.com/bounswe/bounswe2023group5/issues/808)       |
+| Alperen Bırçak | Writing the testing plan for frontend                             | [#795](https://github.com/bounswe/bounswe2023group5/issues/795)       |
+| Alperen Bırçak | Add Group Image To The Groups                                     | [#949](https://github.com/bounswe/bounswe2023group5/issues/949)       |
+| Alperen Bırçak | Home page implementation                                          | [#955](https://github.com/bounswe/bounswe2023group5/issues/955)       |
+| Alperen Bırçak | Implement character linking functionality for forum posts         | [#957](https://github.com/bounswe/bounswe2023group5/issues/957)       |
+| Alperen Bırçak | Home page recommendation carousels                                | [#1010](https://github.com/bounswe/bounswe2023group5/issues/1010)     |
+| Alperen Bırçak | Make sidebar sticky                                               | [#1047](https://github.com/bounswe/bounswe2023group5/issues/1047)     |
+| Alperen Bırçak | Create and upload the video for frontend                          | [#1130](https://github.com/bounswe/bounswe2023group5/issues/1130)     |
