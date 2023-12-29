@@ -3,72 +3,76 @@
 Name: [Can Uzduran](https://github.com/bounswe/bounswe2023group5/wiki/Can-Uzduran)
 <br>
 Group: 5
+Subgroup: Backend
 
 
 
 ## Responsibilities
 
-Over the course of four weeks, I've participated in various feature and enhancements on back-end side of our project. Besides developing features throughout this milestone progress, I've also implementede some tests for our API. My main responsibilities can be listed as:
+Over the course of time period between milestone 2 and final milestone, I've participated in implementation of various features, enhancements and bugfixes on back-end side of our project. Addition to developing features throughout final milestone progress, I've also implemented lots of detailed unit tests for our API. My main responsibilities can be listed as:
 
-- Taking part of decision processes in front-end and mobile team, such as determining response formats and values of different endpoints.
-- Taking part of decision processes in back-end team, such as implementation of endpoints or different service methods.
-- Attending the lab hours and execute my role's needs if I'm moderator or note take on that corresponding week.
-- Implementing various parts in back-end such as functionality of Review, Vote, Group, Achievements (Meta-achievements), etc..
-- Making code and PR reviews extensively for the back-end team.
+- Implementing various parts in back-end such as functionality of Homepage, Edit/Delete Game, Recommendation of Games, Game Promotion, etc...
+- Making code and PR reviews of the back-end team members.
 - Resolving bugs/fixes I've encountered.
 - Making enhancement based on FE team and Mobile team needs
 - Taking part in documentation of our testing logic as a back-end team
+- Taking part of decision processes in front-end and mobile team, such as determining response formats and values of different endpoints.
+- Taking part of decision processes in back-end team, such as implementation of endpoints or different service methods.
+- Taking part in finalization process of the overall application with my team.
+- Taking part in preparing a user manual for our web application.
+- Attending the lab hours and execute my role's needs if I'm moderator or note take on that corresponding week.
+- Contributed to *Final Report* by preparing an extensive API documentation
 
-Ultimately, I believe that I was an active member and I've contributed equally to the team's efforts, working on various implementation, testing and documentation tasks. 
+To sum up, I believe that I was an active member and I've contributed equally to the team's efforts, working on various implementation, testing and documentation tasks throughout entire semester of this project. 
 
 ## Main Contributions
 <blockquote>
-<details><summary>Week 6</summary>
+<details><summary>Week 10</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Review Implementation - BE | Feature | [#640](https://github.com/bounswe/bounswe2023group5/issues/640)| 3 hours |
-| Documentation of Completed Endpoints | Documentation | [#641](https://github.com/bounswe/bounswe2023group5/issues/641)| 1 hours |
-| Implement Voting Feature for Game Reviews BE | Feature | [#642](https://github.com/bounswe/bounswe2023group5/issues/642)| 4 hours |
-| Writing Validation for Necessary Fields and DTOs | Feature | [#643](https://github.com/bounswe/bounswe2023group5/issues/643)| 3 hours |
+| Implementation of Relevant Homepage Endpoints - BE | Feature | [#960](https://github.com/bounswe/bounswe2023group5/issues/960)| 3 hours |
+| Delete Game Endpoint Implementation - BE | Feature | [#962](https://github.com/bounswe/bounswe2023group5/issues/962)| 1 hours |
+| Edit Game Endpoint Implementation - BE | Feature | [#823](https://github.com/bounswe/bounswe2023group5/issues/823)| 1 hours |
 
 </ul>
 </details>
 
-<details><summary>Week 7</summary>
+<details><summary>Week 11</summary>
 
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Create Group Endpoint Implementation - BE | Feature | [#696](https://github.com/bounswe/bounswe2023group5/issues/696)| 1 hours |
-| Group Model Creation and Necessary Retrieving Endpoints (Filter, Search, Sort, Get Details) | Feature | [#697](https://github.com/bounswe/bounswe2023group5/issues/697)| 4 hours |
-| Edit and Delete Functionalities for Group - BE | Feature | [#714](https://github.com/bounswe/bounswe2023group5/issues/714)| 1 hours |
+| Implementation of Recommendation System for Games | Feature | [#1013](https://github.com/bounswe/bounswe2023group5/issues/1013)| 4 hours |
+
 </ul>
 
 </details>
-<details><summary>Week 8</summary>
+<details><summary>Week 12</summary>
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Implement Necessary Functionalities for Earned Achievements (Meta Achievements) | Feature | [#790](https://github.com/bounswe/bounswe2023group5/issues/790)| 3 hours |
-| Adding "How do we test ?" Section to Lab Report - BE | Documentation | [#812](https://github.com/bounswe/bounswe2023group5/issues/812)| 2 hours |
+| Improvements On Game Recommendations | Enhancement | [#1057](https://github.com/bounswe/bounswe2023group5/issues/1057)| 3 hours |
+| Game Promotion Implementation - BE | Feature | [#1058](https://github.com/bounswe/bounswe2023group5/issues/1058)| 2 hours |
+
 
 </ul>
 </details>
-<details><summary>Week 9 </summary>
+<details><summary>Week 13</summary>
 
 <ul>
 
 | Description | Type of Work | Issue | Time Spent |
 | --- | --- | --- | --- |
-| Writing JUnit Tests for Review Service | Test | [#910](https://github.com/bounswe/bounswe2023group5/issues/910) | 2 hrs |
-| Writing JUnit Tests for Vote Service | Test| [#918](https://github.com/bounswe/bounswe2023group5/issues/918) | 2 hrs |
-| Preparing an API Documentation | Documentation| [#932](https://github.com/bounswe/bounswe2023group5/issues/932) | 3 hrs |
-| Preparing a Report for Review Service Test | Documentation| [#933](https://github.com/bounswe/bounswe2023group5/issues/933) | 2 hrs |
-| Preparing a Report for Vote Service Test | Documentation| [#934](https://github.com/bounswe/bounswe2023group5/issues/934) | 2 hrs |
+| User Manual - Register and Login | Documentation | [#1137](https://github.com/bounswe/bounswe2023group5/issues/1137)| 1 hours |
+| User Manual - Homepage | Documentation | [#1138](https://github.com/bounswe/bounswe2023group5/issues/1138)| 30 mins |
+| User Manual - Recommendations | Documentation | [#1139](https://github.com/bounswe/bounswe2023group5/issues/1139)| 30 mins |
+| User Manual - Promotion | Documentation | [#1140](https://github.com/bounswe/bounswe2023group5/issues/1140)| 1 hours |
+| Final Report - API Documentation | Documentation | [#1141](https://github.com/bounswe/bounswe2023group5/issues/1141)| 2 hours |
+| Final Report - Individual Report | Documentation | [#1142](https://github.com/bounswe/bounswe2023group5/issues/1142)| 1 hours |
 </ul>
 
 </details>
