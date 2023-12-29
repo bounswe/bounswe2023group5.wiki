@@ -60,6 +60,42 @@
 | Can Uzduran| Implementation of Recommendation System for Games |  [#1013](https://github.com/bounswe/bounswe2023group5/issues/1013)|
 | Can Uzduran| Improvements On Game Recommendations |  [#1057](https://github.com/bounswe/bounswe2023group5/issues/1057)| 
 | Can Uzduran| Game Promotion Implementation  | [#1058](https://github.com/bounswe/bounswe2023group5/issues/1058)| 
+|Deniz Ünal| Create a dockerfile for the back-end project and initialize the container | [#417](https://github.com/bounswe/bounswe2023group5/issues/417) | 2 hr |
+|Deniz Ünal| Forgot Password Endpoints  | [#450](https://github.com/bounswe/bounswe2023group5/issues/450) | 
+|Deniz Ünal| Deployment Backend to AWS | [#515](https://github.com/bounswe/bounswe2023group5/issues/515) | 
+|Deniz Ünal| get-game-list endpoint  | [#521](https://github.com/bounswe/bounswe2023group5/issues/521) | 
+|Deniz Ünal| creating game entity  | [#523](https://github.com/bounswe/bounswe2023group5/issues/523) | 
+|Deniz Ünal| Adding image serving functionality to backend  | [#551](https://github.com/bounswe/bounswe2023group5/issues/551) | 
+|Deniz Ünal| Researching the domain specific elements | [#375](https://github.com/bounswe/bounswe2023group5/issues/375) | 
+|Deniz Ünal| Update/Redesign Class Diagrams | [#424](https://github.com/bounswe/bounswe2023group5/issues/424) | 
+|Deniz Ünal| Adding my individual contribitions to the first milestone deliverable - Deniz Ünal  | [#527](https://github.com/bounswe/bounswe2023group5/issues/527) | 
+|Deniz Ünal| reviewing and updating the class diagrams for milestone  | [#521](https://github.com/bounswe/bounswe2023group5/issues/521) | 
+|Deniz Ünal| Updating the RAM - Deniz Ünal| [#613](https://github.com/bounswe/bounswe2023group5/issues/613) | 
+|Deniz Ünal| Updating the readme and wiki home page with the logo and platform name | [#615](https://github.com/bounswe/bounswe2023group5/issues/615) |
+|Deniz Ünal| Implementing create-game endpoint | [#557](https://github.com/bounswe/bounswe2023group5/issues/557) |
+|Deniz Ünal| Forum Post Implementation - Backend | [#628](https://github.com/bounswe/bounswe2023group5/issues/628) |
+|Deniz Ünal| Implementing image uploading functionality |  [#698](https://github.com/bounswe/bounswe2023group5/issues/698) |
+|Deniz Ünal| Creating achievement entity |  [#805](https://github.com/bounswe/bounswe2023group5/issues/805) |
+|Deniz Ünal| Achievement CRUD endpoints and grant-achievement endpoint |  [#806](https://github.com/bounswe/bounswe2023group5/issues/806) |
+|Deniz Ünal| Get-game-achievements endpoint and adding achievements to posts|  [#807](https://github.com/bounswe/bounswe2023group5/issues/807) |
+|Deniz Ünal| Returning join status for groups |  [#827](https://github.com/bounswe/bounswe2023group5/issues/827) |
+|Deniz Ünal| Describe changes made since Milestone 1 for process improvement |  [#784](https://github.com/bounswe/bounswe2023group5/issues/784) |
+|Deniz Ünal| Adding My Individual Contributions to Second Milestone Deliverables  | [#926](https://github.com/bounswe/bounswe2023group5/issues/926) |
+|Deniz Ünal| Preparing the API documentation: endpoint explanations | [#935](https://github.com/bounswe/bounswe2023group5/issues/935) |
+|Deniz Ünal| Preparing a Report for Achievement Service Test |  [#937](https://github.com/bounswe/bounswe2023group5/issues/937) |
+|Deniz Ünal| Preparing a Report for Post Service Test |  [#939](https://github.com/bounswe/bounswe2023group5/issues/939) |
+|Deniz Ünal| Adding character entity and related endpoints |  [#953](https://github.com/bounswe/bounswe2023group5/issues/953) |
+|Deniz Ünal| Adding image functionality to groups |  [#954](https://github.com/bounswe/bounswe2023group5/issues/954) |
+|Deniz Ünal| Implementing the Annotation Service - Backend | [#1015](https://github.com/bounswe/bounswe2023group5/issues/1015) |
+|Deniz Ünal| Improve dockerization process |  [#1042](https://github.com/bounswe/bounswe2023group5/issues/1042) |
+|Deniz Ünal| Adding image annotation backend |  [#1045](https://github.com/bounswe/bounswe2023group5/issues/1045) |
+|Deniz Ünal| Researching annotation web standards |  [#1014](https://github.com/bounswe/bounswe2023group5/issues/1014) |
+|Deniz Ünal| Final Report- Use and Maintenance |  [#1131](https://github.com/bounswe/bounswe2023group5/issues/1131) |
+|Deniz Ünal| Final Report - Docker Building Instructions | [#1132](https://github.com/bounswe/bounswe2023group5/issues/1132) |
+|Deniz Ünal| Final Report - Annotations | [#1133](https://github.com/bounswe/bounswe2023group5/issues/1133) |
+|Deniz Ünal| User Manual - Game |  [#1134](https://github.com/bounswe/bounswe2023group5/issues/1134) |
+|Deniz Ünal| User Manual - Review |  [#1135](https://github.com/bounswe/bounswe2023group5/issues/1135) |
+|Deniz Ünal| Individual Report - Deniz Ünal |  [#1143](https://github.com/bounswe/bounswe2023group5/issues/1143) |
 |Halis Bal| Change Password Endpoints |  [#448](https://github.com/bounswe/bounswe2023group5/issues/448)
 |Halis Bal| Implementing Authorization Middleware for Backend  | [#513](https://github.com/bounswe/bounswe2023group5/issues/513)
 |Halis Bal| Implementing CI/CD for Backend  | [#512](https://github.com/bounswe/bounswe2023group5/issues/512)
@@ -70,13 +106,13 @@
 |Halis Bal| Filling the Lab Report  | [#390](https://github.com/bounswe/bounswe2023group5/issues/390)
 |Halis Bal| Decide on the Technologies That Will Be Used in Back-end Development | [#421](https://github.com/bounswe/bounswe2023group5/issues/421)
 |Halis Bal| Update/Redesign Class Diagrams | [#424](https://github.com/bounswe/bounswe2023group5/issues/424)
-|Halis Bal| Additional Labels That Describes Which Team Works On That Corresponding Issue  | [#429] (https://github.com/bounswe/bounswe2023group5/issues/429)
+|Halis Bal| Additional Labels That Describes Which Team Works On That Corresponding Issue| [#429](https://github.com/bounswe/bounswe2023group5/issues/429)
 |Halis Bal| Discussion about the overall structure of the backend project  | [#422](https://github.com/bounswe/bounswe2023group5/issues/422)
-|Halis Bal| Preparing evaluation of the status of deliverables and its impact on your project plan | Documentation | [#546](https://github.com/bounswe/bounswe2023group5/issues/546)
+|Halis Bal| Preparing evaluation of the status of deliverables and its impact on your project plan  | [#546](https://github.com/bounswe/bounswe2023group5/issues/546)
 |Halis Bal| Updating the RAM  | [#548](https://github.com/bounswe/bounswe2023group5/issues/548)
 |Halis Bal| Adding My Individual Contributions to First Milestone Deliverables  | [#549](https://github.com/bounswe/bounswe2023group5/issues/549)
 |Halis Bal| Forum Comment Implementation - Backend  | [#639](https://github.com/bounswe/bounswe2023group5/issues/639)
-|Halis Bal| Implementing Application to a Private Group Feature - Backend | Feature | [#717](https://github.com/bounswe/bounswe2023group5/issues/717)
+|Halis Bal| Implementing Application to a Private Group Feature - Backend | [#717](https://github.com/bounswe/bounswe2023group5/issues/717)
 |Halis Bal| Profile Page Implementation - Backend  | [#822](https://github.com/bounswe/bounswe2023group5/issues/822)
 |Halis Bal| Writing Junit Tests for Comment Service  | [#914](https://github.com/bounswe/bounswe2023group5/issues/914)
 |Halis Bal| Writing Junit Tests for Profile Service  | [#915](https://github.com/bounswe/bounswe2023group5/issues/915)
