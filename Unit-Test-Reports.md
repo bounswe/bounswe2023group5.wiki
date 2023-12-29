@@ -1,3 +1,9 @@
+<h2>Unit Test Coverage </h2>
+<img width="1235" alt="test-coverage1" src="https://github.com/bounswe/bounswe2023group5/assets/112198215/d923fb3c-4b2f-4abc-a5ee-0d1636e721ae">
+<img width="1153" alt="test-coverage" src="https://github.com/bounswe/bounswe2023group5/assets/112198215/a42b1ce8-e54f-4ac0-8661-d6ca449eca4a">
+
+<h2>Unit Test Reports </h2>
+
 <blockquote>
 <details><summary><h4>Auth Service</h4></summary>
 
