@@ -210,3 +210,121 @@ I've continued participating in all the meetings (except one where I was not ava
 
 </ul>
 </details>
+
+
+<details><summary><h1>Milestone 3</h1></summary>
+<ul>
+
+## Responsibilities
+
+Over the course of four weeks, I had various responsibilities in the project. Those responsibilities were mostly related to back-end of the application, but I also contributed other fields of the project. My responsibilities were:
+
+- Taking part of decision processes in back-end team, such as designing the endpoints.
+- Attending the lab hours.
+- Checking the status of lab reports. (checked if something is missing, will it be deployed on time)
+- Implementing various parts in back-end such as characters and annotations.
+- Added some new features to old endpoints (e.g images to groups)
+- Resolved problems with deployment and CI/CD of the backend (there were problems caused by image size and environment variables).
+- Resolving bugs I encountered.
+- Extensively reviewing and testing pull requests.
+- Improving the dockerization process (eliminated the dependencies and added compose)
+- Heavily contributed to final report.
+
+To sum up, I believe that I was an active member and I have contributed equally to the team's efforts, working on various implementation and documentation tasks. 
+
+
+
+### Main Contributions
+#### Code-related significant issues
+<details><summary>All</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| adding character entity and related endpoints | Feature | [#953](https://github.com/bounswe/bounswe2023group5/issues/953) |
+| adding image functionality to groups | Feature | [#954](https://github.com/bounswe/bounswe2023group5/issues/954) |
+| Implementing the Annotation Service - Backend | Feature | [#1015](https://github.com/bounswe/bounswe2023group5/issues/1015) |
+| improve dockerization process | Enhancement | [#1042](https://github.com/bounswe/bounswe2023group5/issues/1042) |
+| adding image annotation backend | Feature | [#1045](https://github.com/bounswe/bounswe2023group5/issues/1045) |
+
+
+</ul>
+</details>
+
+
+#### Management-related significant issues
+<details><summary>All</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Researching annotation web standards | Research | [#1014](https://github.com/bounswe/bounswe2023group5/issues/1014) |
+| Final Report- Use and Maintenance | Documentation | [#1131](https://github.com/bounswe/bounswe2023group5/issues/1131) |
+| Final Report - Docker Building Instructions | Documentation | [#1132](https://github.com/bounswe/bounswe2023group5/issues/1132) |
+| Final Report - Annotations | Documentation | [#1133](https://github.com/bounswe/bounswe2023group5/issues/1133) |
+| User Manual - Game | Documentation | [#1134](https://github.com/bounswe/bounswe2023group5/issues/1134) |
+| User Manual - Review | Documentation | [#1135](https://github.com/bounswe/bounswe2023group5/issues/1135) |
+| Individual Report - Deniz Ünal | Documentation | [#1143](https://github.com/bounswe/bounswe2023group5/issues/1143) |
+
+
+
+</ul>
+</details>
+
+### Pull Requests
+<details><summary>Opened</summary>
+<ul>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| added images to groups | [#969](https://github.com/bounswe/bounswe2023group5/pull/969)|
+| added character entity and related endpoints | [#973](https://github.com/bounswe/bounswe2023group5/pull/973)|
+| added the remaining functionalities to charactes | [#991](https://github.com/bounswe/bounswe2023group5/pull/991)|
+| initialization of annotation backend | [#1022](https://github.com/bounswe/bounswe2023group5/pull/1022)|
+| improved backend dockerfiles and added compose.yml | [#1071](https://github.com/bounswe/bounswe2023group5/pull/1071)|
+| game service test improvements | [#1082](https://github.com/bounswe/bounswe2023group5/pull/1082)|
+| adding image annotation functionality | [#1083](https://github.com/bounswe/bounswe2023group5/pull/1083)|
+| fixed a bug that prevents creating image annotations | [#1095](https://github.com/bounswe/bounswe2023group5/pull/1095)|
+| annotation update endpoint bug fix | [#1097](https://github.com/bounswe/bounswe2023group5/pull/1097)|
+| configured annotation cors config | [#1107](https://github.com/bounswe/bounswe2023group5/pull/1107)|
+
+</ul>
+</details>
+
+<details><summary>Merged</summary>
+<ul>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Added annotation crud endpoints | [#1025](https://github.com/bounswe/bounswe2023group5/pull/1025) |
+| Game Promotion Implementation | [#1064](https://github.com/bounswe/bounswe2023group5/pull/1064) |
+| Added Plugin to Backend for Auto Generated Test Coverage Report | [#1079](https://github.com/bounswe/bounswe2023group5/pull/1079) |
+| Increasing test coverage of Vote Service Tests | [#1081](https://github.com/bounswe/bounswe2023group5/pull/1081) |
+| Updated pom file to fix deployment error | [#1089](https://github.com/bounswe/bounswe2023group5/pull/1089) |
+| Added Backend Character Unit Tests | [#1093](https://github.com/bounswe/bounswe2023group5/pull/1093) |
+| Fixed the game service test | [#1114](https://github.com/bounswe/bounswe2023group5/pull/1114) |
+
+
+</ul>
+</details>
+<details><summary>Reviewed</summary>
+<ul>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Added annotation crud endpoints | [#1025](https://github.com/bounswe/bounswe2023group5/pull/1025) |
+| Game Promotion Implementation | [#1064](https://github.com/bounswe/bounswe2023group5/pull/1064) |
+| Added Plugin to Backend for Auto Generated Test Coverage Report | [#1079](https://github.com/bounswe/bounswe2023group5/pull/1079) |
+| Increasing test coverage of Vote Service Tests | [#1081](https://github.com/bounswe/bounswe2023group5/pull/1081) |
+| Updated pom file to fix deployment error | [#1089](https://github.com/bounswe/bounswe2023group5/pull/1089) |
+| Added Backend Character Unit Tests | [#1093](https://github.com/bounswe/bounswe2023group5/pull/1093) |
+| Fixed the game service test | [#1114](https://github.com/bounswe/bounswe2023group5/pull/1114) |
+
+</ul>
+</details>
+
+### Additional Information
+I've continued participating in all the meetings, and regularly communicated with mobile and frontend groups to make sure all groups are on the same page.
+
+</ul>
+</details>
