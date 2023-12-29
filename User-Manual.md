@@ -29,15 +29,6 @@
 
 </details>
 
-<!---
-### Forgot Password
-* If user forgets his password he may click to "Forgot Password" hyperlink (located under login form) that will redirect user to forgot password page.
-
-<p align="center">
-  <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/8ca41048-8d3a-43ed-b007-aab321123510" width="800"/>
-</p>
--->
-
 <details>
   <summary id = "homepage">Homepage</summary>
   
@@ -54,3 +45,19 @@
     </p>
 
 </details>
+
+<details>
+  <summary id = "recommendation">Recommendation</summary>
+  
+  - After logging in user will be redirected to homepage where he/she can see the recommended games and recommended groups presented to him/her on top of the homepage posts. 
+  - Recommended games that are presented to signed in user are consist of personalized selections based on the games that user follows. Same logic also applies to recommended groups where recommended groups are selected from the games that user follows and groups user is a member of.
+  - Guest users will be greeted with most popular games and groups overall
+
+    <p align="center">
+        <img src="https://github.com/bounswe/bounswe2023group5/assets/99494301/f3774ec4-6ea1-4cf3-98a3-68b0269c7fc0" width="800"/>
+    </p>
+
+
+
+</details>
+
