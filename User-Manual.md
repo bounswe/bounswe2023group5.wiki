@@ -107,7 +107,7 @@
 </details>
 
 <details>
-  <summary id = "promotion">Game</summary>
+  <summary id = "game">Game</summary>
 
 1. Game Creation
 
@@ -215,3 +215,16 @@
     <p align="center">
         <img src="https://github.com/bounswe/bounswe2023group5/assets/112198215/74dd7459-975d-428e-a389-9a5da8b6061a" width="800"/>
     </p>
+
+
+</details>
+
+<details>
+  <summary id = "review">Review</summary>
+
+- In order to create reviews, a user should log in first. Then the user should go to the game information page (see the games section). Then user should select the reviews section. There the other reviews can also be seen. In order to create a new review, the user should write his/her opinions in the left-upper most text box and should select a star (0.5 to 5) and lastly, user should finalize the process by clicking on the tick button.
+
+![Screenshot_20231229_143026](https://github.com/bounswe/bounswe2023group5/assets/100769724/2cd7e44d-1bdb-40ce-a33a-6d324a41e77e)
+  
+
+</details>
