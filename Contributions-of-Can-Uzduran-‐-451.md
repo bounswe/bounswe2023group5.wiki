@@ -85,17 +85,54 @@ To sum up, I believe that I was an active member and I've contributed equally to
 ## Significant Work
 ### Code Related
 I have various code related contributions to the project but I believe that following four work is the most significant code related issues:
-- Implementing Group Feature and Relevant Endpoints
-- Implementing Review Feature and Relevant Endpoints
-- Implementing Voting Feature and Relevant Endpoints
-- Participated in Implementation of Profile and Achievement Features and Relevant Endpoints
+- Implementing Homepage Functionality and Relevant Endpoints
+- Implementing Game Recommendation Feature and Relevant Endpoints
+- Implementing Game Promotion Feature and Relevant Endpoints
+- Participated in Implementation of Group Recommendation Feature and Relevant Endpoints
+- Enhancing the already implemented JUnit tests
+
+<details><summary>Code Related Issues</summary>
+
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Implementation of Relevant Homepage Endpoints - BE | Feature | [#960](https://github.com/bounswe/bounswe2023group5/issues/960)|
+| Delete Game Endpoint Implementation - BE | Feature | [#962](https://github.com/bounswe/bounswe2023group5/issues/962)|
+| Edit Game Endpoint Implementation - BE | Feature | [#823](https://github.com/bounswe/bounswe2023group5/issues/823)|
+| Implementation of Recommendation System for Games | Feature | [#1013](https://github.com/bounswe/bounswe2023group5/issues/1013)|
+| Improvements On Game Recommendations | Enhancement | [#1057](https://github.com/bounswe/bounswe2023group5/issues/1057)|
+| Game Promotion Implementation - BE | Feature | [#1058](https://github.com/bounswe/bounswe2023group5/issues/1058)|
+
+</ul>
+
+</details>
 
 
 ### Management Related
 
 I have various management related contributions to the project but I believe that following two works are the most significant management related issues:
-- Developing a Roadmap for Back-end Related Features
+- Developing a general logic for back-end related features such as recommendation system and personalized homepage posts
 - Documenting and Explaining Our Testing and Development Processes as BE Team
+- Contributed in Final Milestone Report by adding API documentation of the application and participated in preparation of user manual
+
+<details><summary>Management Related Issues</summary>
+
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| User Manual - Register and Login | Documentation | [#1137](https://github.com/bounswe/bounswe2023group5/issues/1137)|
+| User Manual - Homepage | Documentation | [#1138](https://github.com/bounswe/bounswe2023group5/issues/1138)|
+| User Manual - Recommendations | Documentation | [#1139](https://github.com/bounswe/bounswe2023group5/issues/1139)|
+| User Manual - Promotion | Documentation | [#1140](https://github.com/bounswe/bounswe2023group5/issues/1140)|
+| Final Report - API Documentation | Documentation | [#1141](https://github.com/bounswe/bounswe2023group5/issues/1141)|
+| Final Report - Individual Report | Documentation | [#1142](https://github.com/bounswe/bounswe2023group5/issues/1142)|
+
+</ul>
+
+</details>
+
 
 ## Pull Requests
 
@@ -103,35 +140,20 @@ I have various management related contributions to the project but I believe tha
 
 | Title | PR | Conflict |
 | --- | --- | --- |
-| Backend/validation implementation | [#653](https://github.com/bounswe/bounswe2023group5/pull/653) | |
-| tags are kept as ids instead - fix | [#654](https://github.com/bounswe/bounswe2023group5/pull/654) | |
-| implemented game review functionality | [#655](https://github.com/bounswe/bounswe2023group5/pull/655) | |
-| Voting Implementation - BE | [#656](https://github.com/bounswe/bounswe2023group5/pull/656) | |
-| objects as query param fix | [#661](https://github.com/bounswe/bounswe2023group5/pull/661) | |
-| Get reviews return username | [#665](https://github.com/bounswe/bounswe2023group5/pull/665) | |
-| createdAt field is added to response dto of reviews | [#667](https://github.com/bounswe/bounswe2023group5/pull/667) | |
-| review char limit fix | [#725](https://github.com/bounswe/bounswe2023group5/pull/725) | |
-| Review improvements fixes | [#730](https://github.com/bounswe/bounswe2023group5/pull/730) | |
-| Get game improvements and additions | [#732](https://github.com/bounswe/bounswe2023group5/pull/732) | |
-| same tag was being added to game - fixed | [#734](https://github.com/bounswe/bounswe2023group5/pull/734) | |
-| group implementation (get-all, get, create) | [#740](https://github.com/bounswe/bounswe2023group5/pull/740) | |
-| bugfix on tag type validator  | [#741](https://github.com/bounswe/bounswe2023group5/pull/741) | |
-| Tag operations implementation (game and group) | [#746](https://github.com/bounswe/bounswe2023group5/pull/746) | |
-| Delete group implementation | [#753](https://github.com/bounswe/bounswe2023group5/pull/753) | |
-| Edit group functionality is added | [#755](https://github.com/bounswe/bounswe2023group5/pull/755) | |
-| tag is populated in the response dtos | [#762](https://github.com/bounswe/bounswe2023group5/pull/762) | |
-| Id and createdAt fields are added to response dto of getGroup | [#768](https://github.com/bounswe/bounswe2023group5/pull/768) | |
-| Image controller swagger fix | [#772](https://github.com/bounswe/bounswe2023group5/pull/772) | |
-| Group tag population fix | [#829](https://github.com/bounswe/bounswe2023group5/pull/829) | |
-| Meta Achievements Implementation  | [#833](https://github.com/bounswe/bounswe2023group5/pull/833) | |
-| Auth service test fix (profile repository is mocked) | [#835](https://github.com/bounswe/bounswe2023group5/pull/835) | |
-| Get group and tag fixes | [#848](https://github.com/bounswe/bounswe2023group5/pull/848) | |
-| Changed return type of group detail | [#853](https://github.com/bounswe/bounswe2023group5/pull/853) | |
-| Is deleted criteria is added twice, hence fixed | [#860](https://github.com/bounswe/bounswe2023group5/pull/860) | |
-| arrays as query parameter fix (axios) | [#877](https://github.com/bounswe/bounswe2023group5/pull/877) | |
-| Delete achievement fix | [#895](https://github.com/bounswe/bounswe2023group5/pull/895) | |
-| JUnit tests for review service is implemented | [#911](https://github.com/bounswe/bounswe2023group5/pull/911) | |
-| JUnit tests for vote service are implemented | [#920](https://github.com/bounswe/bounswe2023group5/pull/920) | |
+| Update game functionality is implemented | [#967](https://github.com/bounswe/bounswe2023group5/pull/967) | |
+| Delete game functionality is implemented | [#968](https://github.com/bounswe/bounswe2023group5/pull/968) | |
+| Necessary functionalities are implemented for homepage | [#970](https://github.com/bounswe/bounswe2023group5/pull/970) | |
+| Homepage improvements | [#978](https://github.com/bounswe/bounswe2023group5/pull/978) | |
+| Homepage returned posts improvements and fixes | [#1018](https://github.com/bounswe/bounswe2023group5/pull/1018) | |
+| Recommendation - Games | [#1019](https://github.com/bounswe/bounswe2023group5/pull/1019) | |
+| Improvements on game recommendation system | [#1060](https://github.com/bounswe/bounswe2023group5/pull/1060) | |
+| Game Promotion Implementation | [#1064](https://github.com/bounswe/bounswe2023group5/pull/1064) | |
+| Homepage posts additions | [#1074](https://github.com/bounswe/bounswe2023group5/pull/1074) | |
+| Increasing test coverage of Vote Service Tests | [#1081](https://github.com/bounswe/bounswe2023group5/pull/1081) | |
+| Enhancing the post service unit test | [#1084](https://github.com/bounswe/bounswe2023group5/pull/1084) | |
+| Followed games are not being recommended to users | [#1091](https://github.com/bounswe/bounswe2023group5/pull/1091) | |
+| Improvements on game recommendation system | [#1112](https://github.com/bounswe/bounswe2023group5/pull/1112) | |
+| Fixed the game service test | [#1114](https://github.com/bounswe/bounswe2023group5/pull/1114) | |
 
 </details>
 
@@ -139,23 +161,14 @@ I have various management related contributions to the project but I believe tha
 
 | Title | PR | Conflict |
 | --- | --- | --- |
-| added only admin or reviewer can update or delete reviews | [#664](https://github.com/bounswe/bounswe2023group5/pull/664) ||
-| removed AdminRequired in delete review | [#669](https://github.com/bounswe/bounswe2023group5/pull/669) ||
-| get-post-list now returns user object rather than just id | [#672](https://github.com/bounswe/bounswe2023group5/pull/672) ||
-| get-post-list and get-post-detail improvements | [#729](https://github.com/bounswe/bounswe2023group5/pull/729) ||
-| added group moderation(ban user, remove moderator, add moderator) | [#750](https://github.com/bounswe/bounswe2023group5/pull/750) ||
-| populated tags in get-post-detail and get-post-list endpoints | [#752](https://github.com/bounswe/bounswe2023group5/pull/752) ||
-| Add Game Icon Field to Create Game Page | [#771](https://github.com/bounswe/bounswe2023group5/pull/771) ||
-| implemented apply to a private group feature  | [#874](https://github.com/bounswe/bounswe2023group5/pull/874) ||
-| modified tests according to password hashing | [#659](https://github.com/bounswe/bounswe2023group5/pull/659) ||
-| Backend admin role | [#660](https://github.com/bounswe/bounswe2023group5/pull/660) ||
-| Backend/achievement model | [#826](https://github.com/bounswe/bounswe2023group5/pull/826) ||
-| added last activities(review, post, comment,vote) | [#841](https://github.com/bounswe/bounswe2023group5/pull/841) ||
-| grant-achievement now adds achievement to profile instead of user  | [#846](https://github.com/bounswe/bounswe2023group5/pull/846) ||
-| Backend/profile | [#854](https://github.com/bounswe/bounswe2023group5/pull/854) ||
-| implemented junit tests for comment service | [#917](https://github.com/bounswe/bounswe2023group5/pull/917) ||
-| added group service unit tests | [#921](https://github.com/bounswe/bounswe2023group5/pull/921) ||
-| Backend/junit achievement post | [#929](https://github.com/bounswe/bounswe2023group5/pull/929) ||
+| added group recommendations | [#1021](https://github.com/bounswe/bounswe2023group5/pull/1021) ||
+| Backend/group recommendations improvement | [#1076](https://github.com/bounswe/bounswe2023group5/pull/1076) ||
+| added posts of promoted games in homepage | [#1080](https://github.com/bounswe/bounswe2023group5/pull/1080) ||
+| game service test improvements | [#1082](https://github.com/bounswe/bounswe2023group5/pull/1082) ||
+| improved group tests | [#1085](https://github.com/bounswe/bounswe2023group5/pull/1085) ||
+| group recommendations size is max 10 | [#1090](https://github.com/bounswe/bounswe2023group5/pull/1090) ||
+| post comment list fix | [#1116](https://github.com/bounswe/bounswe2023group5/pull/1116) ||
+
 
 </details>
 
@@ -164,25 +177,16 @@ I have various management related contributions to the project but I believe tha
 
 | Title | PR | Conflict |
 | --- | --- | --- |
-| added only admin or reviewer can update or delete reviews | [#664](https://github.com/bounswe/bounswe2023group5/pull/664) ||
-| removed AdminRequired in delete review | [#669](https://github.com/bounswe/bounswe2023group5/pull/669) ||
-| get-post-list now returns user object rather than just id | [#672](https://github.com/bounswe/bounswe2023group5/pull/672) ||
-| get-post-list and get-post-detail improvements | [#729](https://github.com/bounswe/bounswe2023group5/pull/729) ||
-| added group moderation(ban user, remove moderator, add moderator) | [#750](https://github.com/bounswe/bounswe2023group5/pull/750) ||
-| populated tags in get-post-detail and get-post-list endpoints | [#752](https://github.com/bounswe/bounswe2023group5/pull/752) ||
-| Add Game Icon Field to Create Game Page | [#771](https://github.com/bounswe/bounswe2023group5/pull/771) ||
-| implemented apply to a private group feature  | [#874](https://github.com/bounswe/bounswe2023group5/pull/874) ||
-| modified tests according to password hashing | [#659](https://github.com/bounswe/bounswe2023group5/pull/659) ||
-| Backend admin role | [#660](https://github.com/bounswe/bounswe2023group5/pull/660) ||
-| Backend/achievement model | [#826](https://github.com/bounswe/bounswe2023group5/pull/826) ||
-| added last activities(review, post, comment,vote) | [#841](https://github.com/bounswe/bounswe2023group5/pull/841) ||
-| grant-achievement now adds achievement to profile instead of user  | [#846](https://github.com/bounswe/bounswe2023group5/pull/846) ||
-| Backend/profile | [#854](https://github.com/bounswe/bounswe2023group5/pull/854) ||
-| implemented junit tests for comment service | [#917](https://github.com/bounswe/bounswe2023group5/pull/917) ||
-| added group service unit tests | [#921](https://github.com/bounswe/bounswe2023group5/pull/921) ||
-| Backend/junit achievement post | [#929](https://github.com/bounswe/bounswe2023group5/pull/929) ||
+| added group recommendations | [#1021](https://github.com/bounswe/bounswe2023group5/pull/1021) ||
+| Backend/group recommendations improvement | [#1076](https://github.com/bounswe/bounswe2023group5/pull/1076) ||
+| added posts of promoted games in homepage | [#1080](https://github.com/bounswe/bounswe2023group5/pull/1080) ||
+| game service test improvements | [#1082](https://github.com/bounswe/bounswe2023group5/pull/1082) ||
+| improved group tests | [#1085](https://github.com/bounswe/bounswe2023group5/pull/1085) ||
+| group recommendations size is max 10 | [#1090](https://github.com/bounswe/bounswe2023group5/pull/1090) ||
+| post comment list fix | [#1116](https://github.com/bounswe/bounswe2023group5/pull/1116) ||
+
 
 </details>
 
 ## Additional Information:
-I regularly attended the classes, labs, team meetings and back-end team meetings. I've also planned external meetings with front-end team members in order to avoid ambiguity among different tasks and discussed about requests and responses in general. I tried to contribute as equal as my team members and I took various tasks to achieve my best. I've also spent non-negligible effort on testing and documentation of my work.
+Throughout the entire semester I've participated in lab sessions and team meetings regularly. I tried to contribute as equal as my team members and I took various tasks to achieve my best. I've also spent non-negligible effort on testing and documentation of my work and our application overall (UI tests and API documentation).
