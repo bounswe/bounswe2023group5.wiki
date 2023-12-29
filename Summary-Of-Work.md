@@ -234,8 +234,6 @@
 | Ali Başaran  | Integrate Achievement Component to Games Page        | [#893](https://github.com/bounswe/bounswe2023group5/issues/893) |
 | Ali Başaran  | List and Status of Deliverables                      | [#785](https://github.com/bounswe/bounswe2023group5/issues/785) |
 | Ali Başaran  | Adding My Individual Contributions to First Milestone Deliverables | [#918](https://github.com/bounswe/bounswe2023group5/issues/918) |
-| Member         | Explanation of Work                                           | Related Issues                                          |
-|----------------|---------------------------------------------------------------|---------------------------------------------------------|
 | Çisel Zümbül   | Reviewing repository and remember what was done in CmpE 352   | [#388](https://github.com/bounswe/bounswe2023group5/issues/388) |
 | Çisel Zümbül   | Reevaluating platform requirements with emphasis on domain specific features | [Meeting Notes](https://github.com/bounswe/bounswe2023group5iki/Meeting-%231-Notes-08.10.2023) |
 | Çisel Zümbül   | Deciding the members on sub-groups of frontend, backend, and mobile | [#372](https://github.com/bounswe/bounswe2023group5/issues/372) |
@@ -277,5 +275,48 @@
 | Çisel Zümbül   | Home Page Visual Improvements                                  | [#1007](https://github.com/bounswe/bounswe2023group5/issues/1007) |
 | Çisel Zümbül   | Link New Notification Types To The Related Pages               | [#1050](https://github.com/bounswe/bounswe2023group5/issues/1050) |
 | Çisel Zümbül   | Prepare the scenarios for the final presentation               | [#1051](https://github.com/bounswe/bounswe2023group5/issues/1051) |
+| Arda Kabadayı  | Researching Resources and Tools for Frontend                      | [#403](https://github.com/bounswe/bounswe2023group5/issues/403) |
+| Arda Kabadayı  | Creating a Basis for the Frontend Project                         | [#418](https://github.com/bounswe/bounswe2023group5/issues/418) |
+| Arda Kabadayı  | Deciding on Technologies for Frontend                             | [#419](https://github.com/bounswe/bounswe2023group5/issues/419) |
+| Arda Kabadayı  | Creating Dockerfile for Frontend                                  | [#423](https://github.com/bounswe/bounswe2023group5/issues/423) |
+| Arda Kabadayı  | Deciding on Component Library for Frontend                        | [#425](https://github.com/bounswe/bounswe2023group5/issues/425) |
+| Arda Kabadayı  | Deciding on Color Palette for Frontend                            | [#468](https://github.com/bounswe/bounswe2023group5/issues/468) |
+| Arda Kabadayı  | Implementing Login Web Page                                       | [#461](https://github.com/bounswe/bounswe2023group5/issues/461) |
+| Arda Kabadayı  | Implementing Register Web Page                                    | [#464](https://github.com/bounswe/bounswe2023group5/issues/464) |
+| Arda Kabadayı  | Reviewing Games Page Mockups                                      | [#460](https://github.com/bounswe/bounswe2023group5/issues/460) |
+| Arda Kabadayı  | Implementing Games Page                                           | [#493](https://github.com/bounswe/bounswe2023group5/issues/493) |
+| Arda Kabadayı  | Adding Filter Functionality to Get Games Endpoint                 | [#524](https://github.com/bounswe/bounswe2023group5/issues/524) |
+| Arda Kabadayı  | Finding React Spinner Library                                     | [#554](https://github.com/bounswe/bounswe2023group5/issues/554) |
+| Arda Kabadayı  | Reviewing the Existing Repository                                 | [#376](https://github.com/bounswe/bounswe2023group5/issues/376) |
+| Arda Kabadayı  | Meeting on Redesigning of the Requirements                        | [#377](https://github.com/bounswe/bounswe2023group5/issues/377) |
+| Arda Kabadayı  | Filling the First Lab Report                                      | [#394](https://github.com/bounswe/bounswe2023group5/issues/394) |
+| Arda Kabadayı  | Updating and Redesign Requirement                                 | [#428](https://github.com/bounswe/bounswe2023group5/issues/428) |
+| Arda Kabadayı  | Adding My Individual Contributions to First Milestone Deliverables| [#525](https://github.com/bounswe/bounswe2023group5/issues/525) |
+| Arda Kabadayı  | Updating the RAM                                                  | [#526](https://github.com/bounswe/bounswe2023group5/issues/526) |
+| Arda Kabadayı  | Preparing a Summary of the Project Status                         | [#542](https://github.com/bounswe/bounswe2023group5/issues/542) |
+| Arda Kabadayı  | Creating Admin Control Panel Page                                 | [#435](https://github.com/bounswe/bounswe2023group5/issues/435) |
+| Arda Kabadayı  | Admin Frontend Additions for Necessary Pages                      | [#623](https://github.com/bounswe/bounswe2023group5/issues/623) |
+| Arda Kabadayı  | Implementing Forum Moderation Frontend Additions                  | [#634](https://github.com/bounswe/bounswe2023group5/issues/634) |
+| Arda Kabadayı  | Implementing Group Moderation Frontend Additions                  | [#683](https://github.com/bounswe/bounswe2023group5/issues/683) |
+| Arda Kabadayı  | Researching Annotations For Frontend                              | [#684](https://github.com/bounswe/bounswe2023group5/issues/684) |
+| Arda Kabadayı  | Adding New Functionalities to Admin Page                          | [#686](https://github.com/bounswe/bounswe2023group5/issues/686) |
+| Arda Kabadayı  | Adding User Agreement Checkbox to Register                        | [#689](https://github.com/bounswe/bounswe2023group5/issues/689) |
+| Arda Kabadayı  | Adding Game Image Upload Functionality to Game Create Web Page    | [#694](https://github.com/bounswe/bounswe2023group5/issues/694) |
+| Arda Kabadayı  | Adding Last Activities to Profile Page - FE                       | [#781](https://github.com/bounswe/bounswe2023group5/issues/781) |
+| Arda Kabadayı  | Describe changes made since Milestone 1 for process improvement   | [#784](https://github.com/bounswe/bounswe2023group5/issues/784) |
+| Arda Kabadayı  | Beautify Admin Main Page Styles - FE                              | [#787](https://github.com/bounswe/bounswe2023group5/issues/787) |
+| Arda Kabadayı  | Replace Alert with Toast For All Requests Success or Error case - FE | [#794](https://github.com/bounswe/bounswe2023group5/issues/794) |
+| Arda Kabadayı  | Create Achievement Page - FE                                      | [#821](https://github.com/bounswe/bounswe2023group5/issues/821) |
+| Arda Kabadayı  | Delete Achievement Page - FE                                      | [#852](https://github.com/bounswe/bounswe2023group5/issues/852) |
+| Arda Kabadayı  | Implement Character Addition Functionality for Admins             | [#958](https://github.com/bounswe/bounswe2023group5/issues/958) |
+| Arda Kabadayı  | Frontend Game Update Functionality                                | [#961](https://github.com/bounswe/bounswe2023group5/issues/961) |
+| Arda Kabadayı  | Frontend Game Delete Functionality                                | [#961](https://github.com/bounswe/bounswe2023group5/issues/961) |
+| Arda Kabadayı  | Put Character to Game                                             | [#959](https://github.com/bounswe/bounswe2023group5/issues/959) |
+| Arda Kabadayı  | Frontend Refactor Auth                                             | [#1012](https://github.com/bounswe/bounswe2023group5/issues/1012) |
+| Arda Kabadayı  | Frontend Text Annotations Functionality                           | [#1011](https://github.com/bounswe/bounswe2023group5/issues/1011) |
+| Arda Kabadayı  | Frontend Replace Messages                                          | [#1054](https://github.com/bounswe/bounswe2023group5/issues/1054) |
+| Arda Kabadayı  | Frontend Add System Requirement Field To Create/Update Game       | [#1055](https://github.com/bounswe/bounswe2023group5/issues/1055) |
+| Arda Kabadayı  | Frontend Text Annotation Refactor                                 | [#1065](https://github.com/bounswe/bounswe2023group5/issues/1065) |
+| Arda Kabadayı  | Frontend Image annotation Implementation                          | [#1056](https://github.com/bounswe/bounswe2023group5/issues/1056) |
 
 
