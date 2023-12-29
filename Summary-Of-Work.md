@@ -121,6 +121,18 @@
 |Halis Bal| Preparing a Report for Comment Service Test | [#941](https://github.com/bounswe/bounswe2023group5/issues/941)
 |Halis Bal| Preparing a Report for Profile Service Test | [#940](https://github.com/bounswe/bounswe2023group5/issues/940)
 |Halis Bal| Adding My Individual Contributions to Second Milestone Deliverables  | [#923](https://github.com/bounswe/bounswe2023group5/issues/923)
+|Halis Bal| Implementing Additional Notification Creation Logic | [#951](https://github.com/bounswe/bounswe2023group5/issues/951)
+|Halis Bal| Researching annotation web standards | [#1014](https://github.com/bounswe/bounswe2023group5/issues/1014)
+|Halis Bal| Implementing the Annotation Service - Backend | [#1015](https://github.com/bounswe/bounswe2023group5/issues/1015)
+|Halis Bal| Deploying the Annotation Service - Backend | [#1016](https://github.com/bounswe/bounswe2023group5/issues/1016)
+|Halis Bal| Implementing Additional Notification Cases Related to Groups | [#1036](https://github.com/bounswe/bounswe2023group5/issues/1036)
+|Halis Bal| Writing Unit Tests for Character Service | [#1037](https://github.com/bounswe/bounswe2023group5/issues/1037)
+|Halis Bal| Writing Unit Tests for Notification Service | [#1038](https://github.com/bounswe/bounswe2023group5/issues/1038)
+|Halis Bal| Generating and Analyzing the Coverage Report for Tests on Backend | [#1039](https://github.com/bounswe/bounswe2023group5/issues/1039)
+|Halis Bal| User Manual - Admin Functionality | [#1154](https://github.com/bounswe/bounswe2023group5/issues/1154) |
+|Halis Bal| System Manual - Backend | [#1159](https://github.com/bounswe/bounswe2023group5/issues/1159) |
+|Halis Bal| Final Report - Database Dump | [#1162](https://github.com/bounswe/bounswe2023group5/issues/1162) |
+|Halis Bal| Individual Report - Halis Bal | [#1158](https://github.com/bounswe/bounswe2023group5/issues/1158) |
 | Ege | Reviewing Repository | [#379](https://github.com/bounswe/bounswe2023group5/issues/379) |
 | Ege | Researching Sources and Tools for Mobile Development | [#395](https://github.com/bounswe/bounswe2023group5/issues/395) |
 | Ege | Deciding the Mobile Technologies to Use and Setting Them Up | [#411](https://github.com/bounswe/bounswe2023group5/issues/411) |
