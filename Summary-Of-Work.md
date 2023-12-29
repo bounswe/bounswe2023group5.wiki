@@ -32,6 +32,34 @@
 | Bilal | Adding Filtering Functionality for Games Page | [#995](https://github.com/bounswe/bounswe2023group5/issues/995) |
 | Bilal | Adding Image Uploading Functionality for Mobile | [#1001](https://github.com/bounswe/bounswe2023group5/issues/1001) | 
 | Bilal | Adding Recommendation Functionality for Mobile | [#1046](https://github.com/bounswe/bounswe2023group5/issues/1046) |
+| Can Uzduran | Deciding on Meeting Time and Details with the Stakeholder |  [#368](https://github.com/bounswe/bounswe2023group5/issues/368) |
+| Can Uzduran| Reviewing the Existing Repository |  [#369](https://github.com/bounswe/bounswe2023group5/issues/369) |
+| Can Uzduran| Meeting on Redesigning of the Requirements |  [#371](https://github.com/bounswe/bounswe2023group5/issues/371) |
+| Can Uzduran| Research Resources and Tools for Backend | [#383](https://github.com/bounswe/bounswe2023group5/issues/383) |
+| Can Uzduran| Filling the First Lab Report |  [#400](https://github.com/bounswe/bounswe2023group5/issues/400) |
+| Can Uzduran| Decide on Technologies for Backend |  [#421](https://github.com/bounswe/bounswe2023group5/issues/421) |
+| Can Uzduran| Updating/Redesigning Class Diagrams |  [#424](https://github.com/bounswe/bounswe2023group5/issues/424) |
+| Can Uzduran| Adding My Individual Contributions to First Milestone Deliverables | [#537](https://github.com/bounswe/bounswe2023group5/issues/537) |
+| Can Uzduran| Review Implementation - BE |  [#640](https://github.com/bounswe/bounswe2023group5/issues/640)| 
+| Can Uzduran| Documentation of Completed Endpoints  | [#641](https://github.com/bounswe/bounswe2023group5/issues/641)| 
+| Can Uzduran| Implement Voting Feature for Game Reviews BE  | [#642](https://github.com/bounswe/bounswe2023group5/issues/642)| 
+| Can Uzduran| Writing Validation for Necessary Fields and DTOs | [#643](https://github.com/bounswe/bounswe2023group5/issues/643)|
+| Can Uzduran| Create Group Endpoint Implementation - BE  | [#696](https://github.com/bounswe/bounswe2023group5/issues/696)| 
+| Can Uzduran| Group Model Creation and Necessary Retrieving Endpoints (Filter, Search, Sort, Get Details)  | [#697](https://github.com/bounswe/bounswe2023group5/issues/697)|
+| Can Uzduran| Edit and Delete Functionalities for Group - BE |  [#714](https://github.com/bounswe/bounswe2023group5/issues/714)| 
+| Can Uzduran| Implement Necessary Functionalities for Earned Achievements (Meta Achievements) |  [#790](https://github.com/bounswe/bounswe2023group5/issues/790)| 
+| Can Uzduran| Adding "How do we test ?" Section to Lab Report - BE |  [#812](https://github.com/bounswe/bounswe2023group5/issues/812)| 
+| Can Uzduran| Writing JUnit Tests for Review Service |  [#910](https://github.com/bounswe/bounswe2023group5/issues/910) | 
+| Can Uzduran| Writing JUnit Tests for Vote Service |  [#918](https://github.com/bounswe/bounswe2023group5/issues/918) | 
+| Can Uzduran| Preparing an API Documentation |  [#932](https://github.com/bounswe/bounswe2023group5/issues/932) | 
+| Can Uzduran| Preparing a Report for Review Service Test | [#933](https://github.com/bounswe/bounswe2023group5/issues/933) |
+| Can Uzduran| Preparing a Report for Vote Service Test | [#934](https://github.com/bounswe/bounswe2023group5/issues/934) | 
+| Can Uzduran| Implementation of Relevant Homepage Endpoints - BE | [#960](https://github.com/bounswe/bounswe2023group5/issues/960)| 
+| Can Uzduran| Delete Game Endpoint Implementation - BE |  [#962](https://github.com/bounswe/bounswe2023group5/issues/962)| 
+| Can Uzduran| Edit Game Endpoint Implementation - BE |  [#823](https://github.com/bounswe/bounswe2023group5/issues/823)| 
+| Can Uzduran| Implementation of Recommendation System for Games |  [#1013](https://github.com/bounswe/bounswe2023group5/issues/1013)|
+| Can Uzduran| Improvements On Game Recommendations |  [#1057](https://github.com/bounswe/bounswe2023group5/issues/1057)| 
+| Can Uzduran| Game Promotion Implementation  | [#1058](https://github.com/bounswe/bounswe2023group5/issues/1058)| 
 | Ege | Reviewing Repository | [#379](https://github.com/bounswe/bounswe2023group5/issues/379) |
 | Ege | Researching Sources and Tools for Mobile Development | [#395](https://github.com/bounswe/bounswe2023group5/issues/395) |
 | Ege | Deciding the Mobile Technologies to Use and Setting Them Up | [#411](https://github.com/bounswe/bounswe2023group5/issues/411) |
@@ -89,11 +117,13 @@
 | Zeynep Baydemir | Researching Tools for Backend |[#383](https://github.com/bounswe/bounswe2023group5/issues/383)  | 
 | Zeynep Baydemir | Reviewing Repository | [#378](https://github.com/bounswe/bounswe2023group5/issues/378)  | 
 | Zeynep Baydemir | Updating Class Diagrams |  [#424](https://github.com/bounswe/bounswe2023group5/issues/424) | 
-| Zeynep Baydemir | Updating Sequence Diagrams |  [#607](https://github.com/bounswe/bounswe2023group5/issues/607) |
+| Zeynep Baydemir| Adding My Individual Contributions to First Milestone Deliverables | [#530](https://github.com/bounswe/bounswe2023group5/issues/530)|
 | Zeynep Baydemir | Updating RAM | [#534](https://github.com/bounswe/bounswe2023group5/issues/534) |
 | Zeynep Baydemir | Login Implementation  | [#447](https://github.com/bounswe/bounswe2023group5/issues/447) | 
 | Zeynep Baydemir| Me Endpoint Implementation |  [#508](https://github.com/bounswe/bounswe2023group5/issues/508) |
 | Zeynep Baydemir| Game Detail Implementation | [#528](https://github.com/bounswe/bounswe2023group5/issues/528) | 
+| Zeynep Baydemir| Adding My Individual Contributions to Second Milestone Deliverables | [#928](https://github.com/bounswe/bounswe2023group5/issues/928)|
+| Zeynep Baydemir| Updating Sequence Diagrams |  [#607](https://github.com/bounswe/bounswe2023group5/issues/607) |
 | Zeynep Baydemir| Admin Role Implementation-BE |  [#631](https://github.com/bounswe/bounswe2023group5/issues/631)  | 
 | Zeynep Baydemir| Forum Moderation Implementation |  [#635](https://github.com/bounswe/bounswe2023group5/issues/635)  | 
 | Zeynep Baydemir| Password Hashing |  [#638](https://github.com/bounswe/bounswe2023group5/issues/638)  | 
@@ -102,6 +132,14 @@
 | Zeynep Baydemir| Join-Leave Group Implementation |[#704](https://github.com/bounswe/bounswe2023group5/issues/704)  | 
 | Zeynep Baydemir| Unban User Implementation | [#803](https://github.com/bounswe/bounswe2023group5/issues/803)  | 
 | Zeynep Baydemir| Last Activities Implementation |  [#804](https://github.com/bounswe/bounswe2023group5/issues/804)  | 
-| Zeynep Baydemir| Achievement notifications | [#950](https://github.com/bounswe/bounswe2023group5/issues/950)| 
+| Zeynep Baydemir| Writing JUnit Tests for Forum Service Test|  [#912](https://github.com/bounswe/bounswe2023group5/issues/912) | 
+| Zeynep Baydemir| Writing JUnit Tests for Group Service Test |  [#913](https://github.com/bounswe/bounswe2023group5/issues/913) | 
+| Zeynep Baydemir| Preparing a Report for Forum Service Test| [#936](https://github.com/bounswe/bounswe2023group5/issues/936) |
+| Zeynep Baydemir| Preparing a Report for Group Service Test | [#938](https://github.com/bounswe/bounswe2023group5/issues/938) | 
+| Zeynep Baydemir| Achievement Notifications | [#950](https://github.com/bounswe/bounswe2023group5/issues/950)| 
 | Zeynep Baydemir| Recommendations Related to Groups Implementation |  [#1002](https://github.com/bounswe/bounswe2023group5/issues/1002)| 
 | Zeynep Baydemir| Promotion-Refactoring Posts in Homepage |[#1043](https://github.com/bounswe/bounswe2023group5/issues/1043)| 
+| Zeynep Baydemir| Writing JUnit Test Report For Final Deliverables|  [#1129](https://github.com/bounswe/bounswe2023group5/issues/1129) | 
+| Zeynep Baydemir| User Manual - Post/Comment/Profile|  [#1144](https://github.com/bounswe/bounswe2023group5/issues/1144) | 
+| Zeynep Baydemir| Adding My Individual Contributions to Final Deliverables | [#1145](https://github.com/bounswe/bounswe2023group5/issues/1145)|
+
