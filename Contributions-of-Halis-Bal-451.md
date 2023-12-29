@@ -1,4 +1,4 @@
-### Member: [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal)
+### Member: [Halis Bal](https://github.com/bounswe/bounswe2023group5/wiki/Halis-Bal) - Backend
 
 <details><summary><h1>Milestone 1</h1></summary>
 <ul>
@@ -248,3 +248,121 @@ Overall, I have contributed equally to the team's efforts, working on various ta
 
 </ul>
 </details>
+
+
+
+<details><summary><h1>Final Milestone</h1></summary>
+<ul>
+
+### Responsibilities
+<p>As a member of the project team, I have contributed to various tasks related to the development of the project. My specific responsibilities for the final milestone include:
+<ul>
+<li>Forum Comment Implementation: Lead the backend implementation of the forum comment feature, ensuring seamless interaction with forum threads.</li>
+</ul>
+
+Overall, I have contributed equally to the team's efforts, working on various tasks to ensure the project's success.</p>
+
+### Main Contributions
+#### Code-related significant issues
+<details><summary>All</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+| Implementing Additional Notification Creation Logic | Feature | [#951](https://github.com/bounswe/bounswe2023group5/issues/951)
+| Researching annotation web standards | Research | [#1014](https://github.com/bounswe/bounswe2023group5/issues/1014)
+| Implementing the Annotation Service - Backend | Feature | [#1015](https://github.com/bounswe/bounswe2023group5/issues/1015)
+| Deploying the Annotation Service - Backend | Feature | [#1016](https://github.com/bounswe/bounswe2023group5/issues/1016)
+| Implementing Additional Notification Cases Related to Groups | Feature | [#1036](https://github.com/bounswe/bounswe2023group5/issues/1036)
+| Writing Unit Tests for Character Service | Test | [#1037](https://github.com/bounswe/bounswe2023group5/issues/1037)
+| Writing Unit Tests for Notification Service | Test | [#1038](https://github.com/bounswe/bounswe2023group5/issues/1038)
+| Generating and Analyzing the Coverage Report for Tests on Backend | Test | [#1039](https://github.com/bounswe/bounswe2023group5/issues/1039)
+</ul>
+</details>
+
+
+#### Management-related significant issues
+<details><summary>All</summary>
+<ul>
+
+| Description | Type of Work | Issue |
+| --- | --- | --- |
+
+</ul>
+</details>
+
+### Pull Requests
+<details><summary>Opened</summary>
+<ul>
+
+| Title | PR | Conflict |
+| --- | --- | --- |
+| Fixed 2 tests that needed improvement | [#974](https://github.com/bounswe/bounswe2023group5/pull/974)|
+| Implemented Additional Notification Creation Logic| [#976](https://github.com/bounswe/bounswe2023group5/pull/976)|
+| implemented isRead logic | [#980](https://github.com/bounswe/bounswe2023group5/pull/980)|
+| Added annotation crud endpoints | [#1025](https://github.com/bounswe/bounswe2023group5/pull/1025)|
+| added user vote choice into comment and replys | [#1026](https://github.com/bounswe/bounswe2023group5/pull/1026)|
+| Implemented notification creations for group moderating features | [#1061](https://github.com/bounswe/bounswe2023group5/pull/1061)|
+| Added Plugin to Backend for Auto Generated Test Coverage Report | [#1079](https://github.com/bounswe/bounswe2023group5/pull/1079)|
+| Updated pom file to fix deployment error | [#1089](https://github.com/bounswe/bounswe2023group5/pull/1089)|
+| Added Backend Character Unit Tests | [#1093](https://github.com/bounswe/bounswe2023group5/pull/1093)|
+| Added Backend Unit Tests for Notification Service | [#1094](https://github.com/bounswe/bounswe2023group5/pull/1094)|
+
+</ul>
+</details>
+
+<details><summary>Merged</summary>
+<ul>
+
+| Title | PR |
+| --- | --- |
+| Update game functionality is implemented| [#967](https://github.com/bounswe/bounswe2023group5/pull/967)
+| Backend/notification model achievement | [#972](https://github.com/bounswe/bounswe2023group5/pull/972)
+| added character entity and related endpoints | [#973](https://github.com/bounswe/bounswe2023group5/pull/973)
+| added the remaining functionalities to charactes | [#991](https://github.com/bounswe/bounswe2023group5/pull/991)
+| Homepage returned posts improvements and fixes | [#1018](https://github.com/bounswe/bounswe2023group5/pull/1018)
+| initialization of annotation backend | [#1022](https://github.com/bounswe/bounswe2023group5/pull/1022)
+| improved backend dockerfiles and added compose.yml | [#1071](https://github.com/bounswe/bounswe2023group5/pull/1071)
+| adding image annotation functionality | [#1083](https://github.com/bounswe/bounswe2023group5/pull/1083)
+| added last activities test and improved edit profile tests | [#1088](https://github.com/bounswe/bounswe2023group5/pull/1088)
+| fixed a bug that prevents creating image annotations | [#1095](https://github.com/bounswe/bounswe2023group5/pull/1095)
+| annotation update endpoint bug fix | [#1097](https://github.com/bounswe/bounswe2023group5/pull/1097)
+
+</ul>
+</details>
+<details><summary>Reviewed</summary>
+<ul>
+
+| Title | PR |
+| --- | --- |
+| Update game functionality is implemented| [#967](https://github.com/bounswe/bounswe2023group5/pull/967)
+| Backend/notification model achievement | [#972](https://github.com/bounswe/bounswe2023group5/pull/972)
+| added character entity and related endpoints | [#973](https://github.com/bounswe/bounswe2023group5/pull/973)
+| added the remaining functionalities to charactes | [#991](https://github.com/bounswe/bounswe2023group5/pull/991)
+| Homepage returned posts improvements and fixes | [#1018](https://github.com/bounswe/bounswe2023group5/pull/1018)
+| initialization of annotation backend | [#1022](https://github.com/bounswe/bounswe2023group5/pull/1022)
+| improved backend dockerfiles and added compose.yml | [#1071](https://github.com/bounswe/bounswe2023group5/pull/1071)
+| adding image annotation functionality | [#1083](https://github.com/bounswe/bounswe2023group5/pull/1083)
+| added last activities test and improved edit profile tests | [#1088](https://github.com/bounswe/bounswe2023group5/pull/1088)
+| fixed a bug that prevents creating image annotations | [#1095](https://github.com/bounswe/bounswe2023group5/pull/1095)
+| annotation update endpoint bug fix | [#1097](https://github.com/bounswe/bounswe2023group5/pull/1097)
+
+</ul>
+</details>
+
+### Unit Tests
+
+I took responsibility in writing unit tests to increase the test coverage of our repository. In that context, I added a plugin to detect our test coverage and analyzed the results to increase the coverage. Based on the analysis, I informed my team members and we increased our backend project's coverage. Here are the unit tests of the services I implemented.
+
+- [Comment Service Test (%71 Coverage)](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/CommentServiceTests.java)
+- [Profile Service Test (%79 Coverage)](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/ProfileServiceTests.java)
+- [Character Service Test (%100 Coverage)](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/CharacterServiceTest.java)
+- [Notification Service Test (%100 Coverage)](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/NotificationServiceTest.java)
+- [User Service Test (%59 Coverage)](https://github.com/bounswe/bounswe2023group5/blob/main/app/backend/src/test/java/com/app/gamereview/service/UserServiceTests.java)
+
+</ul>
+</details>
+
+</ul>
+</details>
+
