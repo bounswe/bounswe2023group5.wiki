@@ -11,15 +11,15 @@
 ## Responsibilities
 
 As a member of the project team, I have contributed to various tasks related to the backend development of the project. My specific responsibilities include:
-* I updated sequence diagrams and class diagrams.
-* I implemented login feature, me endpoint that returns user information from token, password hashing for security and admin role implementation related to authorization.
-* I developed game detail implementation in game service.
-* I implemented join/leave group and group moderation implementation that moderators can add another moderator, remove moderator and admin or moderators can ban/unban users from group.
-* I implemented forum moderation functionality so that admins can ban/unban users and delete posts.
-* I implemented last activities in profile so that users can see their last activities such as voting, reviewing, commenting and posting in profile service.
 * I implemented recommendations related to group. 
 * I refactored homepage posts that posts in forum of promoted games is seen top of the page.
 * I implemented notifications related to achievements.
+* I reviewed PRs of the back-end team members.
+* I improved some of the work such as group recommendation.
+* I resolved some bugs such as users cannot see comments without authorization.
+* I prepared some parts such as post, comment and profile in user manual.
+* I wrote JUnit Test reports for final deliverable.
+* I added summary of work for backend team members.
 
 
 ## Main Contributions
@@ -38,21 +38,13 @@ As a member of the project team, I have contributed to various tasks related to 
 
 | Description | Type of Work | Issue | Time Spent|
 | --- | --- | --- | --- | 
-| Login Implementation | Feature | [#447](https://github.com/bounswe/bounswe2023group5/issues/447) | 4 hour |
-| Me Endpoint Implementation | Feature | [#508](https://github.com/bounswe/bounswe2023group5/issues/508) | 1 hour |
-| Game Detail Implementation | Feature | [#528](https://github.com/bounswe/bounswe2023group5/issues/528) | 2 hour |
-| Admin Role Implementation-BE | Feature | [#631](https://github.com/bounswe/bounswe2023group5/issues/631)  | 2 hour |
-| Forum Moderation Implementation | Feature | [#635](https://github.com/bounswe/bounswe2023group5/issues/635)  | 3 hour |
-| Password Hashing | Feature | [#638](https://github.com/bounswe/bounswe2023group5/issues/638)  | 1 hour |
-| Admin Permissions in Post Comments | Feature | [#706](https://github.com/bounswe/bounswe2023group5/issues/706)  | 1 hour |
-| Group Moderation Implementation | Feature | [#705](https://github.com/bounswe/bounswe2023group5/issues/705)  | 4 hour |
-| Join-Leave Group Implementation | Feature | [#704](https://github.com/bounswe/bounswe2023group5/issues/704)  | 3 hour |
-| Unban User Implementation | Feature | [#803](https://github.com/bounswe/bounswe2023group5/issues/803)  | 1.5 hour |
-| Last Activities Implementation | Feature | [#804](https://github.com/bounswe/bounswe2023group5/issues/804)  | 3 hour |
 | Achievement notifications | Feature | [#950](https://github.com/bounswe/bounswe2023group5/issues/950)| 4 hrs |
 | Recommendations Related to Groups Implementation | Feature | [#1002](https://github.com/bounswe/bounswe2023group5/issues/1002)| 5 hrs |
 | Promotion-Refactoring Posts in Homepage | Feature | [#1043](https://github.com/bounswe/bounswe2023group5/issues/1043)| 3.5 hrs |
-
+| Writing JUnit Test Report For Final Deliverables| Documentation| [#1129](https://github.com/bounswe/bounswe2023group5/issues/1129) |  5 hrs |
+| User Manual - Post/Comment/Profile|  Documentation| [#1144](https://github.com/bounswe/bounswe2023group5/issues/1144) |  3 hrs |
+| Adding My Individual Contributions to Final Deliverables | Documentation| [#1145](https://github.com/bounswe/bounswe2023group5/issues/1145)| 45 minutes|
+| Summary of Work for Backend Team | Documentation| [#1151](https://github.com/bounswe/bounswe2023group5/issues/1151)| 2.5 hrs|
 </ul>
 </details>
 </blockquote>
